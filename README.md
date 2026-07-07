@@ -9,7 +9,7 @@ corpus used in later phases.
 - [x] Phase 1 — Synthetic contract corpus (`data/contracts/`)
 - [x] Phase 2 — Ingestion pipeline
 - [x] Phase 3 — CRAG retrieval grader
-- [ ] Phase 4 — LangGraph state machine
+- [x] Phase 4 — LangGraph state machine
 - [ ] Phase 5 — Synthesis + citation verification
 - [ ] Phase 6 — FastAPI service
 - [ ] Phase 7 — Dockerize
@@ -117,4 +117,48 @@ all). Sharpening the grader prompt with an explicit example fixed it in isolatio
 This is a genuine small-model-for-cost tradeoff worth raising in an interview: faster
 and cheaper for the grading step, but needs more careful prompting than the 70B tier
 would.
+
+## Phase 4 — LangGraph State Machine
+
+`graph/` wires Phase 3's retrieval-correction logic into an actual LangGraph state
+machine instead of the plain-function pipeline in `crag/pipeline.py` (which stays as
+a lighter-weight callable for anything that doesn't need the full graph):
+
+```
+retrieve -> grade -> route (conditional edge)
+    -> correct     -> refine_correct     -\
+    -> incorrect   -> corrective_incorrect -+-> synthesize -> verify_citations -> END
+    -> ambiguous   -> combine_ambiguous   -/
+```
+
+- `graph/state.py` — `CragState` TypedDict. `correction_path_taken` uses an additive
+  reducer (`Annotated[list[str], operator.add]`) so every node appends its own trace
+  lines instead of overwriting the previous node's — this is what makes the
+  correction visibly show up as a running log rather than a black box.
+- `graph/nodes.py` — every node is a thin wrapper around the exact functions built
+  and tested in Phase 3 (`crag/grader.py`, `crag/corrective.py`); `route_decision`
+  is the conditional-edge function LangGraph calls after `grade`, reusing
+  `decide_route`'s majority-vote logic rather than re-deriving it. Also adds:
+  - `synthesize` — a real Groq call (70B tier) over whichever branch's
+    `corrected_docs`, prompted to cite `[Supplier, Section X]` inline and to
+    surface disagreement/incompleteness explicitly instead of picking a value
+    silently. Kept intentionally simple — Phase 5 is where citation formatting and
+    answer quality get more scrutiny.
+  - `verify_citations` — a lightweight Phase 4 placeholder: regex-extracts every
+    bracket citation from the answer and checks it against a retrieved chunk's
+    `clause_id`, flagging anything unmatched. This is a real, working check (unit-
+    tested directly with a fabricated bad citation, which it correctly flagged) —
+    but it only confirms a citation *points at* a real chunk, not that the chunk's
+    text actually *supports* the specific claim next to it. Phase 5 replaces it
+    with a real entailment check per the brief.
+- `graph/build.py` — compiles the `StateGraph` with the conditional routing above.
+- `graph/demo_phase4.py` — runs the same three branch queries from Phase 3 through
+  the compiled graph end to end: `venv\Scripts\python.exe -m graph.demo_phase4`.
+
+All three branches verified producing a full node-by-node trace, a synthesized
+answer with inline citations, and a verified-citations list — e.g. the Incorrect
+branch on the Vantage query correctly answers "not explicitly mentioned" and points
+to the unexecuted Amendment No. 1 rather than guessing; the Ambiguous branch on the
+Petrotech query explicitly states the cap is deferred to an unattached Schedule C
+and refuses to invent a number.
 
