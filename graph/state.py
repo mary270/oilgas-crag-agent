@@ -12,7 +12,7 @@ from typing import Annotated, Literal, TypedDict
 
 class CragState(TypedDict):
     query: str
-    supplier: str | None
+    filters: dict[str, str] | None  # e.g. {"supplier": "...", "contract_type": "..."}
     n_results: int
 
     retrieved_docs: list[dict]

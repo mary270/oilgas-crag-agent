@@ -18,7 +18,7 @@ QUERIES = [
 def initial_state(query: str, supplier: str, n_results: int) -> dict:
     return {
         "query": query,
-        "supplier": supplier,
+        "filters": {"supplier": supplier} if supplier else None,
         "n_results": n_results,
         "retrieved_docs": [],
         "grades": [],

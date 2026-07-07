@@ -11,7 +11,7 @@ corpus used in later phases.
 - [x] Phase 3 — CRAG retrieval grader
 - [x] Phase 4 — LangGraph state machine
 - [x] Phase 5 — Synthesis + citation verification
-- [ ] Phase 6 — FastAPI service
+- [x] Phase 6 — FastAPI service
 - [ ] Phase 7 — Dockerize
 - [ ] Phase 8 — Demo script
 
@@ -211,4 +211,36 @@ Phase 4 already had a working `synthesize` node and a structural-only
 - `graph/demo_phase5.py` runs the three branch queries end-to-end and prints
   verified citations plus any flagged unsupported claims:
   `venv\Scripts\python.exe -m graph.demo_phase5`.
+
+## Phase 6 — FastAPI Service
+
+`api/main.py` now exposes the full service:
+
+- **`POST /query`** — `{"question": str, "filters": {"supplier": str?, "contract_type": str?}}`
+  → `{"answer", "citations", "unsupported_claims", "correction_path_taken", "route"}`.
+  Runs the question through the compiled LangGraph (`graph/build.py`) end to end.
+  Both `filters` and its two keys are optional. Including `correction_path_taken`
+  and `route` in the response is exactly the brief's point: the CRAG correction
+  mechanism is demonstrable by calling the API, not just by reading server logs.
+- **`POST /ingest`** — unchanged from Phase 2.
+- **`GET /health`** — liveness check.
+
+**Filter generalization required for this phase:** Phases 3-5 only ever filtered by
+a single `supplier` string. The brief's `/query` schema needs both `supplier` AND
+`contract_type` filterable together, so `CragState.supplier` became
+`CragState.filters: dict[str, str] | None`, and `graph/nodes.py:_where_for()` now
+builds a Chroma-compatible `where` clause from however many filter keys are set —
+Chroma requires an explicit `{"$and": [...]}` to combine 2+ conditions, a flat
+multi-key dict is not valid `where` syntax there. Verified directly against the live
+collection with both a single-key and a combined `$and` filter before wiring it into
+the API.
+
+The graph is built lazily on first `/query` call (`api/main.py:get_graph()`), not at
+import time — so the server still starts and serves `/ingest`/`/health` even without
+`GROQ_API_KEY` set; only `/query` requires it.
+
+Live-tested with a running server: `/health` returns 200; `/query` verified with a
+single filter, a combined `supplier`+`contract_type` filter, and no filter at all,
+all returning correct routes/citations/traces; `/ingest` re-verified as a regression
+check (ingested and then cleaned up a throwaway test contract).
 

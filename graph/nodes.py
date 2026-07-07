@@ -20,8 +20,16 @@ from ingestion.store import get_collection
 
 
 def _where_for(state) -> dict | None:
-    supplier = state.get("supplier")
-    return {"supplier": supplier} if supplier else None
+    """Builds a Chroma `where` filter from state["filters"] (e.g. {"supplier": ...,
+    "contract_type": ...}). Chroma requires an explicit $and to combine 2+ fields —
+    a flat multi-key dict is not valid `where` syntax."""
+    filters = state.get("filters") or {}
+    conditions = [{key: value} for key, value in filters.items() if value]
+    if not conditions:
+        return None
+    if len(conditions) == 1:
+        return conditions[0]
+    return {"$and": conditions}
 
 
 def _query_collection(collection, query: str, where: dict | None, n_results: int) -> list[dict]:
