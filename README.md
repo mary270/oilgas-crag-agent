@@ -8,7 +8,7 @@ corpus used in later phases.
 
 - [x] Phase 1 — Synthetic contract corpus (`data/contracts/`)
 - [x] Phase 2 — Ingestion pipeline
-- [ ] Phase 3 — CRAG retrieval grader
+- [x] Phase 3 — CRAG retrieval grader
 - [ ] Phase 4 — LangGraph state machine
 - [ ] Phase 5 — Synthesis + citation verification
 - [ ] Phase 6 — FastAPI service
@@ -37,6 +37,10 @@ pip install -r requirements.txt
 Python 3.11, not 3.12 — `chroma-hnswlib` 0.7.6 (a hard pin from `chromadb`) has no
 published Windows wheel for cp312, only cp311 and earlier, so a 3.12 venv fails to
 install without Microsoft C++ Build Tools. 3.11 installs cleanly with prebuilt wheels.
+
+Copy `.env.example` to `.env` and add a free key from console.groq.com as
+`GROQ_API_KEY` — required from Phase 3 onward. Never commit `.env` (it's
+gitignored); `.env.example` must only ever contain placeholder values.
 
 ## Phase 2 — Ingestion Pipeline
 
@@ -70,4 +74,47 @@ supplier's clause when the query names a specific company (e.g. asking about
 "Sterling Valve" liability pulled back Continental/Bluewater/Titan clauses instead,
 ranked purely on clause-text similarity) — real motivation for the Query Agent's
 filter-extraction step in the full pipeline, not just an assumption from the brief.
+
+## Phase 3 — CRAG Retrieval Grader
+
+- `crag/config.py` / `crag/llm.py` — loads `GROQ_API_KEY` from `.env`; two Groq model
+  tiers via `ChatGroq` — a small/fast one (`llama-3.1-8b-instant`) for grading and
+  query rewriting, a larger one (`llama-3.3-70b-versatile`) reserved for synthesis in
+  Phase 5. Both confirmed live via `crag.llm.list_available_models()` (wraps
+  `groq.models.list()`) rather than assumed. Every Groq call is wrapped in
+  retry-with-exponential-backoff (`tenacity`), logging a warning on rate limits.
+- `crag/grader.py` — `RetrievalGrade` Pydantic model
+  (`relevance: correct|incorrect|ambiguous`, `reason: str`) scored per retrieved
+  chunk via `ChatGroq.with_structured_output`, with a manual strict-prompt +
+  JSON-parse-with-retry fallback if structured output fails. `decide_route()` is a
+  majority vote across the graded chunks per the CRAG architecture diagram.
+- `crag/query_rewrite.py` — small-model LLM call that expands legal/insurance
+  synonyms (e.g. "liability cap" → "limitation of liability, maximum liability,
+  liability ceiling") for the Incorrect branch's re-query.
+- `crag/websearch.py` — the brief's "general clause definition" web-search fallback,
+  implemented as a small local glossary (~14 standard contract-law terms) rather
+  than a live search API, since no provider was specified and this avoids an extra
+  signup for a narrow, rarely-hit fallback path. Clearly labeled as general
+  definitions only; the call site in `crag/corrective.py` doesn't care whether the
+  answer came from the glossary or a real API, so swapping one in later is a
+  one-function change.
+- `crag/corrective.py` — the three corrective branches: `refine_correct()` (Correct),
+  `corrective_requery()` (Incorrect: rewrite + re-retrieve, glossary only as a last
+  resort if re-retrieval is empty), `combine_ambiguous()` (Ambiguous: merge refined +
+  corrective chunks, deduped).
+- `crag/pipeline.py` — `run_crag_retrieval()` wires retrieve → grade → route → branch
+  as plain functions (not a graph yet — that's Phase 4) and returns a
+  `correction_path_taken` trace, matching the brief's later `/query` response field.
+- `crag/demo_phase3.py` — runs one query per branch end-to-end against live Groq
+  calls: `venv\Scripts\python.exe -m crag.demo_phase3`. All three branches verified
+  firing correctly; see `data/contracts/MANIFEST.md` for the exact queries and a
+  caveat about how initial retrieval top-k affects which branch fires.
+
+**Real finding from testing, not just theory:** the 8B grader model initially
+conflated "ambiguous" (clause raises the topic but gives no firm answer — a blank
+amount, an unattached cross-reference) with "incorrect" (topic never mentioned at
+all). Sharpening the grader prompt with an explicit example fixed it in isolation.
+This is a genuine small-model-for-cost tradeoff worth raising in an interview: faster
+and cheaper for the grading step, but needs more careful prompting than the 70B tier
+would.
 

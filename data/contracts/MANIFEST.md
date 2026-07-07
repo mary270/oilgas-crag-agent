@@ -44,16 +44,31 @@ Energy Corp." / "Continental Midstream Partners LP" are the fictional buyer enti
 
 ## Suggested Phase 8 demo queries (one per CRAG branch)
 
+Verified live against the Phase 3 grader (Groq `llama-3.1-8b-instant`) in
+`crag/demo_phase3.py` — these three reliably hit their intended branch:
+
 1. **Correct (direct hit):** "What is the liability cap in the Falcon Well Services
-   well intervention agreement?" → clean $2M answer, single relevant chunk.
-2. **Incorrect (forces query rewrite / re-retrieval):** "Which contracts have force
-   majeure clauses that explicitly cover pandemics?" → naive retrieval on "pandemic
-   force majeure" under-matches contracts using synonyms ("epidemic", "quarantine",
-   "public health emergency"); rewrite should recover 02, 05, 08, 11, 15, 18.
-2b. Alternative pointed at a single silent contract: "Does the Vantage Energy
-   Logistics transport agreement cover pandemics under force majeure?" → the clause
-   doesn't mention it at all, forcing the grader to flag Incorrect and re-query/expand.
-3. **Ambiguous (combined retrieval):** "What is the liability cap in the Sterling
-   Valve & Flow Control tender contract?" → two conflicting numbers ($2M vs $10M) in
-   the same document; grader should mark Ambiguous and the answer should surface both
-   figures with the conflict flagged rather than picking one silently.
+   well intervention agreement?" (supplier filter: Falcon Well Services) → clean $2M
+   answer, majority of retrieved chunks graded Correct.
+2. **Incorrect (forces query rewrite / re-retrieval):** "Does the Vantage Energy
+   Logistics transport agreement cover pandemics under force majeure?" (supplier
+   filter: Vantage Energy Logistics LLC) → Section 6 is reserved for an unexecuted
+   amendment and never mentions pandemics at all, so every retrieved chunk grades
+   Incorrect; the rewritten query re-retrieves a wider set including the reserved
+   clause itself.
+3. **Ambiguous:** "What is the liability cap in this agreement?" (supplier filter:
+   Petrotech Equipment Co., `n_results=2`) → the liability clause names the topic but
+   defers the amount to an unattached Schedule C, grading Ambiguous, while a second
+   retrieved chunk (insurance limits) grades Correct — neither reaches a majority, so
+   the branch combines refined + corrective retrieval.
+
+**Caveat learned during Phase 3 testing:** `decide_route` is a majority vote over
+*whatever comes back* from the initial retrieval, so top-k choice directly shapes
+which branch fires — e.g. the Sterling Valve & Flow Control contract genuinely has
+two conflicting liability figures ($2M in Section 5.2 vs $10M in Schedule A), but at
+the default `n_results=3` the vote gets diluted by irrelevant preamble/other-section
+chunks and lands on Incorrect rather than Ambiguous, even though the corrective
+re-retrieval still recovers both conflicting numbers into the final answer set
+either way. A smaller `n_results` (or a smarter first-pass retrieval that filters to
+on-topic chunks before voting) surfaces the Ambiguous label more reliably — a real
+design tradeoff, not a bug, worth mentioning in the interview.
