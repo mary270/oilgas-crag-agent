@@ -7,10 +7,12 @@ blindly; run list_available_models() and update .env if a call starts failing wi
 "model not found"/decommissioned error.
 """
 
+import json
 import logging
 
 from groq import Groq
 from langchain_groq import ChatGroq
+from pydantic import BaseModel
 from tenacity import retry, stop_after_attempt, wait_exponential
 
 from crag.config import GROQ_API_KEY, GROQ_GRADER_MODEL, GROQ_SYNTHESIS_MODEL
@@ -70,7 +72,50 @@ def get_grader_llm(temperature: float = 0.0) -> ChatGroq:
 
 
 def get_synthesis_llm(temperature: float = 0.2) -> ChatGroq:
-    """Larger model tier — reserved for answer synthesis (Phase 5), called once per
-    query rather than once per chunk."""
+    """Larger model tier — used for answer synthesis, called once per query rather
+    than once per chunk."""
     _require_api_key()
     return ChatGroq(model=GROQ_SYNTHESIS_MODEL, api_key=GROQ_API_KEY, temperature=temperature)
+
+
+def _manual_json_invoke(llm: ChatGroq, pydantic_cls: type[BaseModel], system_prompt: str, user_prompt: str):
+    """Fallback path for models/setups where structured/tool-call output does not
+    parse cleanly: a strict prompt + manual JSON parse with a retry loop."""
+    schema_hint = pydantic_cls.model_json_schema().get("properties", {})
+    prompt = (
+        f"{system_prompt}\n\nRespond with ONLY a JSON object with these fields: "
+        f"{list(schema_hint.keys())}\n\n{user_prompt}\n\nJSON:"
+    )
+    last_error: Exception | None = None
+    for attempt in range(3):
+        raw = llm.invoke(prompt).content
+        try:
+            start, end = raw.index("{"), raw.rindex("}") + 1
+            data = json.loads(raw[start:end])
+            return pydantic_cls(**data)
+        except Exception as e:  # noqa: BLE001 - retry loop, log and try again
+            last_error = e
+            logger.warning(
+                "%s JSON parse failed (attempt %d): %s", pydantic_cls.__name__, attempt + 1, e
+            )
+    raise RuntimeError(f"{pydantic_cls.__name__} failed to produce parseable JSON after retries: {last_error}")
+
+
+def invoke_structured(llm: ChatGroq, pydantic_cls: type[BaseModel], system_prompt: str, user_prompt: str):
+    """Try llm.with_structured_output(pydantic_cls); if that fails (some
+    models/setups don't parse structured/tool-call output cleanly), fall back to a
+    strict prompt + manual JSON parse with a retry loop. Shared by crag/grader.py
+    and crag/citation_verify.py so both structured-output call sites behave the
+    same way under a flaky model."""
+    messages = [("system", system_prompt), ("human", user_prompt)]
+    try:
+        structured_llm = llm.with_structured_output(pydantic_cls)
+        result = structured_llm.invoke(messages)
+        return result if isinstance(result, pydantic_cls) else pydantic_cls(**result)
+    except Exception as e:  # noqa: BLE001 - structured output unsupported/malformed
+        logger.warning(
+            "Structured output failed for %s, falling back to manual JSON parse: %s",
+            pydantic_cls.__name__,
+            e,
+        )
+        return _manual_json_invoke(llm, pydantic_cls, system_prompt, user_prompt)

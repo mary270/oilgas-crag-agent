@@ -25,5 +25,6 @@ class CragState(TypedDict):
 
     answer: str
     citations: list[str]
+    unsupported_claims: list[dict]
 
     correction_path_taken: Annotated[list[str], operator.add]

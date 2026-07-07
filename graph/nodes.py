@@ -10,9 +10,9 @@ reimplementing them here — this graph is an orchestration layer over that alre
 verified logic, not a rewrite of it.
 """
 
-import re
 from typing import Literal
 
+from crag.citation_verify import verify_answer_citations
 from crag.corrective import combine_ambiguous, corrective_requery, refine_correct
 from crag.grader import RetrievalGrade, decide_route, grade_chunks
 from crag.llm import get_synthesis_llm
@@ -106,28 +106,31 @@ def combine_ambiguous_node(state: dict) -> dict:
 
 SYNTHESIS_SYSTEM_PROMPT = """You are a contract compliance assistant answering \
 questions about oil & gas procurement contracts. You are given a user question and a \
-set of retrieved contract clauses, each labeled with its source supplier and clause/ \
-section id.
+set of retrieved contract clauses, each labeled with its source supplier, contract \
+type, and clause/section id.
 
-Write a concise, direct answer. Cite every factual claim inline in the form \
-[Supplier Name, Section X]. If the retrieved clauses disagree, leave the answer \
-incomplete, or defer to unattached material (a schedule, amendment, or blank amount \
-that isn't in the text you were given), say so explicitly and surface every relevant \
-figure rather than silently picking one. If a "general background" note is included \
-below, you may use it only for definitional context, never as a stand-in for \
-contract-specific facts, and must label it as general background, not from the \
-contract."""
+Write a concise, direct answer. Cite every factual claim inline in the exact form \
+[Supplier Name, Section X] — use only the supplier name and section id shown in the \
+label above each clause, do not add contract type or clause heading inside the \
+brackets. Place each citation immediately at the END of the sentence or clause it \
+supports, never before the claim and never in the middle of a sentence — one \
+citation per fact, right after that fact. Do not bundle multiple unrelated facts \
+into one sentence that ends in a single citation. If the retrieved clauses disagree, leave the answer incomplete, or defer to \
+unattached material (a schedule, amendment, or blank amount that isn't in the text \
+you were given), say so explicitly and surface every relevant figure rather than \
+silently picking one. If a "general background" note is included below, you may use \
+it only for definitional context, never as a stand-in for contract-specific facts, \
+and must label it as general background, not from the contract."""
 
 
 def synthesize(state: dict) -> dict:
-    """Real Groq LLM call over the corrected_docs from whichever branch ran. Kept
-    deliberately simple for Phase 4 — answer quality and inline-citation formatting
-    get more scrutiny in Phase 5; this node exists so the graph produces a real,
-    inspectable answer rather than a placeholder."""
+    """Real Groq LLM call over the corrected_docs from whichever branch ran, citing
+    inline in the brief's [Supplier X, Section 4.2] form. verify_citations (below)
+    then runs a real entailment check against these citations."""
     docs = state["corrected_docs"]
     context_lines = [
-        f"[{chunk['metadata']['supplier']}, Section {chunk['metadata']['clause_id']} "
-        f"- {chunk['metadata']['clause_heading']}]\n{chunk['document']}"
+        f"[{chunk['metadata']['supplier']}, Section {chunk['metadata']['clause_id']}] "
+        f"({chunk['metadata']['contract_type']} - {chunk['metadata']['clause_heading']})\n{chunk['document']}"
         for chunk in docs
     ]
     context = "\n\n".join(context_lines) if context_lines else "(no internal clauses retrieved)"
@@ -142,20 +145,13 @@ def synthesize(state: dict) -> dict:
 
 
 def verify_citations(state: dict) -> dict:
-    """Lightweight Phase 4 placeholder: checks that every [Supplier, Section ...]
-    citation in the answer actually corresponds to a retrieved chunk's clause id.
-    Phase 5 replaces this with a real entailment check — does the cited chunk's
-    text actually support the specific claim, not just does the citation exist."""
-    answer = state.get("answer", "")
-    cited = set(re.findall(r"\[([^\]]+)\]", answer))
-    trace = []
-    citations = []
-    for citation in cited:
-        matched = any(chunk["metadata"]["clause_id"] in citation for chunk in state["corrected_docs"])
-        if matched:
-            citations.append(citation)
-        else:
-            trace.append(f"[verify_citations] UNSUPPORTED citation not matched to a retrieved chunk: [{citation}]")
-    if not trace:
-        trace.append(f"[verify_citations] all {len(citations)} citation(s) matched a retrieved chunk")
-    return {"citations": citations, "correction_path_taken": trace}
+    """Real entailment check (Phase 5): for each [Supplier, Section X] citation in
+    the answer, confirms the cited chunk's text actually supports the specific claim
+    next to it — not just that the citation points at a real chunk (that structural-
+    only check was Phase 4's placeholder). See crag/citation_verify.py."""
+    result = verify_answer_citations(state.get("answer", ""), state["corrected_docs"])
+    return {
+        "citations": result["verified_citations"],
+        "unsupported_claims": result["unsupported_claims"],
+        "correction_path_taken": result["trace"],
+    }

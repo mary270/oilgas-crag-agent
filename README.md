@@ -10,7 +10,7 @@ corpus used in later phases.
 - [x] Phase 2 — Ingestion pipeline
 - [x] Phase 3 — CRAG retrieval grader
 - [x] Phase 4 — LangGraph state machine
-- [ ] Phase 5 — Synthesis + citation verification
+- [x] Phase 5 — Synthesis + citation verification
 - [ ] Phase 6 — FastAPI service
 - [ ] Phase 7 — Dockerize
 - [ ] Phase 8 — Demo script
@@ -161,4 +161,54 @@ branch on the Vantage query correctly answers "not explicitly mentioned" and poi
 to the unexecuted Amendment No. 1 rather than guessing; the Ambiguous branch on the
 Petrotech query explicitly states the cap is deferred to an unattached Schedule C
 and refuses to invent a number.
+
+## Phase 5 — Synthesis + Citation Verification
+
+Phase 4 already had a working `synthesize` node and a structural-only
+`verify_citations` placeholder. Phase 5 deepens both, per the brief:
+
+- **Tighter citation format.** The synthesis prompt (`graph/nodes.py`) now cites in
+  the brief's exact `[Supplier X, Section 4.2]` form, and — after testing surfaced
+  precision problems (below) — explicitly instructs the model to place each citation
+  at the END of the single sentence it supports, one citation per fact, never
+  bundling multiple facts under one trailing citation.
+- **Real entailment check** (`crag/citation_verify.py`): `extract_claim_citation_pairs()`
+  pairs each `[citation]` with the claim it supports, then `check_entailment()` (Groq
+  grader tier, structured output) judges whether the cited chunk's text actually
+  backs that specific claim — not just whether the citation points at a real chunk.
+  Distinguishes two failure modes: citation matches no chunk at all, vs. citation
+  matches a chunk whose text doesn't support the claim. Both get flagged in
+  `unsupported_claims` with a reason, never silently passed.
+- **Shared structured-output helper**: extracted the `with_structured_output` +
+  manual-JSON-fallback pattern out of `crag/grader.py` into `crag/llm.py:invoke_structured()`,
+  since the new entailment checker needed the exact same fallback behavior — Phase 3's
+  grader now uses the shared helper too, removing the duplication.
+
+**Two real findings from testing, both kept rather than hidden:**
+
+1. *Claim-citation pairing is genuinely tricky to get right from free text.* An
+   early version paired a citation with ALL the text since the previous citation,
+   which conflated multiple unrelated sentences into one "claim" and produced
+   false-positive unsupported flags (e.g. a Section 8 citation got blamed for a
+   gross-negligence exception that actually belonged to Section 6). Fixed by taking
+   only the last sentence before each citation, combined with the tighter synthesis
+   prompt — verified directly with a fabricated over-claim (see
+   `crag/citation_verify.py`'s docstring test) and confirmed clean on all three demo
+   branches afterward.
+2. *The entailment checker sometimes misjudges NEGATIVE claims.* On the Incorrect
+   branch, the answer states "the agreement does not explicitly mention pandemics"
+   [Vantage Energy Logistics LLC, Section 9] — a true, well-supported claim (the
+   clause lists specific covered events and pandemics isn't among them) — but the 8B
+   entailment model sometimes flags it as unsupported, reasoning only about what the
+   clause DOES say rather than confirming the absence the claim is actually about.
+   Reproduced consistently across repeated runs, so this is a real model behavior,
+   not noise. Verifying a negative/absence claim is a different (arguably harder)
+   task than verifying a stated fact, and a larger entailment model or an
+   absence-aware prompt would likely fix it — a good tradeoff to raise in the
+   interview alongside Phase 3's ambiguous-vs-incorrect grader finding: the
+   small/fast model tier saves cost and latency but needs more careful handling at
+   the edges than the 70B tier would.
+- `graph/demo_phase5.py` runs the three branch queries end-to-end and prints
+  verified citations plus any flagged unsupported claims:
+  `venv\Scripts\python.exe -m graph.demo_phase5`.
 

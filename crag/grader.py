@@ -1,15 +1,11 @@
 """CRAG retrieval grader: an LLM-as-judge that scores each retrieved chunk as
 correct/incorrect/ambiguous against the query, before generation ever happens."""
 
-import json
-import logging
 from typing import Literal
 
 from pydantic import BaseModel, Field
 
-from crag.llm import get_grader_llm, groq_retry
-
-logger = logging.getLogger("crag.grader")
+from crag.llm import get_grader_llm, groq_retry, invoke_structured
 
 
 class RetrievalGrade(BaseModel):
@@ -45,42 +41,11 @@ Grade strictly against the clause text given — do not use outside knowledge of
 typical contract usually says."""
 
 
-def _manual_json_grade(query: str, chunk_text: str, llm) -> RetrievalGrade:
-    """Fallback path for models/setups where structured/tool-call output does not
-    parse cleanly: a strict prompt + manual JSON parse with a retry loop."""
-    prompt = (
-        GRADER_SYSTEM_PROMPT
-        + '\n\nRespond with ONLY a JSON object of the form '
-        + '{"relevance": "correct|incorrect|ambiguous", "reason": "..."}\n\n'
-        + f"Question: {query}\n\nRetrieved clause:\n{chunk_text}\n\nJSON:"
-    )
-    last_error: Exception | None = None
-    for attempt in range(3):
-        raw = llm.invoke(prompt).content
-        try:
-            start, end = raw.index("{"), raw.rindex("}") + 1
-            data = json.loads(raw[start:end])
-            return RetrievalGrade(**data)
-        except Exception as e:  # noqa: BLE001 - retry loop, log and try again
-            last_error = e
-            logger.warning("Grader JSON parse failed (attempt %d): %s", attempt + 1, e)
-    raise RuntimeError(f"Grader failed to produce parseable JSON after retries: {last_error}")
-
-
 @groq_retry
 def grade_chunk(query: str, chunk_text: str) -> RetrievalGrade:
     llm = get_grader_llm()
-    messages = [
-        ("system", GRADER_SYSTEM_PROMPT),
-        ("human", f"Question: {query}\n\nRetrieved clause:\n{chunk_text}"),
-    ]
-    try:
-        structured_llm = llm.with_structured_output(RetrievalGrade)
-        result = structured_llm.invoke(messages)
-        return result if isinstance(result, RetrievalGrade) else RetrievalGrade(**result)
-    except Exception as e:  # noqa: BLE001 - structured output unsupported/malformed
-        logger.warning("Structured grader output failed, falling back to manual JSON parse: %s", e)
-        return _manual_json_grade(query, chunk_text, llm)
+    user_prompt = f"Question: {query}\n\nRetrieved clause:\n{chunk_text}"
+    return invoke_structured(llm, RetrievalGrade, GRADER_SYSTEM_PROMPT, user_prompt)
 
 
 def grade_chunks(query: str, chunks: list[dict]) -> list[tuple[dict, RetrievalGrade]]:
