@@ -1,0 +1,63 @@
+EQUIPMENT SUPPLY CONTRACT
+Contract No. PEC-2022-0311
+
+This Equipment Supply Contract ("Agreement") is entered into as of November 8, 2022,
+between Continental Basin Energy Corp. ("Company") and Petrotech Equipment Co.
+("Supplier"), for the supply of choke manifolds and separator skids.
+
+1. PARTIES AND RECITALS
+Supplier is a manufacturer of surface processing equipment for onshore production
+facilities. Company requires such equipment for a new pad site build-out.
+
+2. DEFINITIONS
+"Equipment" means the choke manifolds, separator skids, and associated instrumentation
+described in Exhibit A.
+
+3. SCOPE OF WORK
+Supplier shall design, fabricate, test, and deliver the Equipment to the pad site
+location(s) designated by Company, and shall provide commissioning support.
+
+4. TERM
+This Agreement remains in effect until final acceptance of all Equipment deliverables,
+expected within twelve (12) months of the Effective Date.
+
+5. PAYMENT TERMS
+Net 30 days from delivery and acceptance. Retention of 10% held until commissioning
+sign-off.
+
+6. LIMITATION OF LIABILITY
+The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.
+
+7. INDEMNIFICATION
+Supplier shall indemnify Company for third-party claims resulting from defects in
+Equipment design or fabrication. Company shall indemnify Supplier for claims resulting
+from site conditions provided by Company that deviate materially from the specifications
+furnished to Supplier prior to fabrication.
+
+8. INSURANCE
+Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence and
+Product Liability of USD 3,000,000 per occurrence.
+
+9. FORCE MAJEURE
+Neither party shall be liable for any failure or delay in performance resulting from
+causes beyond its reasonable control, including fire, flood, severe weather, strikes,
+government action, or shortage of materials or transportation. The affected party shall
+notify the other party promptly and use reasonable efforts to resume performance.
+
+10. CONFIDENTIALITY
+Design drawings, fabrication methods, and commercial terms shall remain confidential and
+shall not be disclosed to third parties without prior written consent.
+
+11. TERMINATION
+Company may terminate for convenience upon fifteen (15) days written notice, subject to
+payment for work completed and materials committed to date. Either party may terminate
+for uncured material breach after thirty (30) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Louisiana. Disputes shall be
+resolved by binding arbitration in New Orleans, Louisiana under the AAA Commercial
+Arbitration Rules.

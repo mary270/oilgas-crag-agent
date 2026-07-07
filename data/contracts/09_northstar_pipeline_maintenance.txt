@@ -1,0 +1,62 @@
+PIPELINE INTEGRITY AND MAINTENANCE MASTER SERVICE AGREEMENT
+Contract No. PIM-2022-0155
+
+This Pipeline Integrity and Maintenance Master Service Agreement ("Agreement") is
+entered into as of June 22, 2022, between Continental Midstream Partners LP ("Company")
+and Northstar Pipeline Maintenance ("Contractor").
+
+1. PARTIES AND RECITALS
+Contractor performs pipeline inline inspection, integrity digs, coating repair, and
+cathodic protection maintenance. Company operates gathering pipelines requiring ongoing
+integrity management under applicable PHMSA regulations.
+
+2. DEFINITIONS
+"Services" means inline inspection, integrity digs, coating repair, cathodic protection,
+and related pipeline maintenance services described in each Work Order.
+
+3. SCOPE OF WORK
+Contractor shall perform pipeline integrity and maintenance Services in accordance with
+49 CFR Part 192/195 and Company integrity management program requirements, as detailed
+in each Work Order.
+
+4. TERM
+This Agreement is effective for thirty-six (36) months from the Effective Date.
+
+5. PAYMENT TERMS
+Unit rates and day rates per Exhibit A, invoiced monthly, payable Net 30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.
+
+7. INDEMNIFICATION
+Contractor shall indemnify Company against third-party claims arising from pipeline
+releases or damage caused by the negligence of Contractor during performance of
+Services. Company shall indemnify Contractor against claims arising from pre-existing
+pipeline conditions not caused by Contractor.
+
+8. INSURANCE
+Contractor shall maintain Commercial General Liability of USD 2,000,000 per occurrence,
+Pollution Liability of USD 5,000,000, and Excess/Umbrella Liability of USD 10,000,000.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, flooding, government action, or
+right-of-way access restrictions imposed by landowners or regulators.
+
+10. CONFIDENTIALITY
+Pipeline integrity data, inspection results, and maintenance schedules shall be treated
+as confidential and used solely to perform this Agreement.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate any Work Order for convenience upon fifteen (15) days
+notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Colorado. Disputes shall be
+resolved by binding arbitration in Denver, Colorado under the AAA Commercial
+Arbitration Rules.

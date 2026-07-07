@@ -1,0 +1,81 @@
+DRILLING SERVICES MASTER SERVICE AGREEMENT
+Contract No. DSM-2023-0142
+
+This Drilling Services Master Service Agreement ("Agreement") is entered into as of
+March 1, 2023 ("Effective Date"), by and between Continental Basin Energy Corp.
+("Company") and Apex Drilling Solutions Ltd. ("Contractor"), a provider of onshore
+drilling rig and crew services.
+
+1. PARTIES AND RECITALS
+Company operates onshore oil and gas leases in the Permian Basin and requires drilling
+rig services on a call-out basis. Contractor owns and operates a fleet of land drilling
+rigs and provides certified crews. The parties enter this Agreement to govern all Work
+Orders issued during the Term.
+
+2. DEFINITIONS
+"Work Order" means a written order issued under this Agreement specifying well location,
+rig, crew, and schedule. "Contract Value" means the aggregate fees paid or payable under
+all Work Orders in effect.
+
+3. SCOPE OF WORK
+Contractor shall furnish drilling rigs, crews, and associated equipment to drill,
+complete, and abandon wells as specified in each Work Order, in accordance with API
+RP 54 safety standards and Company's drilling program.
+
+4. TERM
+This Agreement commences on the Effective Date and continues for thirty-six (36) months,
+automatically renewing for successive twelve (12) month periods unless either party
+provides ninety (90) days written notice of non-renewal.
+
+5. PAYMENT TERMS
+Company shall pay Contractor the day rates set forth in Exhibit A within thirty (30) days
+of receipt of a correct invoice. Late payments accrue interest at 1.5% per month.
+
+6. LIMITATION OF LIABILITY
+Except for liabilities arising from indemnification obligations under Section 7, breach
+of confidentiality, or gross negligence or willful misconduct, the aggregate liability of
+each party arising out of or relating to this Agreement shall not exceed the greater of
+(a) USD 5,000,000, or (b) the total fees paid to Contractor in the twelve (12) months
+immediately preceding the event giving rise to the claim. IN NO EVENT SHALL EITHER PARTY
+BE LIABLE FOR CONSEQUENTIAL, INDIRECT, SPECIAL, OR PUNITIVE DAMAGES.
+
+7. INDEMNIFICATION
+Each party shall indemnify, defend, and hold harmless the other party, its affiliates,
+and their respective employees from third-party claims for bodily injury or property
+damage to the extent caused by the personnel, equipment, or negligent acts of the
+indemnifying party, on a "knock-for-knock" basis consistent with industry-standard oilfield
+indemnity practice.
+
+8. INSURANCE
+Contractor shall maintain Commercial General Liability (USD 2,000,000 per occurrence),
+Workers Compensation (statutory limits), Employers Liability (USD 1,000,000), Auto
+Liability (USD 1,000,000), and Umbrella/Excess Liability (USD 10,000,000).
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as: acts of war, sabotage, terrorism, riots, fire, flood, storm,
+earthquake, or action of any governmental authority. For the avoidance of doubt, an
+epidemic, pandemic, or other public health emergency SHALL NOT constitute an event of
+Force Majeure under this Agreement unless (i) it is declared a Public Health Emergency
+of International Concern by the World Health Organization, AND (ii) it directly and
+demonstrably prevents performance by the affected party despite commercially reasonable
+mitigation efforts. General economic hardship or reduced workforce availability alone
+shall not qualify.
+
+10. CONFIDENTIALITY
+Each party shall keep confidential all non-public technical, commercial, and well data
+disclosed by the other party, and shall not disclose such information to third parties
+without prior written consent, except as required by law.
+
+11. TERMINATION
+Company may terminate this Agreement, or any Work Order, for convenience upon thirty
+(30) days written notice, subject to payment of standby rates and demobilization costs.
+Either party may terminate for material uncured breach upon fifteen (15) days notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas, without regard to conflict
+of law principles. Disputes not resolved by good-faith negotiation within thirty (30)
+days shall be submitted to binding arbitration in Houston, Texas under the AAA
+Construction Industry Arbitration Rules.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.

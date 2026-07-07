@@ -1,0 +1,62 @@
+WIRELINE SERVICES AGREEMENT
+Contract No. WLS-2023-0145
+
+This Wireline Services Agreement ("Agreement") is entered into as of June 9, 2023,
+between Continental Basin Energy Corp. ("Company") and Cascade Wireline Services
+("Contractor").
+
+1. PARTIES AND RECITALS
+Contractor provides cased-hole and open-hole wireline logging, perforating, and
+plug-setting services. Company requires such services to support completion and
+production operations across its well inventory.
+
+2. DEFINITIONS
+"Services" means wireline logging, perforating, and plug-setting services described in
+each Work Order issued under this Agreement.
+
+3. SCOPE OF WORK
+Contractor shall mobilize wireline units and certified operators to perform logging,
+perforating, and plug-setting Services in accordance with API RP 67 and Company well
+control procedures.
+
+4. TERM
+This Agreement is effective for eighteen (18) months from the Effective Date.
+
+5. PAYMENT TERMS
+Day rates and per-job rates per Exhibit A, invoiced weekly, payable Net 30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Contractor under this Agreement shall not exceed USD
+1,800,000, except for claims arising from gross negligence, willful misconduct, or
+indemnification obligations under Section 7, which shall not be subject to this cap.
+
+7. INDEMNIFICATION
+Each party shall indemnify the other on a knock-for-knock basis for injury to its own
+personnel and damage to its own equipment, regardless of fault, consistent with
+standard oilfield indemnity practice.
+
+8. INSURANCE
+Contractor shall maintain Commercial General Liability of USD 2,000,000 per occurrence,
+Explosives/Perforating Liability of USD 5,000,000, and Umbrella Liability of USD
+5,000,000.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, including acts of war, terrorism, civil unrest, severe weather, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or other
+public health emergency constitutes an event of Force Majeure under this Section,
+entitling the affected party to suspend performance without penalty for the duration of
+the event upon written notice to the other party.
+
+10. CONFIDENTIALITY
+Well logs, perforating designs, and job data shall be treated as confidential
+information of Company.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after ten (10) days written
+notice. Company may terminate for convenience upon seven (7) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.

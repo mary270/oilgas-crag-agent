@@ -1,0 +1,63 @@
+MARINE VESSEL CHARTER AGREEMENT
+Contract No. MVC-2022-0273
+
+This Marine Vessel Charter Agreement ("Agreement") is entered into as of September 30,
+2022, between Continental Offshore Energy Corp. ("Company") and Bluewater Marine
+Support ("Owner"), for the time charter of offshore support vessels.
+
+1. PARTIES AND RECITALS
+Owner owns and operates a fleet of platform supply vessels (PSVs) and anchor handling
+tug supply (AHTS) vessels. Company requires such vessels to support its offshore
+production platforms.
+
+2. DEFINITIONS
+"Vessel" means the PSV or AHTS vessel chartered under a given Charter Order, together
+with its master and crew.
+
+3. SCOPE OF WORK
+Owner shall provide the Vessel, fully crewed, provisioned, and classed, to transport
+supplies, equipment, and personnel between shore base and Company offshore platforms as
+directed by Charter Orders.
+
+4. TERM
+This Agreement is effective for twenty-four (24) months from the Effective Date.
+
+5. PAYMENT TERMS
+Charter hire per day rate set forth in Exhibit A, invoiced monthly, payable Net 30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Owner under this Agreement shall not exceed USD 1,500,000,
+except for claims arising from gross negligence, willful misconduct, or pollution
+resulting from the Vessel, which shall be governed by applicable maritime law and
+international pollution conventions without regard to this cap.
+
+7. INDEMNIFICATION
+Each party shall indemnify the other for injury to its own personnel and loss of or
+damage to its own property, on a knock-for-knock basis, regardless of fault, in
+accordance with standard offshore marine indemnity practice.
+
+8. INSURANCE
+Owner shall maintain Hull and Machinery insurance, Protection and Indemnity (P&I) Club
+cover of not less than USD 500,000,000, and Charterers Legal Liability insurance as
+reasonably required by Company.
+
+9. FORCE MAJEURE
+Neither party shall be liable for failure or delay in performance caused by events
+beyond its reasonable control, including Acts of God, war, piracy, severe weather,
+port closures, or mechanical breakdown of the Vessel not caused by lack of maintenance.
+The parties shall notify each other promptly of any such event and shall use reasonable
+efforts to mitigate its impact on Vessel availability and schedule.
+
+10. CONFIDENTIALITY
+Charter rates, vessel schedules, and platform locations shall be treated as confidential
+and not disclosed to third parties without prior written consent.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any Charter Order for convenience upon seven (7) days
+notice, subject to payment of demobilization costs and any minimum charter period fees.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by general maritime law of the United States and, to the
+extent not inconsistent, the laws of the State of Louisiana. Disputes shall be resolved
+by binding arbitration in Houston, Texas under the AAA Maritime Arbitration Rules.

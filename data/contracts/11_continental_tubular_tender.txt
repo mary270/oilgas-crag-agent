@@ -1,0 +1,70 @@
+TUBULAR GOODS SUPPLY CONTRACT
+(Awarded pursuant to Invitation to Tender No. ITT-2023-0011)
+Contract No. TND-2023-0011
+
+This Tubular Goods Supply Contract ("Agreement") is entered into as of March 28, 2023,
+between Continental Basin Energy Corp. ("Company") and Continental Tubular Products
+("Supplier"), following the competitive tender process described below.
+
+1. TENDER BACKGROUND
+Company issued Invitation to Tender No. ITT-2023-0011 on January 10, 2023, for the
+supply of OCTG (oil country tubular goods) casing and tubing for its 2023 drilling
+program. Three (3) qualified bids were received and evaluated on price, delivery
+schedule, and technical compliance. Supplier was awarded the Contract based on its
+compliant bid dated February 5, 2023.
+
+2. DEFINITIONS
+"Contract Value" means USD 8,750,000, the total value of tubular goods to be supplied
+under this Agreement per the awarded bid schedule.
+
+3. SCOPE OF WORK
+Supplier shall manufacture and supply API 5CT casing and tubing in the grades, sizes,
+and quantities set forth in the Bid Schedule (Exhibit A), delivered to Company storage
+yards per the delivery schedule in Exhibit B.
+
+4. TERM
+This Agreement remains in effect until final delivery and acceptance of all tubular
+goods under the Bid Schedule, expected within fifteen (15) months of the Effective Date.
+
+5. PAYMENT TERMS
+Payment terms are Net 45 days from delivery and mill certificate acceptance, per
+delivery tranche.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Supplier under this Agreement shall not exceed the total
+Contract Value of USD 8,750,000, except for claims arising from defective tubulars
+causing well control incidents, which shall be governed by the indemnification
+obligations in Section 7 without regard to this cap.
+
+7. INDEMNIFICATION
+Supplier shall indemnify Company against third-party claims arising from manufacturing
+defects in the tubular goods that cause well failure, collapse, or loss of well
+integrity, provided the defect is established by mill certificate discrepancy or
+independent metallurgical testing.
+
+8. INSURANCE
+Supplier shall maintain Product Liability insurance of not less than USD 10,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including mill fires, steel shortages, transportation
+disruptions, or governmental trade restrictions (including tariffs or import
+quotas affecting OCTG supply). The parties expressly agree that an epidemic, pandemic,
+or public health emergency disrupting mill operations or logistics constitutes an
+event of Force Majeure under this Section, entitling Supplier to a corresponding
+extension of the delivery schedule for the duration of the disruption.
+
+10. CONFIDENTIALITY
+Bid pricing, mill sourcing, and delivery schedules shall be treated as confidential
+and shall not be disclosed except as required for regulatory or tax purposes.
+
+11. TERMINATION
+Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for tubulars already manufactured or in transit. Either party may terminate for
+uncured material breach after thirty (30) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.

@@ -1,0 +1,66 @@
+EQUIPMENT SUPPLY AND MAINTENANCE AGREEMENT
+Contract No. ESM-2023-0087
+
+This Equipment Supply and Maintenance Agreement ("Agreement") is made effective
+May 15, 2023, between Continental Basin Energy Corp. ("Company") and Meridian
+Oilfield Services Inc. ("Supplier").
+
+1. PARTIES AND RECITALS
+Supplier manufactures and services wellhead, BOP, and surface production equipment.
+Company wishes to procure such equipment and related maintenance services for its
+upstream operations.
+
+2. DEFINITIONS
+"Equipment" means the wellhead assemblies, blowout preventers, and surface production
+units listed in Exhibit A. "Contract Value" means USD 3,250,000, the aggregate purchase
+price and maintenance fees under this Agreement.
+
+3. SCOPE OF WORK
+Supplier shall design, manufacture, deliver, install, and provide preventive maintenance
+for the Equipment in accordance with API 6A and API 16A specifications.
+
+4. TERM
+This Agreement is effective for twenty-four (24) months from the Effective Date, with
+an option for Company to extend for one additional twelve (12) month period.
+
+5. PAYMENT TERMS
+Payment terms are 20% on order, 60% on delivery, 20% on commissioning acceptance. Net 45
+days from invoice date.
+
+6. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE AGGREGATE LIABILITY OF EITHER PARTY UNDER THIS AGREEMENT, WHETHER
+IN CONTRACT, TORT, OR OTHERWISE, EXCEED ONE HUNDRED PERCENT (100%) OF THE TOTAL CONTRACT
+VALUE OF USD 3,250,000. This limitation does not apply to indemnification obligations of
+Supplier for third-party bodily injury or death caused by defective Equipment, or to
+breach by either party of confidentiality obligations.
+
+7. INDEMNIFICATION
+Supplier shall indemnify Company against third-party claims arising from defects in the
+design, materials, or workmanship of the Equipment. Company shall indemnify Supplier
+against claims arising from modification of the Equipment by Company without the
+consent of Supplier.
+
+8. INSURANCE
+Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.
+
+9. FORCE MAJEURE
+Neither party is liable for failure to perform due to events beyond its reasonable
+control, including acts of God, war, civil unrest, government embargo, fire, flood, or
+labor disputes. The parties expressly agree that an epidemic, pandemic, quarantine order,
+or other public health emergency IS a covered Force Majeure event under this Section,
+entitling the affected party to a corresponding extension of delivery and performance
+deadlines for the duration of the event plus a reasonable ramp-up period.
+
+10. CONFIDENTIALITY
+Technical drawings, specifications, and pricing shall be treated as confidential and
+used solely for purposes of this Agreement.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience prior to commencement of manufacture,
+subject to reimbursement of reasonable engineering costs incurred by Supplier to date.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Oklahoma. Disputes shall be
+resolved by binding arbitration administered by the AAA in Tulsa, Oklahoma.

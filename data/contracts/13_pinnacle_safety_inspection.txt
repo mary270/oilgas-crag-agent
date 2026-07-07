@@ -1,0 +1,65 @@
+SAFETY AND INSPECTION SERVICES MASTER AGREEMENT
+Contract No. SIM-2023-0077
+
+This Safety and Inspection Services Master Agreement ("Agreement") is entered into as
+of May 30, 2023, between Continental Basin Energy Corp. ("Company") and Pinnacle
+Safety & Inspection ("Contractor").
+
+1. PARTIES AND RECITALS
+Contractor provides third-party safety oversight, non-destructive testing (NDT), and
+pressure vessel inspection services. Company requires such services to satisfy
+regulatory compliance and internal safety standards across its facilities.
+
+2. DEFINITIONS
+"Services" means safety oversight, NDT, and inspection services described in each Work
+Order issued under this Agreement.
+
+3. SCOPE OF WORK
+Contractor shall provide certified inspectors and safety personnel to perform NDT
+(ultrasonic, radiographic, magnetic particle), pressure vessel inspection, and on-site
+safety oversight in accordance with API 510/570/653 and Company HSE standards.
+
+4. TERM
+This Agreement is effective for twenty-four (24) months from the Effective Date.
+
+5. PAYMENT TERMS
+Day rates and per-inspection rates per Exhibit A, invoiced monthly, payable Net 30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Contractor under this Agreement shall not exceed USD
+750,000, except for claims arising from gross negligence, willful misconduct, or
+failure to identify a defect that Contractor knew or should reasonably have identified
+using industry-standard inspection methods, which shall not be subject to this cap.
+
+7. INDEMNIFICATION
+Contractor shall indemnify Company against third-party claims arising from the
+negligent performance of inspection Services. Company shall indemnify Contractor
+against claims arising from inaccurate as-built information provided by Company that
+Contractor reasonably relied upon.
+
+8. INSURANCE
+Contractor shall maintain Professional Liability (Errors and Omissions) of USD
+2,000,000 per occurrence and Commercial General Liability of USD 2,000,000 per
+occurrence.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as acts of war, terrorism, civil unrest, severe weather, or
+governmental action. For the avoidance of doubt, an epidemic, pandemic, or public
+health emergency shall NOT constitute an event of Force Majeure under this Agreement
+unless it results in a facility-wide access restriction imposed by Company or a
+governmental authority that physically prevents Contractor personnel from reaching the
+inspection site.
+
+10. CONFIDENTIALITY
+Inspection reports, findings, and facility data shall be treated as confidential
+information of Company.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial
+Arbitration Rules.

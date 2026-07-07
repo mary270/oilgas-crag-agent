@@ -1,0 +1,67 @@
+DRILLING FLUIDS MASTER SERVICE AGREEMENT
+Contract No. DFM-2023-0033
+
+This Drilling Fluids Master Service Agreement ("Agreement") is entered into as of
+February 14, 2023, between Continental Basin Energy Corp. ("Company") and Redrock
+Drilling Fluids ("Supplier").
+
+1. PARTIES AND RECITALS
+Supplier provides drilling fluid systems and mud engineering services. Company requires
+such services across multiple well locations in its drilling program.
+
+2. DEFINITIONS
+"Products" means drilling fluid systems and additives; "Services" means on-site mud
+engineering support.
+
+3. SCOPE OF WORK
+Supplier shall supply Products and provide certified mud engineers on a full-time basis
+per well as requested by Company, in accordance with the well program specifications.
+
+4. TERM
+This Agreement is effective for eighteen (18) months from the Effective Date.
+
+5. PAYMENT TERMS
+Pricing per Exhibit A, invoiced monthly, payable Net 30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,500,000, except for claims arising from gross negligence, willful misconduct, or
+indemnification obligations under Section 7.
+
+7. INDEMNIFICATION
+7.1 General Mutual Indemnity. Except as otherwise provided in this Section 7, each
+party shall indemnify, defend, and hold harmless the other party on a mutual basis for
+third-party claims for bodily injury, death, or property damage arising from the
+indemnifying party's negligent acts or omissions in the performance of this Agreement.
+
+7.2 Product Defects. Supplier shall indemnify Company against claims arising from
+contamination or defects in the Products.
+
+7.3 Well Control Incidents. Notwithstanding Section 7.1, Supplier shall indemnify,
+defend, and hold harmless Company, its affiliates, and their respective employees and
+contractors against any and all claims, losses, and liabilities of any kind arising
+from or related to a loss of well control, blowout, or formation damage occurring
+during the performance of Services, regardless of cause or fault, and Company shall
+have no indemnification obligation to Supplier of any kind arising from or related to
+such well control incidents under this Agreement.
+
+8. INSURANCE
+Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Umbrella Liability of USD 5,000,000.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, transportation disruptions, or
+governmental action affecting chemical supply.
+
+10. CONFIDENTIALITY
+Fluid formulations and well data shall be treated as confidential.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.

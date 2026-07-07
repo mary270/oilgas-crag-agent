@@ -1,0 +1,70 @@
+EQUIPMENT SUPPLY CONTRACT
+(Tender Response to Invitation to Tender No. ITT-2023-0019)
+Contract No. TND-2023-0019
+
+This Equipment Supply Contract ("Agreement") is entered into as of September 5, 2023,
+between Continental Basin Energy Corp. ("Company") and Sterling Valve & Flow Control
+("Supplier"), for the supply of gate valves, chokes, and flow control equipment.
+
+1. PARTIES AND RECITALS
+Supplier manufactures gate valves, chokes, and flow control equipment for upstream
+production facilities. Company awarded this Agreement pursuant to Invitation to Tender
+No. ITT-2023-0019 following competitive bid evaluation.
+
+2. DEFINITIONS
+"Equipment" means the gate valves, chokes, and flow control equipment described in the
+General Terms attached as Exhibit A and the Commercial Terms attached as Schedule A.
+
+3. SCOPE OF WORK
+Supplier shall manufacture, test, and deliver the Equipment in accordance with API 6D
+and API 6A specifications set forth in Exhibit A.
+
+4. TERM
+This Agreement remains in effect until final delivery and acceptance of all Equipment,
+expected within ten (10) months of the Effective Date.
+
+5.1 PAYMENT TERMS
+Net 45 days from delivery and acceptance testing.
+
+5.2 LIMITATION OF LIABILITY
+The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.
+
+7. INDEMNIFICATION
+Supplier shall indemnify Company against third-party claims arising from defects in the
+design, materials, or workmanship of the Equipment.
+
+8. INSURANCE
+Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including fire, flood, severe weather, strikes, or shortage of
+raw materials.
+
+10. CONFIDENTIALITY
+Design drawings and commercial terms shall be treated as confidential.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after thirty (30) days written
+notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.
+
+--------------------------------------------------------------------------------
+SCHEDULE A — COMMERCIAL TERMS
+(Incorporated into and forming part of Contract No. TND-2023-0019)
+
+Total Contract Value: USD 6,400,000
+Delivery Schedule: Per Exhibit B, staggered across four (4) quarterly tranches
+Liability Cap: In accordance with Section 12.4 of the General Terms and Conditions for
+Equipment Purchases (Rev. 3), the liability cap applicable to this tender award is
+USD 10,000,000, being the value negotiated during the tender clarification meeting of
+August 14, 2023 to reflect the increased scope of the awarded Equipment package
+relative to the original tender specification.
+Warranty Period: 24 months from acceptance.
+--------------------------------------------------------------------------------

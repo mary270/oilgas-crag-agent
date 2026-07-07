@@ -1,0 +1,80 @@
+ENGINEERING, PROCUREMENT AND CONSTRUCTION CONTRACT
+Contract No. EPC-2023-0021
+
+This Engineering, Procurement and Construction Contract ("Agreement") is entered into
+as of January 5, 2023, between Continental Basin Energy Corp. ("Company") and Ironclad
+EPC Group ("Contractor"), for the construction of a central gathering and processing
+facility.
+
+1. PARTIES AND RECITALS
+Contractor is an engineering, procurement, and construction firm specializing in
+midstream gas processing facilities. Company requires design and construction of a new
+central processing facility to handle field production.
+
+2. DEFINITIONS
+"Contract Price" means USD 42,000,000, the fixed lump-sum price for engineering,
+procurement, and construction of the Facility, as more particularly described in
+Exhibit A (Scope of Work) and Exhibit B (Technical Specifications).
+
+3. SCOPE OF WORK
+Contractor shall provide detailed engineering, procure long-lead equipment, construct,
+and commission the central processing facility, including inlet separation, dehydration,
+compression, and outlet metering systems, in accordance with the Technical
+Specifications and applicable ASME and API codes.
+
+4. TERM
+Contractor shall achieve Mechanical Completion within twenty-four (24) months of Notice
+to Proceed, and Substantial Completion within twenty-seven (27) months of Notice to
+Proceed, subject to extension for excusable delay.
+
+5. PAYMENT TERMS
+Milestone payments per the schedule of values in Exhibit C, payable Net 30 following
+Company approval of each milestone certificate. Retention of 5% held until final
+acceptance.
+
+6. LIMITATION OF LIABILITY
+Except as set out below, the aggregate liability of Contractor under this Agreement
+shall not exceed one hundred fifty percent (150%) of the Contract Price, i.e., USD
+63,000,000. This cap does NOT apply to: (a) liability for intellectual property
+infringement, (b) breach of confidentiality obligations under Section 10, (c) claims
+covered under indemnification obligations in Section 7, or (d) liquidated damages for
+schedule delay under Exhibit D, which are separately capped at 20% of the Contract
+Price.
+
+7. INDEMNIFICATION
+Contractor shall indemnify Company against third-party claims for bodily injury,
+death, or property damage arising from the negligent acts or omissions of Contractor,
+its subcontractors, or their personnel in the performance of the Work.
+
+8. INSURANCE
+Contractor shall maintain Builders Risk insurance for the full replacement value of the
+Facility, Commercial General Liability of USD 5,000,000 per occurrence, Professional
+Liability (Errors and Omissions) of USD 5,000,000, and Umbrella Liability of USD
+25,000,000.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay caused by an event of Force Majeure, defined to
+include acts of war, terrorism, civil unrest, earthquake, hurricane, and action of any
+governmental authority. An epidemic, pandemic, or public health emergency shall NOT
+constitute an event of Force Majeure under this Agreement unless a governmental
+authority having jurisdiction over the Site issues a mandatory order requiring
+suspension of construction activities at the Site, in which case the resulting delay
+shall be treated as excusable delay for schedule purposes only, with no adjustment to
+the Contract Price absent a separately negotiated Change Order.
+
+10. CONFIDENTIALITY
+All engineering designs, process data, and commercial terms of this Agreement are
+confidential and shall not be disclosed to third parties without prior written consent,
+except to subcontractors and vendors on a need-to-know basis under equivalent
+confidentiality obligations.
+
+11. TERMINATION
+Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Construction Industry
+Arbitration Rules, before a panel of three arbitrators.

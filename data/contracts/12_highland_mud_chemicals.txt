@@ -1,0 +1,60 @@
+DRILLING FLUIDS SUPPLY AGREEMENT
+Contract No. DFS-2022-0198
+
+This Drilling Fluids Supply Agreement ("Agreement") is entered into as of December 10,
+2022, between Continental Basin Energy Corp. ("Company") and Highland Mud & Chemicals
+("Supplier"), for the supply of drilling mud systems and additives.
+
+1. PARTIES AND RECITALS
+Supplier formulates and supplies water-based and oil-based drilling fluid systems and
+related additives. Company requires such fluids to support its drilling program.
+
+2. DEFINITIONS
+"Products" means the drilling fluid systems, additives, and related chemicals supplied
+under this Agreement, as described in the product catalog attached as Exhibit A.
+
+3. SCOPE OF WORK
+Supplier shall supply Products and provide on-site mud engineering support for each
+well as requested by Company, including fluid property monitoring and treatment
+recommendations.
+
+4. TERM
+This Agreement is effective for twenty-four (24) months from the Effective Date.
+
+5. PAYMENT TERMS
+Pricing per Exhibit A price list, invoiced monthly based on consumption, payable Net
+30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Supplier under this Agreement shall not exceed USD
+1,200,000, except for claims arising from formation damage or well control incidents
+caused by Product defects, which shall be addressed under the indemnification
+obligations in Section 7.
+
+7. INDEMNIFICATION
+Supplier shall indemnify Company against third-party claims arising from contamination
+or defects in the Products supplied. Company shall indemnify Supplier against claims
+arising from improper storage or mixing of Products by Company personnel contrary to
+Supplier instructions.
+
+8. INSURANCE
+Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Product Liability of USD 3,000,000 per occurrence.
+
+[Section 9 intentionally omitted from this Agreement — Force Majeure terms for
+drilling fluids supply are governed exclusively by the Master Framework Agreement
+DFS-MFA-2021 between the parties, dated January 2021, which is not attached to or
+incorporated by reference into this Agreement.]
+
+10. CONFIDENTIALITY
+Fluid formulations, mixing ratios, and pricing shall be treated as confidential trade
+secrets of Supplier and shall not be disclosed by Company to third parties.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Wyoming. Disputes shall be
+resolved by binding arbitration in Casper, Wyoming under the AAA Commercial
+Arbitration Rules.

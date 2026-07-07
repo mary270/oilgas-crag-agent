@@ -1,0 +1,67 @@
+HEAVY HAUL RIG TRANSPORT AGREEMENT
+Contract No. HHT-2023-0102
+
+This Heavy Haul Rig Transport Agreement ("Agreement") is entered into as of August 2,
+2023, between Continental Basin Energy Corp. ("Company") and Delta Rig Transport
+("Carrier"), for the rig-up and rig-down transport of drilling rigs between well
+locations.
+
+1. PARTIES AND RECITALS
+Carrier specializes in heavy haul transport of drilling rig components, including
+substructures, masts, and mud tanks. Company requires such transport services to move
+rigs between successive well locations on its drilling program.
+
+2. DEFINITIONS
+"Move" means the complete rig-down, transport, and rig-up of a drilling rig between two
+well locations, as scheduled by Company.
+
+3. SCOPE OF WORK
+Carrier shall provide heavy haul trucks, permits, escorts, and rigging crews necessary
+to safely transport rig components between locations in accordance with state DOT
+oversize/overweight regulations.
+
+4. TERM
+This Agreement is effective for twelve (12) months from the Effective Date, renewable
+by mutual written agreement.
+
+5. PAYMENT TERMS
+Fixed price per Move as set forth in Exhibit A, invoiced upon completion of each Move,
+payable Net 30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Carrier under this Agreement shall not exceed USD 4,000,000,
+except for claims arising from gross negligence, willful misconduct, or damage to
+third-party property or infrastructure caused by Carrier during transport, which shall
+not be subject to this cap.
+
+7. INDEMNIFICATION
+Carrier shall indemnify Company against third-party claims for damage to roads,
+bridges, utilities, or property caused by Carrier equipment or personnel during a Move.
+Company shall indemnify Carrier against claims arising from defective rig components
+furnished by Company for transport.
+
+8. INSURANCE
+Carrier shall maintain Auto Liability of USD 5,000,000 combined single limit, Cargo
+Liability of USD 3,000,000, and Umbrella Liability of USD 5,000,000.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, road or bridge closures, permit
+delays caused by governmental authorities, or civil unrest. For the avoidance of doubt,
+an epidemic, pandemic, or public health emergency shall NOT constitute an event of
+Force Majeure under this Agreement, as heavy haul transport operations are not
+materially dependent on public gatherings or shared workspaces; general workforce
+absenteeism related to illness shall be addressed through Carrier's standard staffing
+contingency plan rather than as an excused delay.
+
+10. CONFIDENTIALITY
+Move schedules, routes, and pricing shall be treated as confidential.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon ten (10) days notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.

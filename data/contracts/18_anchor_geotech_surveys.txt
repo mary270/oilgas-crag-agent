@@ -1,0 +1,64 @@
+GEOTECHNICAL AND SITE SURVEY SERVICES AGREEMENT
+Contract No. GTS-2023-0058
+
+This Geotechnical and Site Survey Services Agreement ("Agreement") is entered into as
+of April 1, 2023, between Continental Basin Energy Corp. ("Company") and Anchor Geotech
+Surveys ("Contractor").
+
+1. PARTIES AND RECITALS
+Contractor provides geotechnical investigation, soil boring, and site survey services.
+Company requires such services to support siting and foundation design for new pad
+sites and facilities.
+
+2. DEFINITIONS
+"Services" means geotechnical investigation, soil boring, topographic survey, and
+related site characterization services described in each Work Order.
+
+3. SCOPE OF WORK
+Contractor shall perform soil borings, laboratory testing, topographic surveys, and
+prepare geotechnical reports in accordance with ASTM standards and Company site
+development requirements.
+
+4. TERM
+This Agreement is effective for eighteen (18) months from the Effective Date.
+
+5. PAYMENT TERMS
+Fixed price per site as set forth in Exhibit A, invoiced upon delivery of the final
+report for each site, payable Net 30.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Contractor under this Agreement shall not exceed USD
+900,000, except for claims arising from gross negligence or willful misconduct in the
+preparation of geotechnical reports relied upon for foundation design.
+
+7. INDEMNIFICATION
+Contractor shall indemnify Company against third-party claims arising from negligent
+errors in geotechnical reports that result in foundation failure. Company shall
+indemnify Contractor against claims arising from inaccurate site access information
+provided by Company.
+
+8. INSURANCE
+Contractor shall maintain Professional Liability (Errors and Omissions) of USD
+2,000,000 per occurrence and Commercial General Liability of USD 1,000,000 per
+occurrence.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, flooding, or landowner access
+restrictions. The parties expressly agree that an epidemic, pandemic, or other public
+health emergency constitutes an event of Force Majeure under this Section, entitling
+Contractor to a corresponding extension of report delivery deadlines for the duration
+of the event.
+
+10. CONFIDENTIALITY
+Geotechnical reports and survey data shall be treated as confidential information of
+Company.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.

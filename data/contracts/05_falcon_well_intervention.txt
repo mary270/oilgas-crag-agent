@@ -1,0 +1,62 @@
+WELL INTERVENTION SERVICES AGREEMENT
+Contract No. WIS-2023-0199
+
+This Well Intervention Services Agreement ("Agreement") is entered into as of July 11,
+2023, between Continental Basin Energy Corp. ("Company") and Falcon Well Services
+("Contractor").
+
+1. PARTIES AND RECITALS
+Contractor provides coiled tubing, snubbing, and workover services for well intervention
+operations. Company requires such services to maintain production across its well
+inventory.
+
+2. DEFINITIONS
+"Services" means coiled tubing, snubbing, workover, and related well intervention
+services described in each Work Order.
+
+3. SCOPE OF WORK
+Contractor shall mobilize equipment and certified crews to perform well intervention
+Services in accordance with API RP 5C7 and Company well control procedures.
+
+4. TERM
+This Agreement is effective for eighteen (18) months from the Effective Date.
+
+5. PAYMENT TERMS
+Day rates and standby rates per Exhibit A. Net 30 days from invoice.
+
+6. LIMITATION OF LIABILITY
+The aggregate liability of Contractor under this Agreement shall not exceed USD
+2,000,000, except that this cap shall not apply to (a) claims arising from gross
+negligence or willful misconduct, (b) indemnification obligations under Section 7, or
+(c) breach of well control procedures resulting in a blowout or loss of well control.
+
+7. INDEMNIFICATION
+Each party shall indemnify the other on a knock-for-knock basis for injury to its own
+personnel and damage to its own equipment, regardless of fault, consistent with standard
+oilfield indemnity practice.
+
+8. INSURANCE
+Contractor shall maintain Control of Well insurance of USD 10,000,000, Commercial
+General Liability of USD 2,000,000, and Umbrella Liability of USD 5,000,000.
+
+9. FORCE MAJEURE
+Neither party shall be liable for failure or delay in performance caused by an event of
+Force Majeure, including acts of God, war, terrorism, riot, government action, or
+severe weather. The parties expressly agree that an epidemic, pandemic, quarantine
+restriction, or other public health emergency constitutes an event of Force Majeure
+under this Section, permitting either party to suspend performance without penalty for
+the duration of the event upon written notice to the other party.
+
+10. CONFIDENTIALITY
+Well data, logs, and performance data shall be treated as confidential information of
+Company and used by Contractor solely to perform this Agreement.
+
+11. TERMINATION
+Either party may terminate for uncured material breach after ten (10) days written
+notice. Company may terminate for convenience upon seven (7) days written notice,
+subject to payment of demobilization costs.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the State of Texas. Disputes shall be resolved
+by binding arbitration in Midland, Texas under the AAA Construction Industry Arbitration
+Rules.
