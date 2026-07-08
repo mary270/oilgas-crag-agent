@@ -12,7 +12,7 @@ corpus used in later phases.
 - [x] Phase 4 — LangGraph state machine
 - [x] Phase 5 — Synthesis + citation verification
 - [x] Phase 6 — FastAPI service
-- [ ] Phase 7 — Dockerize
+- [~] Phase 7 — Dockerize (code complete, NOT live-verified — see note below)
 - [ ] Phase 8 — Demo script
 
 ## Phase 1 — Synthetic Data
@@ -243,4 +243,53 @@ Live-tested with a running server: `/health` returns 200; `/query` verified with
 single filter, a combined `supplier`+`contract_type` filter, and no filter at all,
 all returning correct routes/citations/traces; `/ingest` re-verified as a regression
 check (ingested and then cleaned up a throwaway test contract).
+
+## Phase 7 — Dockerize
+
+**Status: code complete, NOT live-verified.** Docker Desktop's storage layer
+corrupted mid-build on this machine (a `docker compose build` hung for hours before
+failing with a filesystem I/O error inside the container, unrelated to anything in
+this repo — confirmed by `docker images` also failing with the same I/O error
+afterward). A `wsl --shutdown` + restart, then killing leftover zombie
+`com.docker.backend`/`docker-agent` processes and restarting again, did not recover
+it; Docker Desktop stopped launching at all on the second attempt. This needs a
+manual Troubleshoot → Clean/Purge Data reset (or reinstall) on this machine before
+the containers can actually be built and run — not something fixable from inside a
+Dockerfile.
+
+What IS verified without the engine running: `docker compose config` parses and
+resolves `docker-compose.yml` correctly (service graph, port mappings, volumes, env
+wiring all resolve as intended) — so the compose file itself is structurally sound;
+only the actual image build/run is unverified.
+
+- **`Dockerfile`** — single image for the FastAPI app, `python:3.11-slim` (matching
+  the local venv), installs `requirements.txt`, runs `uvicorn api.main:app` on 8000.
+- **`docker-compose.yml`** — two services, per the brief's explicit recommendation to
+  run Chroma as its own persistent service rather than embedded, to demonstrate
+  deployment topology:
+  - `chroma`: official `chromadb/chroma:0.5.23` image — pinned to the exact version
+    installed locally (`chromadb==0.5.23` in `requirements.txt`), not `:latest`,
+    because Chroma's HTTP API has changed across major versions and a client/server
+    mismatch would break silently. Named volume `chroma_data` for persistence.
+  - `api`: builds from the `Dockerfile`, `depends_on: chroma`, reads `GROQ_API_KEY`
+    (and optional model overrides) from `.env` via `env_file`, and gets
+    `CHROMA_HOST=chroma`/`CHROMA_PORT=8000` from compose `environment:` — these two
+    are infrastructure wiring, not user secrets, so they don't belong in `.env`.
+- **`ingestion/store.py`** now picks its Chroma client at runtime based on
+  `CHROMA_HOST`: unset → the embedded `PersistentClient` used by local dev in
+  Phases 2-6 (unchanged, still verified working); set (by `docker-compose.yml`) →
+  `HttpClient` talking to the `chroma` container. Same ingestion/query code path
+  either way — only the client construction branches.
+- **`.dockerignore`** excludes `.env`, `venv/`, `chroma/` (the local embedded data
+  dir — the containerized Chroma starts empty and needs its own ingestion run), and
+  `.git`.
+
+**To verify once Docker is healthy again:**
+```
+docker compose up --build -d
+docker compose exec api python -m ingestion.ingest   # populate the fresh Chroma container
+curl http://localhost:8000/health
+curl -X POST http://localhost:8000/query -H "Content-Type: application/json" \
+  -d '{"question": "What is the liability cap in the Falcon Well Services well intervention agreement?", "filters": {"supplier": "Falcon Well Services"}}'
+```
 
