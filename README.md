@@ -2,7 +2,20 @@
 
 Agentic, self-correcting RAG (CRAG) demo for querying oil & gas procurement contracts.
 See `data/contracts/MANIFEST.md` for the ground-truth quality map of the synthetic
-corpus used in later phases.
+corpus used in later phases, and `DEMO_SCRIPT.md` for a recorded-walkthrough script.
+
+## Why CRAG instead of a plain RAG + RAGAS eval
+
+RAGAS scores a pipeline's output *after the fact*. CRAG corrects retrieval quality
+*inline, before generation* — which matters more in a domain where a wrong clause
+citation is a real compliance/legal risk. CRAG's three-way retrieval grade
+(Correct/Incorrect/Ambiguous) maps directly onto how contract clauses actually fail
+in this corpus: some need exact-match retrieval (a clean liability cap), some need
+broader re-querying (a topic the clause never addresses), some are genuinely
+unresolvable from the text and the system should say so rather than guess (a cap
+deferred to an unattached schedule, or two conflicting figures in the same
+document). This is a system-design choice, not just running an eval suite after the
+fact — see `DEMO_SCRIPT.md` for the three example queries that exercise each branch.
 
 ## Status
 
@@ -13,7 +26,7 @@ corpus used in later phases.
 - [x] Phase 5 — Synthesis + citation verification
 - [x] Phase 6 — FastAPI service
 - [x] Phase 7 — Dockerize
-- [ ] Phase 8 — Demo script
+- [x] Phase 8 — Demo script
 
 ## Phase 1 — Synthetic Data
 
