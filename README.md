@@ -12,7 +12,7 @@ corpus used in later phases.
 - [x] Phase 4 — LangGraph state machine
 - [x] Phase 5 — Synthesis + citation verification
 - [x] Phase 6 — FastAPI service
-- [~] Phase 7 — Dockerize (code complete, NOT live-verified — see note below)
+- [x] Phase 7 — Dockerize
 - [ ] Phase 8 — Demo script
 
 ## Phase 1 — Synthetic Data
@@ -246,21 +246,28 @@ check (ingested and then cleaned up a throwaway test contract).
 
 ## Phase 7 — Dockerize
 
-**Status: code complete, NOT live-verified.** Docker Desktop's storage layer
-corrupted mid-build on this machine (a `docker compose build` hung for hours before
-failing with a filesystem I/O error inside the container, unrelated to anything in
-this repo — confirmed by `docker images` also failing with the same I/O error
-afterward). A `wsl --shutdown` + restart, then killing leftover zombie
-`com.docker.backend`/`docker-agent` processes and restarting again, did not recover
-it; Docker Desktop stopped launching at all on the second attempt. This needs a
-manual Troubleshoot → Clean/Purge Data reset (or reinstall) on this machine before
-the containers can actually be built and run — not something fixable from inside a
-Dockerfile.
+**Docker Desktop was broken on this machine** (its own WSL2/containerd storage
+corrupted independently of this repo — `docker images` itself failed with a
+filesystem I/O error, and a restart + zombie-process cleanup didn't recover it).
+Rather than deliver Phase 7 untested, the full stack was actually built and run
+using **Podman** as a drop-in alternative: its own separate VM (untouched by Docker
+Desktop's corruption), rootful mode (needed — rootless hit a cgroup permission
+error under `docker buildx`), native `podman build`/`podman run` instead of
+`docker compose` (a stale `buildx_buildkit_default` container from an earlier
+rootless attempt kept hanging health checks even after switching to rootful — native
+podman build sidesteps buildx entirely). No changes to `Dockerfile` or
+`docker-compose.yml` were needed for this — they're the deliverables either way;
+Podman was just the tool used to prove they work on this machine right now.
 
-What IS verified without the engine running: `docker compose config` parses and
-resolves `docker-compose.yml` correctly (service graph, port mappings, volumes, env
-wiring all resolve as intended) — so the compose file itself is structurally sound;
-only the actual image build/run is unverified.
+**Live-verified end to end:** built `oilgas-crag-agent-api` from the `Dockerfile`
+with no errors (confirms `chromadb`/`langgraph`/etc. install cleanly on Linux —
+the cp312-wheel gap from Phase 2 was Windows-specific, non-issue in the container);
+ran the `chroma` and `api` containers on a shared network exactly matching
+`docker-compose.yml`'s topology; `GET /health` returned 200; ran
+`python -m ingestion.ingest` inside the `api` container against the *empty*
+containerized Chroma and got the same 234 chunks across 18 contracts as local dev;
+`POST /query` returned a correct `correct`-route answer with a verified citation,
+identical in shape to the local-dev response from Phase 6.
 
 - **`Dockerfile`** — single image for the FastAPI app, `python:3.11-slim` (matching
   the local venv), installs `requirements.txt`, runs `uvicorn api.main:app` on 8000.
@@ -284,7 +291,8 @@ only the actual image build/run is unverified.
   dir — the containerized Chroma starts empty and needs its own ingestion run), and
   `.git`.
 
-**To verify once Docker is healthy again:**
+**To run it** (with a healthy Docker Desktop, or Podman with `$Env:DOCKER_HOST`
+pointed at its machine pipe — see `docker compose` docs for Podman equivalence):
 ```
 docker compose up --build -d
 docker compose exec api python -m ingestion.ingest   # populate the fresh Chroma container
