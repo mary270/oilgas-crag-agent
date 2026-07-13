@@ -1,16 +1,30 @@
 """FastAPI service: POST /query (backed by the Phase 4/5 LangGraph CRAG state
-machine), POST /ingest (Phase 2), GET /health."""
+machine), POST /ingest (Phase 2), GET /health, GET /filters (for the React
+frontend's filter dropdowns)."""
 
+import json
 from pathlib import Path
 
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 from graph.build import build_graph
 from ingestion.chunker import chunk_contract
 from ingestion.store import upsert_clauses
 
+CONTRACTS_DIR = Path(__file__).resolve().parent.parent / "data" / "contracts"
+
 app = FastAPI(title="Oil & Gas Contract CRAG Agent")
+
+# Vite's dev server origin. Scoped explicitly rather than "*" — this is a demo, but
+# there's no reason to wildcard CORS when the two dev origins are known and fixed.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 _graph = None
 
@@ -96,6 +110,25 @@ def query_contracts(req: QueryRequest) -> QueryResponse:
         correction_path_taken=final_state["correction_path_taken"],
         route=final_state["route"],
     )
+
+
+class FiltersResponse(BaseModel):
+    suppliers: list[str]
+    contract_types: list[str]
+
+
+@app.get("/filters", response_model=FiltersResponse)
+def list_filters() -> FiltersResponse:
+    """Distinct supplier/contract_type values from the corpus's metadata sidecars —
+    read directly from data/contracts/*.json rather than the vector store, so this
+    works even before ingestion has run and reflects the canonical corpus."""
+    suppliers: set[str] = set()
+    contract_types: set[str] = set()
+    for json_path in CONTRACTS_DIR.glob("*.json"):
+        metadata = json.loads(json_path.read_text(encoding="utf-8"))
+        suppliers.add(metadata["supplier"])
+        contract_types.add(metadata["contract_type"])
+    return FiltersResponse(suppliers=sorted(suppliers), contract_types=sorted(contract_types))
 
 
 @app.get("/health")

@@ -314,3 +314,43 @@ curl -X POST http://localhost:8000/query -H "Content-Type: application/json" \
   -d '{"question": "What is the liability cap in the Falcon Well Services well intervention agreement?", "filters": {"supplier": "Falcon Well Services"}}'
 ```
 
+## Frontend (React)
+
+`frontend/` — React + Vite + Tailwind CSS v4 single-page UI on top of the FastAPI
+backend, so the CRAG mechanism is demonstrable by clicking through the browser, not
+just curling the API. Not part of the original 8-phase brief; added afterward.
+
+```
+cd frontend
+npm install
+npm run dev          # http://localhost:5173, expects the API at :8000
+```
+
+Copy `frontend/.env.example` to `frontend/.env` to point at a different API URL.
+The backend needs `GET /filters` (added alongside this — scans
+`data/contracts/*.json` for distinct supplier/contract_type values) and CORS enabled
+for `localhost:5173` (both in `api/main.py`).
+
+- **`QueryForm`** — question textarea, supplier/contract-type filter dropdowns
+  (populated from `/filters`), and three "Try: X branch" buttons that one-click fill
+  in the exact three queries from `DEMO_SCRIPT.md`/`MANIFEST.md`.
+- **`RouteBadge`** — color-coded Correct/Incorrect/Ambiguous badge with a one-line
+  explanation of what that route means.
+- **`AnswerView`** — renders the synthesized answer with inline `[Supplier, Section
+  X]` citations as color-coded pills: green if the Phase 5 entailment check verified
+  it, red if it was flagged unsupported — the citation-verification step made
+  visible, not just present in the API response. Flagged claims also get their own
+  callout with the reason.
+- **`TraceView`** — the full `correction_path_taken` log as a collapsible,
+  color-coded step list (one color per node: retrieve/grade/route branch/synthesize/
+  verify_citations) — this is the brief's "make the correction visible, not a black
+  box" goal, now visual instead of raw log text.
+
+Live-verified in an actual browser (via Vite + FastAPI dev servers, both started
+through the project's `launch.json`): all three example buttons produce their
+expected route, the citation pills render with correct verified/unsupported
+coloring, and the Incorrect-branch example visibly surfaces the Phase 5 negative-
+claim entailment finding (one citation shown both as flagged and verified, because
+two different claims were attached to it with two different entailment outcomes —
+expected behavior, not a bug, per the note in `crag/citation_verify.py`).
+
