@@ -6,3 +6,4 @@ venv/
 chroma/
 frontend/node_modules/
 frontend/dist/
+ml/models/

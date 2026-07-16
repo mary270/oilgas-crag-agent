@@ -1,0 +1,1691 @@
+query,chunk_text,source_file,clause_id,heading,label
+What is/are the liability cap in the Apex Drilling Solutions Ltd. agreement?,"Except for liabilities arising from indemnification obligations under Section 7, breach
+of confidentiality, or gross negligence or willful misconduct, the aggregate liability of
+each party arising out of or relating to this Agreement shall not exceed the greater of
+(a) USD 5,000,000, or (b) the total fees paid to Contractor in the twelve (12) months
+immediately preceding the event giving rise to the claim. IN NO EVENT SHALL EITHER PARTY
+BE LIABLE FOR CONSEQUENTIAL, INDIRECT, SPECIAL, OR PUNITIVE DAMAGES.",01_apex_drilling_msa,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Apex Drilling Solutions Ltd. agreement?,"Company may terminate this Agreement, or any Work Order, for convenience upon thirty
+(30) days written notice, subject to payment of standby rates and demobilization costs.
+Either party may terminate for material uncured breach upon fifteen (15) days notice.",01_apex_drilling_msa,11,TERMINATION,incorrect
+What is/are the liability cap in the Apex Drilling Solutions Ltd. agreement?,"WELL INTERVENTION SERVICES AGREEMENT
+Contract No. WIS-2023-0199
+
+This Well Intervention Services Agreement (""Agreement"") is entered into as of July 11,
+2023, between Continental Basin Energy Corp. (""Company"") and Falcon Well Services
+(""Contractor"").",05_falcon_well_intervention,PREAMBLE,Preamble,incorrect
+What is/are the force majeure and pandemic coverage in the Apex Drilling Solutions Ltd. agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as: acts of war, sabotage, terrorism, riots, fire, flood, storm,
+earthquake, or action of any governmental authority. For the avoidance of doubt, an
+epidemic, pandemic, or other public health emergency SHALL NOT constitute an event of
+Force Majeure under this Agreement unless (i) it is declared a Public Health Emergency
+of International Concern by the World Health Organization, AND (ii) it directly and
+demonstrably prevents performance by the affected party despite commercially reasonable
+mitigation efforts. General economic hardship or reduced workforce availability alone
+shall not qualify.",01_apex_drilling_msa,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Apex Drilling Solutions Ltd. agreement?,"This Agreement is governed by the laws of the State of Texas, without regard to conflict
+of law principles. Disputes not resolved by good-faith negotiation within thirty (30)
+days shall be submitted to binding arbitration in Houston, Texas under the AAA
+Construction Industry Arbitration Rules.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.",01_apex_drilling_msa,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the force majeure and pandemic coverage in the Apex Drilling Solutions Ltd. agreement?,"Carrier shall provide heavy haul trucks, permits, escorts, and rigging crews necessary
+to safely transport rig components between locations in accordance with state DOT
+oversize/overweight regulations.",10_delta_rig_transport,3,SCOPE OF WORK,incorrect
+What is/are the indemnification obligations in the Apex Drilling Solutions Ltd. agreement?,"Each party shall indemnify, defend, and hold harmless the other party, its affiliates,
+and their respective employees from third-party claims for bodily injury or property
+damage to the extent caused by the personnel, equipment, or negligent acts of the
+indemnifying party, on a ""knock-for-knock"" basis consistent with industry-standard oilfield
+indemnity practice.",01_apex_drilling_msa,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Apex Drilling Solutions Ltd. agreement?,"Contractor shall furnish drilling rigs, crews, and associated equipment to drill,
+complete, and abandon wells as specified in each Work Order, in accordance with API
+RP 54 safety standards and Company's drilling program.",01_apex_drilling_msa,3,SCOPE OF WORK,incorrect
+What is/are the indemnification obligations in the Apex Drilling Solutions Ltd. agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any Charter Order for convenience upon seven (7) days
+notice, subject to payment of demobilization costs and any minimum charter period fees.",06_bluewater_marine_charter,11,TERMINATION,incorrect
+What is/are the termination terms in the Apex Drilling Solutions Ltd. agreement?,"Company may terminate this Agreement, or any Work Order, for convenience upon thirty
+(30) days written notice, subject to payment of standby rates and demobilization costs.
+Either party may terminate for material uncured breach upon fifteen (15) days notice.",01_apex_drilling_msa,11,TERMINATION,correct
+What is/are the termination terms in the Apex Drilling Solutions Ltd. agreement?,"Company operates onshore oil and gas leases in the Permian Basin and requires drilling
+rig services on a call-out basis. Contractor owns and operates a fleet of land drilling
+rigs and provides certified crews. The parties enter this Agreement to govern all Work
+Orders issued during the Term.",01_apex_drilling_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the termination terms in the Apex Drilling Solutions Ltd. agreement?,"Neither party is liable for delay or non-performance caused by events beyond its
+reasonable control, including severe weather, road closures, fuel shortages, labor
+disputes, or governmental restrictions on transport.",04_vantage_transport_logistics_msa,9,FORCE MAJEURE,incorrect
+What is/are the insurance requirements in the Apex Drilling Solutions Ltd. agreement?,"Contractor shall maintain Commercial General Liability (USD 2,000,000 per occurrence),
+Workers Compensation (statutory limits), Employers Liability (USD 1,000,000), Auto
+Liability (USD 1,000,000), and Umbrella/Excess Liability (USD 10,000,000).",01_apex_drilling_msa,8,INSURANCE,correct
+What is/are the insurance requirements in the Apex Drilling Solutions Ltd. agreement?,"Except for liabilities arising from indemnification obligations under Section 7, breach
+of confidentiality, or gross negligence or willful misconduct, the aggregate liability of
+each party arising out of or relating to this Agreement shall not exceed the greater of
+(a) USD 5,000,000, or (b) the total fees paid to Contractor in the twelve (12) months
+immediately preceding the event giving rise to the claim. IN NO EVENT SHALL EITHER PARTY
+BE LIABLE FOR CONSEQUENTIAL, INDIRECT, SPECIAL, OR PUNITIVE DAMAGES.",01_apex_drilling_msa,6,LIMITATION OF LIABILITY,correct
+What is/are the insurance requirements in the Apex Drilling Solutions Ltd. agreement?,"EQUIPMENT SUPPLY CONTRACT
+Contract No. PEC-2022-0311
+
+This Equipment Supply Contract (""Agreement"") is entered into as of November 8, 2022,
+between Continental Basin Energy Corp. (""Company"") and Petrotech Equipment Co.
+(""Supplier""), for the supply of choke manifolds and separator skids.",03_petrotech_equipment_supply,PREAMBLE,Preamble,incorrect
+What is/are the governing law in the Apex Drilling Solutions Ltd. agreement?,"This Agreement is governed by the laws of the State of Texas, without regard to conflict
+of law principles. Disputes not resolved by good-faith negotiation within thirty (30)
+days shall be submitted to binding arbitration in Houston, Texas under the AAA
+Construction Industry Arbitration Rules.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.",01_apex_drilling_msa,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Apex Drilling Solutions Ltd. agreement?,"Company operates onshore oil and gas leases in the Permian Basin and requires drilling
+rig services on a call-out basis. Contractor owns and operates a fleet of land drilling
+rigs and provides certified crews. The parties enter this Agreement to govern all Work
+Orders issued during the Term.",01_apex_drilling_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the governing law in the Apex Drilling Solutions Ltd. agreement?,"Contractor shall provide lodging, three meals per day, laundry, and janitorial services
+for up to two hundred (200) personnel per Camp, in accordance with the food safety and
+occupancy standards set out in Exhibit A.",08_summit_catering_camp,3,SCOPE OF WORK,incorrect
+What is/are the payment terms in the Apex Drilling Solutions Ltd. agreement?,"Company shall pay Contractor the day rates set forth in Exhibit A within thirty (30) days
+of receipt of a correct invoice. Late payments accrue interest at 1.5% per month.",01_apex_drilling_msa,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Apex Drilling Solutions Ltd. agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as: acts of war, sabotage, terrorism, riots, fire, flood, storm,
+earthquake, or action of any governmental authority. For the avoidance of doubt, an
+epidemic, pandemic, or other public health emergency SHALL NOT constitute an event of
+Force Majeure under this Agreement unless (i) it is declared a Public Health Emergency
+of International Concern by the World Health Organization, AND (ii) it directly and
+demonstrably prevents performance by the affected party despite commercially reasonable
+mitigation efforts. General economic hardship or reduced workforce availability alone
+shall not qualify.",01_apex_drilling_msa,9,FORCE MAJEURE,incorrect
+What is/are the payment terms in the Apex Drilling Solutions Ltd. agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",02_meridian_equipment_supply,8,INSURANCE,incorrect
+What is/are the confidentiality obligations in the Apex Drilling Solutions Ltd. agreement?,"Each party shall keep confidential all non-public technical, commercial, and well data
+disclosed by the other party, and shall not disclose such information to third parties
+without prior written consent, except as required by law.",01_apex_drilling_msa,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Apex Drilling Solutions Ltd. agreement?,"Contractor shall furnish drilling rigs, crews, and associated equipment to drill,
+complete, and abandon wells as specified in each Work Order, in accordance with API
+RP 54 safety standards and Company's drilling program.",01_apex_drilling_msa,3,SCOPE OF WORK,incorrect
+What is/are the confidentiality obligations in the Apex Drilling Solutions Ltd. agreement?,"Contractor shall mobilize wireline units and certified operators to perform logging,
+perforating, and plug-setting Services in accordance with API RP 67 and Company well
+control procedures.",15_cascade_wireline_services,3,SCOPE OF WORK,incorrect
+What is/are the liability cap in the Meridian Oilfield Services Inc. agreement?,"IN NO EVENT SHALL THE AGGREGATE LIABILITY OF EITHER PARTY UNDER THIS AGREEMENT, WHETHER
+IN CONTRACT, TORT, OR OTHERWISE, EXCEED ONE HUNDRED PERCENT (100%) OF THE TOTAL CONTRACT
+VALUE OF USD 3,250,000. This limitation does not apply to indemnification obligations of
+Supplier for third-party bodily injury or death caused by defective Equipment, or to
+breach by either party of confidentiality obligations.",02_meridian_equipment_supply,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Meridian Oilfield Services Inc. agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",02_meridian_equipment_supply,8,INSURANCE,correct
+What is/are the liability cap in the Meridian Oilfield Services Inc. agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.",10_delta_rig_transport,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the force majeure and pandemic coverage in the Meridian Oilfield Services Inc. agreement?,"Neither party is liable for failure to perform due to events beyond its reasonable
+control, including acts of God, war, civil unrest, government embargo, fire, flood, or
+labor disputes. The parties expressly agree that an epidemic, pandemic, quarantine order,
+or other public health emergency IS a covered Force Majeure event under this Section,
+entitling the affected party to a corresponding extension of delivery and performance
+deadlines for the duration of the event plus a reasonable ramp-up period.",02_meridian_equipment_supply,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Meridian Oilfield Services Inc. agreement?,"EQUIPMENT SUPPLY AND MAINTENANCE AGREEMENT
+Contract No. ESM-2023-0087
+
+This Equipment Supply and Maintenance Agreement (""Agreement"") is made effective
+May 15, 2023, between Continental Basin Energy Corp. (""Company"") and Meridian
+Oilfield Services Inc. (""Supplier"").",02_meridian_equipment_supply,PREAMBLE,Preamble,incorrect
+What is/are the force majeure and pandemic coverage in the Meridian Oilfield Services Inc. agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.",07_ironclad_epc,11,TERMINATION,incorrect
+What is/are the indemnification obligations in the Meridian Oilfield Services Inc. agreement?,"Supplier shall indemnify Company against third-party claims arising from defects in the
+design, materials, or workmanship of the Equipment. Company shall indemnify Supplier
+against claims arising from modification of the Equipment by Company without the
+consent of Supplier.",02_meridian_equipment_supply,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Meridian Oilfield Services Inc. agreement?,"IN NO EVENT SHALL THE AGGREGATE LIABILITY OF EITHER PARTY UNDER THIS AGREEMENT, WHETHER
+IN CONTRACT, TORT, OR OTHERWISE, EXCEED ONE HUNDRED PERCENT (100%) OF THE TOTAL CONTRACT
+VALUE OF USD 3,250,000. This limitation does not apply to indemnification obligations of
+Supplier for third-party bodily injury or death caused by defective Equipment, or to
+breach by either party of confidentiality obligations.",02_meridian_equipment_supply,6,LIMITATION OF LIABILITY,correct
+What is/are the indemnification obligations in the Meridian Oilfield Services Inc. agreement?,This Agreement is effective for twenty-four (24) months from the Effective Date.,12_highland_mud_chemicals,4,TERM,incorrect
+What is/are the termination terms in the Meridian Oilfield Services Inc. agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience prior to commencement of manufacture,
+subject to reimbursement of reasonable engineering costs incurred by Supplier to date.",02_meridian_equipment_supply,11,TERMINATION,correct
+What is/are the termination terms in the Meridian Oilfield Services Inc. agreement?,"""Equipment"" means the wellhead assemblies, blowout preventers, and surface production
+units listed in Exhibit A. ""Contract Value"" means USD 3,250,000, the aggregate purchase
+price and maintenance fees under this Agreement.",02_meridian_equipment_supply,2,DEFINITIONS,incorrect
+What is/are the termination terms in the Meridian Oilfield Services Inc. agreement?,"This Agreement is governed by the laws of the State of North Dakota. Disputes shall be
+resolved in the state or federal courts located in Williams County, North Dakota.",08_summit_catering_camp,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the insurance requirements in the Meridian Oilfield Services Inc. agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",02_meridian_equipment_supply,8,INSURANCE,correct
+What is/are the insurance requirements in the Meridian Oilfield Services Inc. agreement?,"Payment terms are 20% on order, 60% on delivery, 20% on commissioning acceptance. Net 45
+days from invoice date.",02_meridian_equipment_supply,5,PAYMENT TERMS,incorrect
+What is/are the insurance requirements in the Meridian Oilfield Services Inc. agreement?,"Contractor provides coiled tubing, snubbing, and workover services for well intervention
+operations. Company requires such services to maintain production across its well
+inventory.",05_falcon_well_intervention,1,PARTIES AND RECITALS,incorrect
+What is/are the governing law in the Meridian Oilfield Services Inc. agreement?,"This Agreement is governed by the laws of the State of Oklahoma. Disputes shall be
+resolved by binding arbitration administered by the AAA in Tulsa, Oklahoma.",02_meridian_equipment_supply,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Meridian Oilfield Services Inc. agreement?,"IN NO EVENT SHALL THE AGGREGATE LIABILITY OF EITHER PARTY UNDER THIS AGREEMENT, WHETHER
+IN CONTRACT, TORT, OR OTHERWISE, EXCEED ONE HUNDRED PERCENT (100%) OF THE TOTAL CONTRACT
+VALUE OF USD 3,250,000. This limitation does not apply to indemnification obligations of
+Supplier for third-party bodily injury or death caused by defective Equipment, or to
+breach by either party of confidentiality obligations.",02_meridian_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is/are the governing law in the Meridian Oilfield Services Inc. agreement?,Day rates and standby rates per Exhibit A. Net 30 days from invoice.,05_falcon_well_intervention,5,PAYMENT TERMS,incorrect
+What is/are the payment terms in the Meridian Oilfield Services Inc. agreement?,"Payment terms are 20% on order, 60% on delivery, 20% on commissioning acceptance. Net 45
+days from invoice date.",02_meridian_equipment_supply,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Meridian Oilfield Services Inc. agreement?,"IN NO EVENT SHALL THE AGGREGATE LIABILITY OF EITHER PARTY UNDER THIS AGREEMENT, WHETHER
+IN CONTRACT, TORT, OR OTHERWISE, EXCEED ONE HUNDRED PERCENT (100%) OF THE TOTAL CONTRACT
+VALUE OF USD 3,250,000. This limitation does not apply to indemnification obligations of
+Supplier for third-party bodily injury or death caused by defective Equipment, or to
+breach by either party of confidentiality obligations.",02_meridian_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is/are the payment terms in the Meridian Oilfield Services Inc. agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.",10_delta_rig_transport,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the confidentiality obligations in the Meridian Oilfield Services Inc. agreement?,"Technical drawings, specifications, and pricing shall be treated as confidential and
+used solely for purposes of this Agreement.",02_meridian_equipment_supply,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Meridian Oilfield Services Inc. agreement?,"EQUIPMENT SUPPLY AND MAINTENANCE AGREEMENT
+Contract No. ESM-2023-0087
+
+This Equipment Supply and Maintenance Agreement (""Agreement"") is made effective
+May 15, 2023, between Continental Basin Energy Corp. (""Company"") and Meridian
+Oilfield Services Inc. (""Supplier"").",02_meridian_equipment_supply,PREAMBLE,Preamble,incorrect
+What is/are the confidentiality obligations in the Meridian Oilfield Services Inc. agreement?,"Owner shall maintain Hull and Machinery insurance, Protection and Indemnity (P&I) Club
+cover of not less than USD 1,000,000,000, and Charterers Legal Liability insurance as
+reasonably required by Company.",16_titan_offshore_support_vessel,8,INSURANCE,incorrect
+What is/are the liability cap in the Petrotech Equipment Co. agreement?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is/are the liability cap in the Petrotech Equipment Co. agreement?,"Supplier is a manufacturer of surface processing equipment for onshore production
+facilities. Company requires such equipment for a new pad site build-out.",03_petrotech_equipment_supply,1,PARTIES AND RECITALS,incorrect
+What is/are the liability cap in the Petrotech Equipment Co. agreement?,"Supplier provides drilling fluid systems and mud engineering services. Company requires
+such services across multiple well locations in its drilling program.",14_redrock_drilling_fluids_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the force majeure and pandemic coverage in the Petrotech Equipment Co. agreement?,"Neither party shall be liable for any failure or delay in performance resulting from
+causes beyond its reasonable control, including fire, flood, severe weather, strikes,
+government action, or shortage of materials or transportation. The affected party shall
+notify the other party promptly and use reasonable efforts to resume performance.",03_petrotech_equipment_supply,9,FORCE MAJEURE,incorrect
+What is/are the force majeure and pandemic coverage in the Petrotech Equipment Co. agreement?,"Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence and
+Product Liability of USD 3,000,000 per occurrence.",03_petrotech_equipment_supply,8,INSURANCE,incorrect
+What is/are the force majeure and pandemic coverage in the Petrotech Equipment Co. agreement?,"Bid pricing, mill sourcing, and delivery schedules shall be treated as confidential
+and shall not be disclosed except as required for regulatory or tax purposes.",11_continental_tubular_tender,10,CONFIDENTIALITY,incorrect
+What is/are the indemnification obligations in the Petrotech Equipment Co. agreement?,"Supplier shall indemnify Company for third-party claims resulting from defects in
+Equipment design or fabrication. Company shall indemnify Supplier for claims resulting
+from site conditions provided by Company that deviate materially from the specifications
+furnished to Supplier prior to fabrication.",03_petrotech_equipment_supply,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Petrotech Equipment Co. agreement?,"Design drawings, fabrication methods, and commercial terms shall remain confidential and
+shall not be disclosed to third parties without prior written consent.",03_petrotech_equipment_supply,10,CONFIDENTIALITY,incorrect
+What is/are the indemnification obligations in the Petrotech Equipment Co. agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as acts of war, terrorism, civil unrest, severe weather, or
+governmental action. For the avoidance of doubt, an epidemic, pandemic, or public
+health emergency shall NOT constitute an event of Force Majeure under this Agreement
+unless it results in a facility-wide access restriction imposed by Company or a
+governmental authority that physically prevents Contractor personnel from reaching the
+inspection site.",13_pinnacle_safety_inspection,9,FORCE MAJEURE,incorrect
+What is/are the termination terms in the Petrotech Equipment Co. agreement?,"Company may terminate for convenience upon fifteen (15) days written notice, subject to
+payment for work completed and materials committed to date. Either party may terminate
+for uncured material breach after thirty (30) days written notice.",03_petrotech_equipment_supply,11,TERMINATION,correct
+What is/are the termination terms in the Petrotech Equipment Co. agreement?,"Supplier shall design, fabricate, test, and deliver the Equipment to the pad site
+location(s) designated by Company, and shall provide commissioning support.",03_petrotech_equipment_supply,3,SCOPE OF WORK,incorrect
+What is/are the termination terms in the Petrotech Equipment Co. agreement?,"TRANSPORTATION AND LOGISTICS MASTER SERVICES AGREEMENT
+Contract No. TLM-2023-0056
+
+This Transportation and Logistics Master Services Agreement (""Agreement"") is entered
+into as of February 20, 2023, between Continental Basin Energy Corp. (""Company"") and
+Vantage Energy Logistics LLC (""Carrier"").",04_vantage_transport_logistics_msa,PREAMBLE,Preamble,incorrect
+What is/are the insurance requirements in the Petrotech Equipment Co. agreement?,"Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence and
+Product Liability of USD 3,000,000 per occurrence.",03_petrotech_equipment_supply,8,INSURANCE,correct
+What is/are the insurance requirements in the Petrotech Equipment Co. agreement?,"Company may terminate for convenience upon fifteen (15) days written notice, subject to
+payment for work completed and materials committed to date. Either party may terminate
+for uncured material breach after thirty (30) days written notice.",03_petrotech_equipment_supply,11,TERMINATION,incorrect
+What is/are the insurance requirements in the Petrotech Equipment Co. agreement?,"This Agreement is governed by the laws of the State of Colorado. Disputes shall be
+resolved by binding arbitration in Denver, Colorado under the AAA Commercial
+Arbitration Rules.",09_northstar_pipeline_maintenance,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the governing law in the Petrotech Equipment Co. agreement?,"This Agreement is governed by the laws of the State of Louisiana. Disputes shall be
+resolved by binding arbitration in New Orleans, Louisiana under the AAA Commercial
+Arbitration Rules.",03_petrotech_equipment_supply,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Petrotech Equipment Co. agreement?,"This Agreement remains in effect until final acceptance of all Equipment deliverables,
+expected within twelve (12) months of the Effective Date.",03_petrotech_equipment_supply,4,TERM,incorrect
+What is/are the governing law in the Petrotech Equipment Co. agreement?,"Carrier shall transport materials, equipment, personnel, and fluids as directed by
+Service Orders, using DOT-compliant vehicles and drivers holding valid commercial
+licenses and hazmat endorsements where required.",04_vantage_transport_logistics_msa,3,SCOPE OF WORK,incorrect
+What is/are the payment terms in the Petrotech Equipment Co. agreement?,"Net 30 days from delivery and acceptance. Retention of 10% held until commissioning
+sign-off.",03_petrotech_equipment_supply,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Petrotech Equipment Co. agreement?,"Supplier is a manufacturer of surface processing equipment for onshore production
+facilities. Company requires such equipment for a new pad site build-out.",03_petrotech_equipment_supply,1,PARTIES AND RECITALS,incorrect
+What is/are the payment terms in the Petrotech Equipment Co. agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,14_redrock_drilling_fluids_msa,4,TERM,incorrect
+What is/are the confidentiality obligations in the Petrotech Equipment Co. agreement?,"Design drawings, fabrication methods, and commercial terms shall remain confidential and
+shall not be disclosed to third parties without prior written consent.",03_petrotech_equipment_supply,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Petrotech Equipment Co. agreement?,"Supplier shall indemnify Company for third-party claims resulting from defects in
+Equipment design or fabrication. Company shall indemnify Supplier for claims resulting
+from site conditions provided by Company that deviate materially from the specifications
+furnished to Supplier prior to fabrication.",03_petrotech_equipment_supply,7,INDEMNIFICATION,incorrect
+What is/are the confidentiality obligations in the Petrotech Equipment Co. agreement?,"""Services"" means safety oversight, NDT, and inspection services described in each Work
+Order issued under this Agreement.",13_pinnacle_safety_inspection,2,DEFINITIONS,incorrect
+What is/are the liability cap in the Vantage Energy Logistics LLC agreement?,"[RESERVED — see Amendment No. 1 to this Agreement for the negotiated liability
+allocation between the parties. Amendment No. 1 has not yet been executed as of the
+Effective Date.]",04_vantage_transport_logistics_msa,6,LIMITATION OF LIABILITY,incorrect
+What is/are the liability cap in the Vantage Energy Logistics LLC agreement?,"Rates per Service Order, invoiced weekly, payable Net 30 from invoice date.",04_vantage_transport_logistics_msa,5,PAYMENT TERMS,incorrect
+What is/are the liability cap in the Vantage Energy Logistics LLC agreement?,"Contractor shall provide certified inspectors and safety personnel to perform NDT
+(ultrasonic, radiographic, magnetic particle), pressure vessel inspection, and on-site
+safety oversight in accordance with API 510/570/653 and Company HSE standards.",13_pinnacle_safety_inspection,3,SCOPE OF WORK,incorrect
+What is/are the force majeure and pandemic coverage in the Vantage Energy Logistics LLC agreement?,"Neither party is liable for delay or non-performance caused by events beyond its
+reasonable control, including severe weather, road closures, fuel shortages, labor
+disputes, or governmental restrictions on transport.",04_vantage_transport_logistics_msa,9,FORCE MAJEURE,incorrect
+What is/are the force majeure and pandemic coverage in the Vantage Energy Logistics LLC agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any single Service Order for convenience upon twenty-four
+(24) hours notice.",04_vantage_transport_logistics_msa,11,TERMINATION,incorrect
+What is/are the force majeure and pandemic coverage in the Vantage Energy Logistics LLC agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon ten (10) days notice.",10_delta_rig_transport,11,TERMINATION,incorrect
+What is/are the indemnification obligations in the Vantage Energy Logistics LLC agreement?,"Carrier shall indemnify Company for third-party claims arising from spills, accidents,
+or cargo damage caused by the negligence of Carrier personnel during transport. Company
+shall indemnify Carrier for claims arising from defective packaging or mislabeling of
+materials tendered by Company for transport.",04_vantage_transport_logistics_msa,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Vantage Energy Logistics LLC agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any single Service Order for convenience upon twenty-four
+(24) hours notice.",04_vantage_transport_logistics_msa,11,TERMINATION,incorrect
+What is/are the indemnification obligations in the Vantage Energy Logistics LLC agreement?,"Neither party shall be liable for any failure or delay in performance resulting from
+causes beyond its reasonable control, including fire, flood, severe weather, strikes,
+government action, or shortage of materials or transportation. The affected party shall
+notify the other party promptly and use reasonable efforts to resume performance.",03_petrotech_equipment_supply,9,FORCE MAJEURE,incorrect
+What is/are the termination terms in the Vantage Energy Logistics LLC agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any single Service Order for convenience upon twenty-four
+(24) hours notice.",04_vantage_transport_logistics_msa,11,TERMINATION,correct
+What is/are the termination terms in the Vantage Energy Logistics LLC agreement?,"Route information, volumes, and pricing shall be kept confidential and used solely to
+perform this Agreement.",04_vantage_transport_logistics_msa,10,CONFIDENTIALITY,incorrect
+What is/are the termination terms in the Vantage Energy Logistics LLC agreement?,"Contractor shall maintain Builders Risk insurance for the full replacement value of the
+Facility, Commercial General Liability of USD 5,000,000 per occurrence, Professional
+Liability (Errors and Omissions) of USD 5,000,000, and Umbrella Liability of USD
+25,000,000.",07_ironclad_epc,8,INSURANCE,incorrect
+What is/are the insurance requirements in the Vantage Energy Logistics LLC agreement?,"Carrier shall maintain Auto Liability of USD 2,000,000 combined single limit,
+Cargo/Pollution Liability of USD 1,000,000, and Workers Compensation at statutory limits.",04_vantage_transport_logistics_msa,8,INSURANCE,correct
+What is/are the insurance requirements in the Vantage Energy Logistics LLC agreement?,"This Agreement is governed by the laws of the State of New Mexico. Disputes shall be
+resolved in the state or federal courts located in Lea County, New Mexico.",04_vantage_transport_logistics_msa,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the insurance requirements in the Vantage Energy Logistics LLC agreement?,"""Services"" means inline inspection, integrity digs, coating repair, cathodic protection,
+and related pipeline maintenance services described in each Work Order.",09_northstar_pipeline_maintenance,2,DEFINITIONS,incorrect
+What is/are the governing law in the Vantage Energy Logistics LLC agreement?,"This Agreement is governed by the laws of the State of New Mexico. Disputes shall be
+resolved in the state or federal courts located in Lea County, New Mexico.",04_vantage_transport_logistics_msa,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Vantage Energy Logistics LLC agreement?,"Carrier shall indemnify Company for third-party claims arising from spills, accidents,
+or cargo damage caused by the negligence of Carrier personnel during transport. Company
+shall indemnify Carrier for claims arising from defective packaging or mislabeling of
+materials tendered by Company for transport.",04_vantage_transport_logistics_msa,7,INDEMNIFICATION,incorrect
+What is/are the governing law in the Vantage Energy Logistics LLC agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,14_redrock_drilling_fluids_msa,4,TERM,incorrect
+What is/are the payment terms in the Vantage Energy Logistics LLC agreement?,"Rates per Service Order, invoiced weekly, payable Net 30 from invoice date.",04_vantage_transport_logistics_msa,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Vantage Energy Logistics LLC agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any single Service Order for convenience upon twenty-four
+(24) hours notice.",04_vantage_transport_logistics_msa,11,TERMINATION,incorrect
+What is/are the payment terms in the Vantage Energy Logistics LLC agreement?,"Pipeline integrity data, inspection results, and maintenance schedules shall be treated
+as confidential and used solely to perform this Agreement.",09_northstar_pipeline_maintenance,10,CONFIDENTIALITY,incorrect
+What is/are the confidentiality obligations in the Vantage Energy Logistics LLC agreement?,"Route information, volumes, and pricing shall be kept confidential and used solely to
+perform this Agreement.",04_vantage_transport_logistics_msa,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Vantage Energy Logistics LLC agreement?,"Rates per Service Order, invoiced weekly, payable Net 30 from invoice date.",04_vantage_transport_logistics_msa,5,PAYMENT TERMS,incorrect
+What is/are the confidentiality obligations in the Vantage Energy Logistics LLC agreement?,"Supplier shall design, manufacture, deliver, install, and provide preventive maintenance
+for the Equipment in accordance with API 6A and API 16A specifications.",02_meridian_equipment_supply,3,SCOPE OF WORK,incorrect
+What is/are the liability cap in the Falcon Well Services agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+2,000,000, except that this cap shall not apply to (a) claims arising from gross
+negligence or willful misconduct, (b) indemnification obligations under Section 7, or
+(c) breach of well control procedures resulting in a blowout or loss of well control.",05_falcon_well_intervention,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Falcon Well Services agreement?,"WELL INTERVENTION SERVICES AGREEMENT
+Contract No. WIS-2023-0199
+
+This Well Intervention Services Agreement (""Agreement"") is entered into as of July 11,
+2023, between Continental Basin Energy Corp. (""Company"") and Falcon Well Services
+(""Contractor"").",05_falcon_well_intervention,PREAMBLE,Preamble,incorrect
+What is/are the liability cap in the Falcon Well Services agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+1,200,000, except for claims arising from formation damage or well control incidents
+caused by Product defects, which shall be addressed under the indemnification
+obligations in Section 7.",12_highland_mud_chemicals,6,LIMITATION OF LIABILITY,correct
+What is/are the force majeure and pandemic coverage in the Falcon Well Services agreement?,"Neither party shall be liable for failure or delay in performance caused by an event of
+Force Majeure, including acts of God, war, terrorism, riot, government action, or
+severe weather. The parties expressly agree that an epidemic, pandemic, quarantine
+restriction, or other public health emergency constitutes an event of Force Majeure
+under this Section, permitting either party to suspend performance without penalty for
+the duration of the event upon written notice to the other party.",05_falcon_well_intervention,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Falcon Well Services agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,05_falcon_well_intervention,4,TERM,incorrect
+What is/are the force majeure and pandemic coverage in the Falcon Well Services agreement?,"Supplier shall design, fabricate, test, and deliver the Equipment to the pad site
+location(s) designated by Company, and shall provide commissioning support.",03_petrotech_equipment_supply,3,SCOPE OF WORK,incorrect
+What is/are the indemnification obligations in the Falcon Well Services agreement?,"Each party shall indemnify the other on a knock-for-knock basis for injury to its own
+personnel and damage to its own equipment, regardless of fault, consistent with standard
+oilfield indemnity practice.",05_falcon_well_intervention,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Falcon Well Services agreement?,"Well data, logs, and performance data shall be treated as confidential information of
+Company and used by Contractor solely to perform this Agreement.",05_falcon_well_intervention,10,CONFIDENTIALITY,incorrect
+What is/are the indemnification obligations in the Falcon Well Services agreement?,"Supplier shall supply Products and provide on-site mud engineering support for each
+well as requested by Company, including fluid property monitoring and treatment
+recommendations.",12_highland_mud_chemicals,3,SCOPE OF WORK,incorrect
+What is/are the termination terms in the Falcon Well Services agreement?,"Either party may terminate for uncured material breach after ten (10) days written
+notice. Company may terminate for convenience upon seven (7) days written notice,
+subject to payment of demobilization costs.",05_falcon_well_intervention,11,TERMINATION,correct
+What is/are the termination terms in the Falcon Well Services agreement?,"Well data, logs, and performance data shall be treated as confidential information of
+Company and used by Contractor solely to perform this Agreement.",05_falcon_well_intervention,10,CONFIDENTIALITY,incorrect
+What is/are the termination terms in the Falcon Well Services agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.",17_sterling_valve_flow_control_tender,5.2,LIMITATION OF LIABILITY,correct
+What is/are the insurance requirements in the Falcon Well Services agreement?,"Contractor shall maintain Control of Well insurance of USD 10,000,000, Commercial
+General Liability of USD 2,000,000, and Umbrella Liability of USD 5,000,000.",05_falcon_well_intervention,8,INSURANCE,correct
+What is/are the insurance requirements in the Falcon Well Services agreement?,"Either party may terminate for uncured material breach after ten (10) days written
+notice. Company may terminate for convenience upon seven (7) days written notice,
+subject to payment of demobilization costs.",05_falcon_well_intervention,11,TERMINATION,incorrect
+What is/are the insurance requirements in the Falcon Well Services agreement?,"""Vessel"" means the offshore support vessel chartered under this Agreement, together
+with its master, crew, and dynamic positioning systems.",16_titan_offshore_support_vessel,2,DEFINITIONS,incorrect
+What is/are the governing law in the Falcon Well Services agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be resolved
+by binding arbitration in Midland, Texas under the AAA Construction Industry Arbitration
+Rules.",05_falcon_well_intervention,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Falcon Well Services agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,05_falcon_well_intervention,4,TERM,incorrect
+What is/are the governing law in the Falcon Well Services agreement?,"Owner shall provide the Vessel, fully crewed, provisioned, and classed, to transport
+supplies, equipment, and personnel between shore base and Company offshore platforms as
+directed by Charter Orders.",06_bluewater_marine_charter,3,SCOPE OF WORK,incorrect
+What is/are the payment terms in the Falcon Well Services agreement?,Day rates and standby rates per Exhibit A. Net 30 days from invoice.,05_falcon_well_intervention,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Falcon Well Services agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be resolved
+by binding arbitration in Midland, Texas under the AAA Construction Industry Arbitration
+Rules.",05_falcon_well_intervention,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the payment terms in the Falcon Well Services agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon ten (10) days notice.",10_delta_rig_transport,11,TERMINATION,incorrect
+What is/are the confidentiality obligations in the Falcon Well Services agreement?,"Well data, logs, and performance data shall be treated as confidential information of
+Company and used by Contractor solely to perform this Agreement.",05_falcon_well_intervention,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Falcon Well Services agreement?,"Neither party shall be liable for failure or delay in performance caused by an event of
+Force Majeure, including acts of God, war, terrorism, riot, government action, or
+severe weather. The parties expressly agree that an epidemic, pandemic, quarantine
+restriction, or other public health emergency constitutes an event of Force Majeure
+under this Section, permitting either party to suspend performance without penalty for
+the duration of the event upon written notice to the other party.",05_falcon_well_intervention,9,FORCE MAJEURE,incorrect
+What is/are the confidentiality obligations in the Falcon Well Services agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, including acts of war, terrorism, civil unrest, severe weather, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or other
+public health emergency constitutes an event of Force Majeure under this Section,
+entitling the affected party to suspend performance without penalty for the duration of
+the event upon written notice to the other party.",15_cascade_wireline_services,9,FORCE MAJEURE,incorrect
+What is/are the liability cap in the Bluewater Marine Support agreement?,"The aggregate liability of Owner under this Agreement shall not exceed USD 1,500,000,
+except for claims arising from gross negligence, willful misconduct, or pollution
+resulting from the Vessel, which shall be governed by applicable maritime law and
+international pollution conventions without regard to this cap.",06_bluewater_marine_charter,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Bluewater Marine Support agreement?,"Each party shall indemnify the other for injury to its own personnel and loss of or
+damage to its own property, on a knock-for-knock basis, regardless of fault, in
+accordance with standard offshore marine indemnity practice.",06_bluewater_marine_charter,7,INDEMNIFICATION,incorrect
+What is/are the liability cap in the Bluewater Marine Support agreement?,"Contractor shall provide certified inspectors and safety personnel to perform NDT
+(ultrasonic, radiographic, magnetic particle), pressure vessel inspection, and on-site
+safety oversight in accordance with API 510/570/653 and Company HSE standards.",13_pinnacle_safety_inspection,3,SCOPE OF WORK,incorrect
+What is/are the force majeure and pandemic coverage in the Bluewater Marine Support agreement?,"Neither party shall be liable for failure or delay in performance caused by events
+beyond its reasonable control, including Acts of God, war, piracy, severe weather,
+port closures, or mechanical breakdown of the Vessel not caused by lack of maintenance.
+The parties shall notify each other promptly of any such event and shall use reasonable
+efforts to mitigate its impact on Vessel availability and schedule.",06_bluewater_marine_charter,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Bluewater Marine Support agreement?,"""Vessel"" means the PSV or AHTS vessel chartered under a given Charter Order, together
+with its master and crew.",06_bluewater_marine_charter,2,DEFINITIONS,incorrect
+What is/are the force majeure and pandemic coverage in the Bluewater Marine Support agreement?,"Contractor shall indemnify Company against third-party claims arising from negligent
+errors in geotechnical reports that result in foundation failure. Company shall
+indemnify Contractor against claims arising from inaccurate site access information
+provided by Company.",18_anchor_geotech_surveys,7,INDEMNIFICATION,incorrect
+What is/are the indemnification obligations in the Bluewater Marine Support agreement?,"Each party shall indemnify the other for injury to its own personnel and loss of or
+damage to its own property, on a knock-for-knock basis, regardless of fault, in
+accordance with standard offshore marine indemnity practice.",06_bluewater_marine_charter,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Bluewater Marine Support agreement?,"Owner owns and operates a fleet of platform supply vessels (PSVs) and anchor handling
+tug supply (AHTS) vessels. Company requires such vessels to support its offshore
+production platforms.",06_bluewater_marine_charter,1,PARTIES AND RECITALS,incorrect
+What is/are the indemnification obligations in the Bluewater Marine Support agreement?,"Supplier manufactures and services wellhead, BOP, and surface production equipment.
+Company wishes to procure such equipment and related maintenance services for its
+upstream operations.",02_meridian_equipment_supply,1,PARTIES AND RECITALS,incorrect
+What is/are the termination terms in the Bluewater Marine Support agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any Charter Order for convenience upon seven (7) days
+notice, subject to payment of demobilization costs and any minimum charter period fees.",06_bluewater_marine_charter,11,TERMINATION,correct
+What is/are the termination terms in the Bluewater Marine Support agreement?,"""Vessel"" means the PSV or AHTS vessel chartered under a given Charter Order, together
+with its master and crew.",06_bluewater_marine_charter,2,DEFINITIONS,incorrect
+What is/are the termination terms in the Bluewater Marine Support agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Construction Industry
+Arbitration Rules, before a panel of three arbitrators.",07_ironclad_epc,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the insurance requirements in the Bluewater Marine Support agreement?,"Owner shall maintain Hull and Machinery insurance, Protection and Indemnity (P&I) Club
+cover of not less than USD 500,000,000, and Charterers Legal Liability insurance as
+reasonably required by Company.",06_bluewater_marine_charter,8,INSURANCE,correct
+What is/are the insurance requirements in the Bluewater Marine Support agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any Charter Order for convenience upon seven (7) days
+notice, subject to payment of demobilization costs and any minimum charter period fees.",06_bluewater_marine_charter,11,TERMINATION,incorrect
+What is/are the insurance requirements in the Bluewater Marine Support agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, including acts of war, terrorism, civil unrest, severe weather, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or other
+public health emergency constitutes an event of Force Majeure under this Section,
+entitling the affected party to suspend performance without penalty for the duration of
+the event upon written notice to the other party.",15_cascade_wireline_services,9,FORCE MAJEURE,incorrect
+What is/are the governing law in the Bluewater Marine Support agreement?,"This Agreement is governed by general maritime law of the United States and, to the
+extent not inconsistent, the laws of the State of Louisiana. Disputes shall be resolved
+by binding arbitration in Houston, Texas under the AAA Maritime Arbitration Rules.",06_bluewater_marine_charter,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Bluewater Marine Support agreement?,"Owner owns and operates a fleet of platform supply vessels (PSVs) and anchor handling
+tug supply (AHTS) vessels. Company requires such vessels to support its offshore
+production platforms.",06_bluewater_marine_charter,1,PARTIES AND RECITALS,incorrect
+What is/are the governing law in the Bluewater Marine Support agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,500,000, except for claims arising from gross negligence, willful misconduct, or
+indemnification obligations under Section 7.",14_redrock_drilling_fluids_msa,6,LIMITATION OF LIABILITY,correct
+What is/are the payment terms in the Bluewater Marine Support agreement?,"Charter hire per day rate set forth in Exhibit A, invoiced monthly, payable Net 30.",06_bluewater_marine_charter,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Bluewater Marine Support agreement?,"Charter rates, vessel schedules, and platform locations shall be treated as confidential
+and not disclosed to third parties without prior written consent.",06_bluewater_marine_charter,10,CONFIDENTIALITY,incorrect
+What is/are the payment terms in the Bluewater Marine Support agreement?,"Owner shall maintain Hull and Machinery insurance, Protection and Indemnity (P&I) Club
+cover of not less than USD 1,000,000,000, and Charterers Legal Liability insurance as
+reasonably required by Company.",16_titan_offshore_support_vessel,8,INSURANCE,incorrect
+What is/are the confidentiality obligations in the Bluewater Marine Support agreement?,"Charter rates, vessel schedules, and platform locations shall be treated as confidential
+and not disclosed to third parties without prior written consent.",06_bluewater_marine_charter,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Bluewater Marine Support agreement?,This Agreement is effective for twenty-four (24) months from the Effective Date.,06_bluewater_marine_charter,4,TERM,incorrect
+What is/are the confidentiality obligations in the Bluewater Marine Support agreement?,"Each party shall keep confidential all non-public technical, commercial, and well data
+disclosed by the other party, and shall not disclose such information to third parties
+without prior written consent, except as required by law.",01_apex_drilling_msa,10,CONFIDENTIALITY,correct
+What is/are the liability cap in the Ironclad EPC Group agreement?,"Except as set out below, the aggregate liability of Contractor under this Agreement
+shall not exceed one hundred fifty percent (150%) of the Contract Price, i.e., USD
+63,000,000. This cap does NOT apply to: (a) liability for intellectual property
+infringement, (b) breach of confidentiality obligations under Section 10, (c) claims
+covered under indemnification obligations in Section 7, or (d) liquidated damages for
+schedule delay under Exhibit D, which are separately capped at 20% of the Contract
+Price.",07_ironclad_epc,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Ironclad EPC Group agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Construction Industry
+Arbitration Rules, before a panel of three arbitrators.",07_ironclad_epc,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the liability cap in the Ironclad EPC Group agreement?,"Route information, volumes, and pricing shall be kept confidential and used solely to
+perform this Agreement.",04_vantage_transport_logistics_msa,10,CONFIDENTIALITY,incorrect
+What is/are the force majeure and pandemic coverage in the Ironclad EPC Group agreement?,"Neither party shall be liable for delay caused by an event of Force Majeure, defined to
+include acts of war, terrorism, civil unrest, earthquake, hurricane, and action of any
+governmental authority. An epidemic, pandemic, or public health emergency shall NOT
+constitute an event of Force Majeure under this Agreement unless a governmental
+authority having jurisdiction over the Site issues a mandatory order requiring
+suspension of construction activities at the Site, in which case the resulting delay
+shall be treated as excusable delay for schedule purposes only, with no adjustment to
+the Contract Price absent a separately negotiated Change Order.",07_ironclad_epc,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Ironclad EPC Group agreement?,"Contractor shall maintain Builders Risk insurance for the full replacement value of the
+Facility, Commercial General Liability of USD 5,000,000 per occurrence, Professional
+Liability (Errors and Omissions) of USD 5,000,000, and Umbrella Liability of USD
+25,000,000.",07_ironclad_epc,8,INSURANCE,incorrect
+What is/are the force majeure and pandemic coverage in the Ironclad EPC Group agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.",10_delta_rig_transport,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the indemnification obligations in the Ironclad EPC Group agreement?,"Contractor shall indemnify Company against third-party claims for bodily injury,
+death, or property damage arising from the negligent acts or omissions of Contractor,
+its subcontractors, or their personnel in the performance of the Work.",07_ironclad_epc,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Ironclad EPC Group agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.",07_ironclad_epc,11,TERMINATION,incorrect
+What is/are the indemnification obligations in the Ironclad EPC Group agreement?,"Supplier formulates and supplies water-based and oil-based drilling fluid systems and
+related additives. Company requires such fluids to support its drilling program.",12_highland_mud_chemicals,1,PARTIES AND RECITALS,incorrect
+What is/are the termination terms in the Ironclad EPC Group agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.",07_ironclad_epc,11,TERMINATION,correct
+What is/are the termination terms in the Ironclad EPC Group agreement?,"Contractor shall achieve Mechanical Completion within twenty-four (24) months of Notice
+to Proceed, and Substantial Completion within twenty-seven (27) months of Notice to
+Proceed, subject to extension for excusable delay.",07_ironclad_epc,4,TERM,incorrect
+What is/are the termination terms in the Ironclad EPC Group agreement?,"""Services"" means wireline logging, perforating, and plug-setting services described in
+each Work Order issued under this Agreement.",15_cascade_wireline_services,2,DEFINITIONS,incorrect
+What is/are the insurance requirements in the Ironclad EPC Group agreement?,"Contractor shall maintain Builders Risk insurance for the full replacement value of the
+Facility, Commercial General Liability of USD 5,000,000 per occurrence, Professional
+Liability (Errors and Omissions) of USD 5,000,000, and Umbrella Liability of USD
+25,000,000.",07_ironclad_epc,8,INSURANCE,correct
+What is/are the insurance requirements in the Ironclad EPC Group agreement?,"Contractor shall indemnify Company against third-party claims for bodily injury,
+death, or property damage arising from the negligent acts or omissions of Contractor,
+its subcontractors, or their personnel in the performance of the Work.",07_ironclad_epc,7,INDEMNIFICATION,incorrect
+What is/are the insurance requirements in the Ironclad EPC Group agreement?,"Company may terminate this Agreement, or any Work Order, for convenience upon thirty
+(30) days written notice, subject to payment of standby rates and demobilization costs.
+Either party may terminate for material uncured breach upon fifteen (15) days notice.",01_apex_drilling_msa,11,TERMINATION,incorrect
+What is/are the governing law in the Ironclad EPC Group agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Construction Industry
+Arbitration Rules, before a panel of three arbitrators.",07_ironclad_epc,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Ironclad EPC Group agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.",07_ironclad_epc,11,TERMINATION,incorrect
+What is/are the governing law in the Ironclad EPC Group agreement?,"Carrier shall maintain Auto Liability of USD 5,000,000 combined single limit, Cargo
+Liability of USD 3,000,000, and Umbrella Liability of USD 5,000,000.",10_delta_rig_transport,8,INSURANCE,incorrect
+What is/are the payment terms in the Ironclad EPC Group agreement?,"Milestone payments per the schedule of values in Exhibit C, payable Net 30 following
+Company approval of each milestone certificate. Retention of 5% held until final
+acceptance.",07_ironclad_epc,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Ironclad EPC Group agreement?,"""Contract Price"" means USD 42,000,000, the fixed lump-sum price for engineering,
+procurement, and construction of the Facility, as more particularly described in
+Exhibit A (Scope of Work) and Exhibit B (Technical Specifications).",07_ironclad_epc,2,DEFINITIONS,correct
+What is/are the payment terms in the Ironclad EPC Group agreement?,"Contractor provides geotechnical investigation, soil boring, and site survey services.
+Company requires such services to support siting and foundation design for new pad
+sites and facilities.",18_anchor_geotech_surveys,1,PARTIES AND RECITALS,incorrect
+What is/are the confidentiality obligations in the Ironclad EPC Group agreement?,"All engineering designs, process data, and commercial terms of this Agreement are
+confidential and shall not be disclosed to third parties without prior written consent,
+except to subcontractors and vendors on a need-to-know basis under equivalent
+confidentiality obligations.",07_ironclad_epc,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Ironclad EPC Group agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.",07_ironclad_epc,11,TERMINATION,incorrect
+What is/are the confidentiality obligations in the Ironclad EPC Group agreement?,"Bid pricing, mill sourcing, and delivery schedules shall be treated as confidential
+and shall not be disclosed except as required for regulatory or tax purposes.",11_continental_tubular_tender,10,CONFIDENTIALITY,correct
+What is/are the liability cap in the Summit Catering & Camp Services agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+500,000, except for claims arising from foodborne illness caused by the negligence of
+Contractor, gross negligence, or willful misconduct, which shall not be subject to this
+cap.",08_summit_catering_camp,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Summit Catering & Camp Services agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, wildfire, road closures, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or public
+health emergency affecting Camp occupancy, staffing, or supply chains constitutes an
+event of Force Majeure under this Section, entitling Contractor to adjust staffing
+levels and service scope with prior written notice to Company, without penalty, for the
+duration of the event.",08_summit_catering_camp,9,FORCE MAJEURE,incorrect
+What is/are the liability cap in the Summit Catering & Camp Services agreement?,"""Contract Price"" means USD 42,000,000, the fixed lump-sum price for engineering,
+procurement, and construction of the Facility, as more particularly described in
+Exhibit A (Scope of Work) and Exhibit B (Technical Specifications).",07_ironclad_epc,2,DEFINITIONS,incorrect
+What is/are the force majeure and pandemic coverage in the Summit Catering & Camp Services agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, wildfire, road closures, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or public
+health emergency affecting Camp occupancy, staffing, or supply chains constitutes an
+event of Force Majeure under this Section, entitling Contractor to adjust staffing
+levels and service scope with prior written notice to Company, without penalty, for the
+duration of the event.",08_summit_catering_camp,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Summit Catering & Camp Services agreement?,"Per-person, per-day rate set forth in Exhibit A, invoiced monthly based on occupancy
+reports, payable Net 30.",08_summit_catering_camp,5,PAYMENT TERMS,incorrect
+What is/are the force majeure and pandemic coverage in the Summit Catering & Camp Services agreement?,"Owner shall maintain Hull and Machinery insurance, Protection and Indemnity (P&I) Club
+cover of not less than USD 500,000,000, and Charterers Legal Liability insurance as
+reasonably required by Company.",06_bluewater_marine_charter,8,INSURANCE,incorrect
+What is/are the indemnification obligations in the Summit Catering & Camp Services agreement?,"Contractor shall indemnify Company against third-party claims for illness or injury
+arising from food preparation, housing conditions, or janitorial services provided by
+Contractor. Company shall indemnify Contractor against claims arising from conditions
+at the Camp site caused by Company operations outside the control of Contractor.",08_summit_catering_camp,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Summit Catering & Camp Services agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, wildfire, road closures, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or public
+health emergency affecting Camp occupancy, staffing, or supply chains constitutes an
+event of Force Majeure under this Section, entitling Contractor to adjust staffing
+levels and service scope with prior written notice to Company, without penalty, for the
+duration of the event.",08_summit_catering_camp,9,FORCE MAJEURE,incorrect
+What is/are the indemnification obligations in the Summit Catering & Camp Services agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as: acts of war, sabotage, terrorism, riots, fire, flood, storm,
+earthquake, or action of any governmental authority. For the avoidance of doubt, an
+epidemic, pandemic, or other public health emergency SHALL NOT constitute an event of
+Force Majeure under this Agreement unless (i) it is declared a Public Health Emergency
+of International Concern by the World Health Organization, AND (ii) it directly and
+demonstrably prevents performance by the affected party despite commercially reasonable
+mitigation efforts. General economic hardship or reduced workforce availability alone
+shall not qualify.",01_apex_drilling_msa,9,FORCE MAJEURE,incorrect
+What is/are the termination terms in the Summit Catering & Camp Services agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon thirty (30) days written notice.",08_summit_catering_camp,11,TERMINATION,correct
+What is/are the termination terms in the Summit Catering & Camp Services agreement?,"Per-person, per-day rate set forth in Exhibit A, invoiced monthly based on occupancy
+reports, payable Net 30.",08_summit_catering_camp,5,PAYMENT TERMS,incorrect
+What is/are the termination terms in the Summit Catering & Camp Services agreement?,"EQUIPMENT SUPPLY CONTRACT
+(Tender Response to Invitation to Tender No. ITT-2023-0019)
+Contract No. TND-2023-0019
+
+This Equipment Supply Contract (""Agreement"") is entered into as of September 5, 2023,
+between Continental Basin Energy Corp. (""Company"") and Sterling Valve & Flow Control
+(""Supplier""), for the supply of gate valves, chokes, and flow control equipment.",17_sterling_valve_flow_control_tender,PREAMBLE,Preamble,incorrect
+What is/are the insurance requirements in the Summit Catering & Camp Services agreement?,"Contractor shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Product Liability (food service) of USD 2,000,000 per occurrence.",08_summit_catering_camp,8,INSURANCE,correct
+What is/are the insurance requirements in the Summit Catering & Camp Services agreement?,"Contractor provides workforce housing, catering, and janitorial services to remote
+oilfield camps. Company requires such services to support field personnel at its
+drilling and production locations.",08_summit_catering_camp,1,PARTIES AND RECITALS,incorrect
+What is/are the insurance requirements in the Summit Catering & Camp Services agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial
+Arbitration Rules.",13_pinnacle_safety_inspection,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the governing law in the Summit Catering & Camp Services agreement?,"This Agreement is governed by the laws of the State of North Dakota. Disputes shall be
+resolved in the state or federal courts located in Williams County, North Dakota.",08_summit_catering_camp,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Summit Catering & Camp Services agreement?,"This Agreement is effective for twelve (12) months from the Effective Date, renewing
+automatically for successive six (6) month terms absent thirty (30) days notice of
+non-renewal.",08_summit_catering_camp,4,TERM,incorrect
+What is/are the governing law in the Summit Catering & Camp Services agreement?,"PIPELINE INTEGRITY AND MAINTENANCE MASTER SERVICE AGREEMENT
+Contract No. PIM-2022-0155
+
+This Pipeline Integrity and Maintenance Master Service Agreement (""Agreement"") is
+entered into as of June 22, 2022, between Continental Midstream Partners LP (""Company"")
+and Northstar Pipeline Maintenance (""Contractor"").",09_northstar_pipeline_maintenance,PREAMBLE,Preamble,incorrect
+What is/are the payment terms in the Summit Catering & Camp Services agreement?,"Per-person, per-day rate set forth in Exhibit A, invoiced monthly based on occupancy
+reports, payable Net 30.",08_summit_catering_camp,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Summit Catering & Camp Services agreement?,"Contractor shall provide lodging, three meals per day, laundry, and janitorial services
+for up to two hundred (200) personnel per Camp, in accordance with the food safety and
+occupancy standards set out in Exhibit A.",08_summit_catering_camp,3,SCOPE OF WORK,incorrect
+What is/are the payment terms in the Summit Catering & Camp Services agreement?,"Supplier is a manufacturer of surface processing equipment for onshore production
+facilities. Company requires such equipment for a new pad site build-out.",03_petrotech_equipment_supply,1,PARTIES AND RECITALS,incorrect
+What is/are the confidentiality obligations in the Summit Catering & Camp Services agreement?,"Personnel rosters, camp occupancy data, and pricing shall be treated as confidential.",08_summit_catering_camp,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Summit Catering & Camp Services agreement?,"This Agreement is governed by the laws of the State of North Dakota. Disputes shall be
+resolved in the state or federal courts located in Williams County, North Dakota.",08_summit_catering_camp,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the confidentiality obligations in the Summit Catering & Camp Services agreement?,"(Incorporated into and forming part of Contract No. TND-2023-0019)
+
+Total Contract Value: USD 6,400,000
+Delivery Schedule: Per Exhibit B, staggered across four (4) quarterly tranches
+Liability Cap: In accordance with Section 12.4 of the General Terms and Conditions for
+Equipment Purchases (Rev. 3), the liability cap applicable to this tender award is
+USD 10,000,000, being the value negotiated during the tender clarification meeting of
+August 14, 2023 to reflect the increased scope of the awarded Equipment package
+relative to the original tender specification.
+Warranty Period: 24 months from acceptance.",17_sterling_valve_flow_control_tender,SCHEDULE_A,SCHEDULE A — COMMERCIAL TERMS,correct
+What is/are the liability cap in the Northstar Pipeline Maintenance agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+What is/are the liability cap in the Northstar Pipeline Maintenance agreement?,"Contractor performs pipeline inline inspection, integrity digs, coating repair, and
+cathodic protection maintenance. Company operates gathering pipelines requiring ongoing
+integrity management under applicable PHMSA regulations.",09_northstar_pipeline_maintenance,1,PARTIES AND RECITALS,incorrect
+What is/are the liability cap in the Northstar Pipeline Maintenance agreement?,"""Services"" means coiled tubing, snubbing, workover, and related well intervention
+services described in each Work Order.",05_falcon_well_intervention,2,DEFINITIONS,incorrect
+What is/are the force majeure and pandemic coverage in the Northstar Pipeline Maintenance agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, flooding, government action, or
+right-of-way access restrictions imposed by landowners or regulators.",09_northstar_pipeline_maintenance,9,FORCE MAJEURE,incorrect
+What is/are the force majeure and pandemic coverage in the Northstar Pipeline Maintenance agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate any Work Order for convenience upon fifteen (15) days
+notice.",09_northstar_pipeline_maintenance,11,TERMINATION,incorrect
+What is/are the force majeure and pandemic coverage in the Northstar Pipeline Maintenance agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",17_sterling_valve_flow_control_tender,8,INSURANCE,incorrect
+What is/are the indemnification obligations in the Northstar Pipeline Maintenance agreement?,"Contractor shall indemnify Company against third-party claims arising from pipeline
+releases or damage caused by the negligence of Contractor during performance of
+Services. Company shall indemnify Contractor against claims arising from pre-existing
+pipeline conditions not caused by Contractor.",09_northstar_pipeline_maintenance,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Northstar Pipeline Maintenance agreement?,"""Services"" means inline inspection, integrity digs, coating repair, cathodic protection,
+and related pipeline maintenance services described in each Work Order.",09_northstar_pipeline_maintenance,2,DEFINITIONS,incorrect
+What is/are the indemnification obligations in the Northstar Pipeline Maintenance agreement?,"Carrier shall maintain Auto Liability of USD 5,000,000 combined single limit, Cargo
+Liability of USD 3,000,000, and Umbrella Liability of USD 5,000,000.",10_delta_rig_transport,8,INSURANCE,correct
+What is/are the termination terms in the Northstar Pipeline Maintenance agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate any Work Order for convenience upon fifteen (15) days
+notice.",09_northstar_pipeline_maintenance,11,TERMINATION,correct
+What is/are the termination terms in the Northstar Pipeline Maintenance agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, flooding, government action, or
+right-of-way access restrictions imposed by landowners or regulators.",09_northstar_pipeline_maintenance,9,FORCE MAJEURE,incorrect
+What is/are the termination terms in the Northstar Pipeline Maintenance agreement?,"Contractor shall mobilize wireline units and certified operators to perform logging,
+perforating, and plug-setting Services in accordance with API RP 67 and Company well
+control procedures.",15_cascade_wireline_services,3,SCOPE OF WORK,incorrect
+What is/are the insurance requirements in the Northstar Pipeline Maintenance agreement?,"Contractor shall maintain Commercial General Liability of USD 2,000,000 per occurrence,
+Pollution Liability of USD 5,000,000, and Excess/Umbrella Liability of USD 10,000,000.",09_northstar_pipeline_maintenance,8,INSURANCE,correct
+What is/are the insurance requirements in the Northstar Pipeline Maintenance agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, flooding, government action, or
+right-of-way access restrictions imposed by landowners or regulators.",09_northstar_pipeline_maintenance,9,FORCE MAJEURE,incorrect
+What is/are the insurance requirements in the Northstar Pipeline Maintenance agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.",07_ironclad_epc,11,TERMINATION,incorrect
+What is/are the governing law in the Northstar Pipeline Maintenance agreement?,"This Agreement is governed by the laws of the State of Colorado. Disputes shall be
+resolved by binding arbitration in Denver, Colorado under the AAA Commercial
+Arbitration Rules.",09_northstar_pipeline_maintenance,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Northstar Pipeline Maintenance agreement?,This Agreement is effective for thirty-six (36) months from the Effective Date.,09_northstar_pipeline_maintenance,4,TERM,incorrect
+What is/are the governing law in the Northstar Pipeline Maintenance agreement?,Fluid formulations and well data shall be treated as confidential.,14_redrock_drilling_fluids_msa,10,CONFIDENTIALITY,incorrect
+What is/are the payment terms in the Northstar Pipeline Maintenance agreement?,"Unit rates and day rates per Exhibit A, invoiced monthly, payable Net 30.",09_northstar_pipeline_maintenance,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Northstar Pipeline Maintenance agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate any Work Order for convenience upon fifteen (15) days
+notice.",09_northstar_pipeline_maintenance,11,TERMINATION,incorrect
+What is/are the payment terms in the Northstar Pipeline Maintenance agreement?,"Contractor shall indemnify Company against third-party claims arising from the
+negligent performance of inspection Services. Company shall indemnify Contractor
+against claims arising from inaccurate as-built information provided by Company that
+Contractor reasonably relied upon.",13_pinnacle_safety_inspection,7,INDEMNIFICATION,incorrect
+What is/are the confidentiality obligations in the Northstar Pipeline Maintenance agreement?,"Pipeline integrity data, inspection results, and maintenance schedules shall be treated
+as confidential and used solely to perform this Agreement.",09_northstar_pipeline_maintenance,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Northstar Pipeline Maintenance agreement?,"Contractor shall maintain Commercial General Liability of USD 2,000,000 per occurrence,
+Pollution Liability of USD 5,000,000, and Excess/Umbrella Liability of USD 10,000,000.",09_northstar_pipeline_maintenance,8,INSURANCE,incorrect
+What is/are the confidentiality obligations in the Northstar Pipeline Maintenance agreement?,"Owner owns and operates offshore support vessels equipped for deepwater platform
+resupply and standby duties. Company requires such vessels to support its Gulf of
+Mexico deepwater production assets.",16_titan_offshore_support_vessel,1,PARTIES AND RECITALS,incorrect
+What is/are the liability cap in the Delta Rig Transport agreement?,"The aggregate liability of Carrier under this Agreement shall not exceed USD 4,000,000,
+except for claims arising from gross negligence, willful misconduct, or damage to
+third-party property or infrastructure caused by Carrier during transport, which shall
+not be subject to this cap.",10_delta_rig_transport,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Delta Rig Transport agreement?,"Carrier shall provide heavy haul trucks, permits, escorts, and rigging crews necessary
+to safely transport rig components between locations in accordance with state DOT
+oversize/overweight regulations.",10_delta_rig_transport,3,SCOPE OF WORK,incorrect
+What is/are the liability cap in the Delta Rig Transport agreement?,"Contractor provides workforce housing, catering, and janitorial services to remote
+oilfield camps. Company requires such services to support field personnel at its
+drilling and production locations.",08_summit_catering_camp,1,PARTIES AND RECITALS,incorrect
+What is/are the force majeure and pandemic coverage in the Delta Rig Transport agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, road or bridge closures, permit
+delays caused by governmental authorities, or civil unrest. For the avoidance of doubt,
+an epidemic, pandemic, or public health emergency shall NOT constitute an event of
+Force Majeure under this Agreement, as heavy haul transport operations are not
+materially dependent on public gatherings or shared workspaces; general workforce
+absenteeism related to illness shall be addressed through Carrier's standard staffing
+contingency plan rather than as an excused delay.",10_delta_rig_transport,9,FORCE MAJEURE,incorrect
+What is/are the force majeure and pandemic coverage in the Delta Rig Transport agreement?,"Fixed price per Move as set forth in Exhibit A, invoiced upon completion of each Move,
+payable Net 30.",10_delta_rig_transport,5,PAYMENT TERMS,incorrect
+What is/are the force majeure and pandemic coverage in the Delta Rig Transport agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as: acts of war, sabotage, terrorism, riots, fire, flood, storm,
+earthquake, or action of any governmental authority. For the avoidance of doubt, an
+epidemic, pandemic, or other public health emergency SHALL NOT constitute an event of
+Force Majeure under this Agreement unless (i) it is declared a Public Health Emergency
+of International Concern by the World Health Organization, AND (ii) it directly and
+demonstrably prevents performance by the affected party despite commercially reasonable
+mitigation efforts. General economic hardship or reduced workforce availability alone
+shall not qualify.",01_apex_drilling_msa,9,FORCE MAJEURE,correct
+What is/are the indemnification obligations in the Delta Rig Transport agreement?,"Carrier shall indemnify Company against third-party claims for damage to roads,
+bridges, utilities, or property caused by Carrier equipment or personnel during a Move.
+Company shall indemnify Carrier against claims arising from defective rig components
+furnished by Company for transport.",10_delta_rig_transport,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Delta Rig Transport agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, road or bridge closures, permit
+delays caused by governmental authorities, or civil unrest. For the avoidance of doubt,
+an epidemic, pandemic, or public health emergency shall NOT constitute an event of
+Force Majeure under this Agreement, as heavy haul transport operations are not
+materially dependent on public gatherings or shared workspaces; general workforce
+absenteeism related to illness shall be addressed through Carrier's standard staffing
+contingency plan rather than as an excused delay.",10_delta_rig_transport,9,FORCE MAJEURE,incorrect
+What is/are the indemnification obligations in the Delta Rig Transport agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, wildfire, road closures, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or public
+health emergency affecting Camp occupancy, staffing, or supply chains constitutes an
+event of Force Majeure under this Section, entitling Contractor to adjust staffing
+levels and service scope with prior written notice to Company, without penalty, for the
+duration of the event.",08_summit_catering_camp,9,FORCE MAJEURE,incorrect
+What is/are the termination terms in the Delta Rig Transport agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon ten (10) days notice.",10_delta_rig_transport,11,TERMINATION,correct
+What is/are the termination terms in the Delta Rig Transport agreement?,"Carrier shall provide heavy haul trucks, permits, escorts, and rigging crews necessary
+to safely transport rig components between locations in accordance with state DOT
+oversize/overweight regulations.",10_delta_rig_transport,3,SCOPE OF WORK,incorrect
+What is/are the termination terms in the Delta Rig Transport agreement?,"Company operates onshore oil and gas leases in the Permian Basin and requires drilling
+rig services on a call-out basis. Contractor owns and operates a fleet of land drilling
+rigs and provides certified crews. The parties enter this Agreement to govern all Work
+Orders issued during the Term.",01_apex_drilling_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the insurance requirements in the Delta Rig Transport agreement?,"Carrier shall maintain Auto Liability of USD 5,000,000 combined single limit, Cargo
+Liability of USD 3,000,000, and Umbrella Liability of USD 5,000,000.",10_delta_rig_transport,8,INSURANCE,correct
+What is/are the insurance requirements in the Delta Rig Transport agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.",10_delta_rig_transport,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the insurance requirements in the Delta Rig Transport agreement?,"Supplier shall design, manufacture, deliver, install, and provide preventive maintenance
+for the Equipment in accordance with API 6A and API 16A specifications.",02_meridian_equipment_supply,3,SCOPE OF WORK,incorrect
+What is/are the governing law in the Delta Rig Transport agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.",10_delta_rig_transport,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Delta Rig Transport agreement?,"Carrier specializes in heavy haul transport of drilling rig components, including
+substructures, masts, and mud tanks. Company requires such transport services to move
+rigs between successive well locations on its drilling program.",10_delta_rig_transport,1,PARTIES AND RECITALS,incorrect
+What is/are the governing law in the Delta Rig Transport agreement?,"Payment terms are 20% on order, 60% on delivery, 20% on commissioning acceptance. Net 45
+days from invoice date.",02_meridian_equipment_supply,5,PAYMENT TERMS,incorrect
+What is/are the payment terms in the Delta Rig Transport agreement?,"Fixed price per Move as set forth in Exhibit A, invoiced upon completion of each Move,
+payable Net 30.",10_delta_rig_transport,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Delta Rig Transport agreement?,"Carrier specializes in heavy haul transport of drilling rig components, including
+substructures, masts, and mud tanks. Company requires such transport services to move
+rigs between successive well locations on its drilling program.",10_delta_rig_transport,1,PARTIES AND RECITALS,incorrect
+What is/are the payment terms in the Delta Rig Transport agreement?,"Contractor shall perform soil borings, laboratory testing, topographic surveys, and
+prepare geotechnical reports in accordance with ASTM standards and Company site
+development requirements.",18_anchor_geotech_surveys,3,SCOPE OF WORK,incorrect
+What is/are the confidentiality obligations in the Delta Rig Transport agreement?,"Move schedules, routes, and pricing shall be treated as confidential.",10_delta_rig_transport,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Delta Rig Transport agreement?,"This Agreement is effective for twelve (12) months from the Effective Date, renewable
+by mutual written agreement.",10_delta_rig_transport,4,TERM,incorrect
+What is/are the confidentiality obligations in the Delta Rig Transport agreement?,"Supplier shall manufacture, test, and deliver the Equipment in accordance with API 6D
+and API 6A specifications set forth in Exhibit A.",17_sterling_valve_flow_control_tender,3,SCOPE OF WORK,incorrect
+What is/are the liability cap in the Continental Tubular Products agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed the total
+Contract Value of USD 8,750,000, except for claims arising from defective tubulars
+causing well control incidents, which shall be governed by the indemnification
+obligations in Section 7 without regard to this cap.",11_continental_tubular_tender,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Continental Tubular Products agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including mill fires, steel shortages, transportation
+disruptions, or governmental trade restrictions (including tariffs or import
+quotas affecting OCTG supply). The parties expressly agree that an epidemic, pandemic,
+or public health emergency disrupting mill operations or logistics constitutes an
+event of Force Majeure under this Section, entitling Supplier to a corresponding
+extension of the delivery schedule for the duration of the disruption.",11_continental_tubular_tender,9,FORCE MAJEURE,incorrect
+What is/are the liability cap in the Continental Tubular Products agreement?,"Either party may terminate for uncured material breach after ten (10) days written
+notice. Company may terminate for convenience upon seven (7) days written notice,
+subject to payment of demobilization costs.",05_falcon_well_intervention,11,TERMINATION,incorrect
+What is/are the force majeure and pandemic coverage in the Continental Tubular Products agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including mill fires, steel shortages, transportation
+disruptions, or governmental trade restrictions (including tariffs or import
+quotas affecting OCTG supply). The parties expressly agree that an epidemic, pandemic,
+or public health emergency disrupting mill operations or logistics constitutes an
+event of Force Majeure under this Section, entitling Supplier to a corresponding
+extension of the delivery schedule for the duration of the disruption.",11_continental_tubular_tender,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Continental Tubular Products agreement?,"Bid pricing, mill sourcing, and delivery schedules shall be treated as confidential
+and shall not be disclosed except as required for regulatory or tax purposes.",11_continental_tubular_tender,10,CONFIDENTIALITY,incorrect
+What is/are the force majeure and pandemic coverage in the Continental Tubular Products agreement?,"Supplier shall manufacture, test, and deliver the Equipment in accordance with API 6D
+and API 6A specifications set forth in Exhibit A.",17_sterling_valve_flow_control_tender,3,SCOPE OF WORK,incorrect
+What is/are the indemnification obligations in the Continental Tubular Products agreement?,"Supplier shall indemnify Company against third-party claims arising from manufacturing
+defects in the tubular goods that cause well failure, collapse, or loss of well
+integrity, provided the defect is established by mill certificate discrepancy or
+independent metallurgical testing.",11_continental_tubular_tender,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Continental Tubular Products agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 10,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",11_continental_tubular_tender,8,INSURANCE,correct
+What is/are the indemnification obligations in the Continental Tubular Products agreement?,"Contractor shall mobilize wireline units and certified operators to perform logging,
+perforating, and plug-setting Services in accordance with API RP 67 and Company well
+control procedures.",15_cascade_wireline_services,3,SCOPE OF WORK,incorrect
+What is/are the termination terms in the Continental Tubular Products agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for tubulars already manufactured or in transit. Either party may terminate for
+uncured material breach after thirty (30) days written notice.",11_continental_tubular_tender,11,TERMINATION,correct
+What is/are the termination terms in the Continental Tubular Products agreement?,"Company issued Invitation to Tender No. ITT-2023-0011 on January 10, 2023, for the
+supply of OCTG (oil country tubular goods) casing and tubing for its 2023 drilling
+program. Three (3) qualified bids were received and evaluated on price, delivery
+schedule, and technical compliance. Supplier was awarded the Contract based on its
+compliant bid dated February 5, 2023.",11_continental_tubular_tender,1,TENDER BACKGROUND,incorrect
+What is/are the termination terms in the Continental Tubular Products agreement?,"Route information, volumes, and pricing shall be kept confidential and used solely to
+perform this Agreement.",04_vantage_transport_logistics_msa,10,CONFIDENTIALITY,incorrect
+What is/are the insurance requirements in the Continental Tubular Products agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 10,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",11_continental_tubular_tender,8,INSURANCE,correct
+What is/are the insurance requirements in the Continental Tubular Products agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed the total
+Contract Value of USD 8,750,000, except for claims arising from defective tubulars
+causing well control incidents, which shall be governed by the indemnification
+obligations in Section 7 without regard to this cap.",11_continental_tubular_tender,6,LIMITATION OF LIABILITY,correct
+What is/are the insurance requirements in the Continental Tubular Products agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+750,000, except for claims arising from gross negligence, willful misconduct, or
+failure to identify a defect that Contractor knew or should reasonably have identified
+using industry-standard inspection methods, which shall not be subject to this cap.",13_pinnacle_safety_inspection,6,LIMITATION OF LIABILITY,correct
+What is/are the governing law in the Continental Tubular Products agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.",11_continental_tubular_tender,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Continental Tubular Products agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed the total
+Contract Value of USD 8,750,000, except for claims arising from defective tubulars
+causing well control incidents, which shall be governed by the indemnification
+obligations in Section 7 without regard to this cap.",11_continental_tubular_tender,6,LIMITATION OF LIABILITY,correct
+What is/are the governing law in the Continental Tubular Products agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon thirty (30) days notice, subject to
+payment of any minimum charter period fees.",16_titan_offshore_support_vessel,11,TERMINATION,incorrect
+What is/are the payment terms in the Continental Tubular Products agreement?,"Payment terms are Net 45 days from delivery and mill certificate acceptance, per
+delivery tranche.",11_continental_tubular_tender,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Continental Tubular Products agreement?,"TUBULAR GOODS SUPPLY CONTRACT
+(Awarded pursuant to Invitation to Tender No. ITT-2023-0011)
+Contract No. TND-2023-0011
+
+This Tubular Goods Supply Contract (""Agreement"") is entered into as of March 28, 2023,
+between Continental Basin Energy Corp. (""Company"") and Continental Tubular Products
+(""Supplier""), following the competitive tender process described below.",11_continental_tubular_tender,PREAMBLE,Preamble,incorrect
+What is/are the payment terms in the Continental Tubular Products agreement?,"TRANSPORTATION AND LOGISTICS MASTER SERVICES AGREEMENT
+Contract No. TLM-2023-0056
+
+This Transportation and Logistics Master Services Agreement (""Agreement"") is entered
+into as of February 20, 2023, between Continental Basin Energy Corp. (""Company"") and
+Vantage Energy Logistics LLC (""Carrier"").",04_vantage_transport_logistics_msa,PREAMBLE,Preamble,incorrect
+What is/are the confidentiality obligations in the Continental Tubular Products agreement?,"Bid pricing, mill sourcing, and delivery schedules shall be treated as confidential
+and shall not be disclosed except as required for regulatory or tax purposes.",11_continental_tubular_tender,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Continental Tubular Products agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed the total
+Contract Value of USD 8,750,000, except for claims arising from defective tubulars
+causing well control incidents, which shall be governed by the indemnification
+obligations in Section 7 without regard to this cap.",11_continental_tubular_tender,6,LIMITATION OF LIABILITY,incorrect
+What is/are the confidentiality obligations in the Continental Tubular Products agreement?,"Supplier formulates and supplies water-based and oil-based drilling fluid systems and
+related additives. Company requires such fluids to support its drilling program.",12_highland_mud_chemicals,1,PARTIES AND RECITALS,incorrect
+What is/are the liability cap in the Highland Mud & Chemicals agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+1,200,000, except for claims arising from formation damage or well control incidents
+caused by Product defects, which shall be addressed under the indemnification
+obligations in Section 7.",12_highland_mud_chemicals,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Highland Mud & Chemicals agreement?,"Supplier shall supply Products and provide on-site mud engineering support for each
+well as requested by Company, including fluid property monitoring and treatment
+recommendations.",12_highland_mud_chemicals,3,SCOPE OF WORK,incorrect
+What is/are the liability cap in the Highland Mud & Chemicals agreement?,"Contractor shall provide detailed engineering, procure long-lead equipment, construct,
+and commission the central processing facility, including inlet separation, dehydration,
+compression, and outlet metering systems, in accordance with the Technical
+Specifications and applicable ASME and API codes.",07_ironclad_epc,3,SCOPE OF WORK,incorrect
+What is/are the force majeure and pandemic coverage in the Highland Mud & Chemicals agreement?,"Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Product Liability of USD 3,000,000 per occurrence.
+
+[Section 9 intentionally omitted from this Agreement — Force Majeure terms for
+drilling fluids supply are governed exclusively by the Master Framework Agreement
+DFS-MFA-2021 between the parties, dated January 2021, which is not attached to or
+incorporated by reference into this Agreement.]",12_highland_mud_chemicals,8,INSURANCE,incorrect
+What is/are the force majeure and pandemic coverage in the Highland Mud & Chemicals agreement?,"""Vessel"" means the offshore support vessel chartered under this Agreement, together
+with its master, crew, and dynamic positioning systems.",16_titan_offshore_support_vessel,2,DEFINITIONS,incorrect
+What is/are the indemnification obligations in the Highland Mud & Chemicals agreement?,"Supplier shall indemnify Company against third-party claims arising from contamination
+or defects in the Products supplied. Company shall indemnify Supplier against claims
+arising from improper storage or mixing of Products by Company personnel contrary to
+Supplier instructions.",12_highland_mud_chemicals,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Highland Mud & Chemicals agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+1,200,000, except for claims arising from formation damage or well control incidents
+caused by Product defects, which shall be addressed under the indemnification
+obligations in Section 7.",12_highland_mud_chemicals,6,LIMITATION OF LIABILITY,correct
+What is/are the indemnification obligations in the Highland Mud & Chemicals agreement?,This Agreement is effective for twenty-four (24) months from the Effective Date.,06_bluewater_marine_charter,4,TERM,incorrect
+What is/are the termination terms in the Highland Mud & Chemicals agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.",12_highland_mud_chemicals,11,TERMINATION,correct
+What is/are the termination terms in the Highland Mud & Chemicals agreement?,"Supplier shall indemnify Company against third-party claims arising from contamination
+or defects in the Products supplied. Company shall indemnify Supplier against claims
+arising from improper storage or mixing of Products by Company personnel contrary to
+Supplier instructions.",12_highland_mud_chemicals,7,INDEMNIFICATION,incorrect
+What is/are the termination terms in the Highland Mud & Chemicals agreement?,"Contractor provides workforce housing, catering, and janitorial services to remote
+oilfield camps. Company requires such services to support field personnel at its
+drilling and production locations.",08_summit_catering_camp,1,PARTIES AND RECITALS,incorrect
+What is/are the insurance requirements in the Highland Mud & Chemicals agreement?,"Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Product Liability of USD 3,000,000 per occurrence.
+
+[Section 9 intentionally omitted from this Agreement — Force Majeure terms for
+drilling fluids supply are governed exclusively by the Master Framework Agreement
+DFS-MFA-2021 between the parties, dated January 2021, which is not attached to or
+incorporated by reference into this Agreement.]",12_highland_mud_chemicals,8,INSURANCE,correct
+What is/are the insurance requirements in the Highland Mud & Chemicals agreement?,"Supplier shall indemnify Company against third-party claims arising from contamination
+or defects in the Products supplied. Company shall indemnify Supplier against claims
+arising from improper storage or mixing of Products by Company personnel contrary to
+Supplier instructions.",12_highland_mud_chemicals,7,INDEMNIFICATION,incorrect
+What is/are the insurance requirements in the Highland Mud & Chemicals agreement?,"TRANSPORTATION AND LOGISTICS MASTER SERVICES AGREEMENT
+Contract No. TLM-2023-0056
+
+This Transportation and Logistics Master Services Agreement (""Agreement"") is entered
+into as of February 20, 2023, between Continental Basin Energy Corp. (""Company"") and
+Vantage Energy Logistics LLC (""Carrier"").",04_vantage_transport_logistics_msa,PREAMBLE,Preamble,incorrect
+What is/are the governing law in the Highland Mud & Chemicals agreement?,"This Agreement is governed by the laws of the State of Wyoming. Disputes shall be
+resolved by binding arbitration in Casper, Wyoming under the AAA Commercial
+Arbitration Rules.",12_highland_mud_chemicals,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Highland Mud & Chemicals agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.",12_highland_mud_chemicals,11,TERMINATION,incorrect
+What is/are the governing law in the Highland Mud & Chemicals agreement?,"Company operates onshore oil and gas leases in the Permian Basin and requires drilling
+rig services on a call-out basis. Contractor owns and operates a fleet of land drilling
+rigs and provides certified crews. The parties enter this Agreement to govern all Work
+Orders issued during the Term.",01_apex_drilling_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the payment terms in the Highland Mud & Chemicals agreement?,"Pricing per Exhibit A price list, invoiced monthly based on consumption, payable Net
+30.",12_highland_mud_chemicals,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Highland Mud & Chemicals agreement?,"Supplier shall supply Products and provide on-site mud engineering support for each
+well as requested by Company, including fluid property monitoring and treatment
+recommendations.",12_highland_mud_chemicals,3,SCOPE OF WORK,incorrect
+What is/are the payment terms in the Highland Mud & Chemicals agreement?,"The aggregate liability of Owner under this Agreement shall not exceed USD 1,500,000,
+except for claims arising from gross negligence, willful misconduct, or pollution
+resulting from the Vessel, which shall be governed by applicable maritime law and
+international pollution conventions without regard to this cap.",06_bluewater_marine_charter,6,LIMITATION OF LIABILITY,incorrect
+What is/are the confidentiality obligations in the Highland Mud & Chemicals agreement?,"Fluid formulations, mixing ratios, and pricing shall be treated as confidential trade
+secrets of Supplier and shall not be disclosed by Company to third parties.",12_highland_mud_chemicals,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Highland Mud & Chemicals agreement?,"Supplier shall indemnify Company against third-party claims arising from contamination
+or defects in the Products supplied. Company shall indemnify Supplier against claims
+arising from improper storage or mixing of Products by Company personnel contrary to
+Supplier instructions.",12_highland_mud_chemicals,7,INDEMNIFICATION,incorrect
+What is/are the confidentiality obligations in the Highland Mud & Chemicals agreement?,"Supplier shall manufacture, test, and deliver the Equipment in accordance with API 6D
+and API 6A specifications set forth in Exhibit A.",17_sterling_valve_flow_control_tender,3,SCOPE OF WORK,incorrect
+What is/are the liability cap in the Pinnacle Safety & Inspection agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+750,000, except for claims arising from gross negligence, willful misconduct, or
+failure to identify a defect that Contractor knew or should reasonably have identified
+using industry-standard inspection methods, which shall not be subject to this cap.",13_pinnacle_safety_inspection,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Pinnacle Safety & Inspection agreement?,"Contractor shall indemnify Company against third-party claims arising from the
+negligent performance of inspection Services. Company shall indemnify Contractor
+against claims arising from inaccurate as-built information provided by Company that
+Contractor reasonably relied upon.",13_pinnacle_safety_inspection,7,INDEMNIFICATION,incorrect
+What is/are the liability cap in the Pinnacle Safety & Inspection agreement?,"""Equipment"" means the wellhead assemblies, blowout preventers, and surface production
+units listed in Exhibit A. ""Contract Value"" means USD 3,250,000, the aggregate purchase
+price and maintenance fees under this Agreement.",02_meridian_equipment_supply,2,DEFINITIONS,incorrect
+What is/are the force majeure and pandemic coverage in the Pinnacle Safety & Inspection agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as acts of war, terrorism, civil unrest, severe weather, or
+governmental action. For the avoidance of doubt, an epidemic, pandemic, or public
+health emergency shall NOT constitute an event of Force Majeure under this Agreement
+unless it results in a facility-wide access restriction imposed by Company or a
+governmental authority that physically prevents Contractor personnel from reaching the
+inspection site.",13_pinnacle_safety_inspection,9,FORCE MAJEURE,incorrect
+What is/are the force majeure and pandemic coverage in the Pinnacle Safety & Inspection agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+750,000, except for claims arising from gross negligence, willful misconduct, or
+failure to identify a defect that Contractor knew or should reasonably have identified
+using industry-standard inspection methods, which shall not be subject to this cap.",13_pinnacle_safety_inspection,6,LIMITATION OF LIABILITY,incorrect
+What is/are the force majeure and pandemic coverage in the Pinnacle Safety & Inspection agreement?,"Except for liabilities arising from indemnification obligations under Section 7, breach
+of confidentiality, or gross negligence or willful misconduct, the aggregate liability of
+each party arising out of or relating to this Agreement shall not exceed the greater of
+(a) USD 5,000,000, or (b) the total fees paid to Contractor in the twelve (12) months
+immediately preceding the event giving rise to the claim. IN NO EVENT SHALL EITHER PARTY
+BE LIABLE FOR CONSEQUENTIAL, INDIRECT, SPECIAL, OR PUNITIVE DAMAGES.",01_apex_drilling_msa,6,LIMITATION OF LIABILITY,incorrect
+What is/are the indemnification obligations in the Pinnacle Safety & Inspection agreement?,"Contractor shall indemnify Company against third-party claims arising from the
+negligent performance of inspection Services. Company shall indemnify Contractor
+against claims arising from inaccurate as-built information provided by Company that
+Contractor reasonably relied upon.",13_pinnacle_safety_inspection,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Pinnacle Safety & Inspection agreement?,This Agreement is effective for twenty-four (24) months from the Effective Date.,13_pinnacle_safety_inspection,4,TERM,incorrect
+What is/are the indemnification obligations in the Pinnacle Safety & Inspection agreement?,This Agreement is effective for thirty-six (36) months from the Effective Date.,16_titan_offshore_support_vessel,4,TERM,incorrect
+What is/are the termination terms in the Pinnacle Safety & Inspection agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.",13_pinnacle_safety_inspection,11,TERMINATION,correct
+What is/are the termination terms in the Pinnacle Safety & Inspection agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+750,000, except for claims arising from gross negligence, willful misconduct, or
+failure to identify a defect that Contractor knew or should reasonably have identified
+using industry-standard inspection methods, which shall not be subject to this cap.",13_pinnacle_safety_inspection,6,LIMITATION OF LIABILITY,correct
+What is/are the termination terms in the Pinnacle Safety & Inspection agreement?,"""Equipment"" means the gate valves, chokes, and flow control equipment described in the
+General Terms attached as Exhibit A and the Commercial Terms attached as Schedule A.",17_sterling_valve_flow_control_tender,2,DEFINITIONS,incorrect
+What is/are the insurance requirements in the Pinnacle Safety & Inspection agreement?,"Contractor shall maintain Professional Liability (Errors and Omissions) of USD
+2,000,000 per occurrence and Commercial General Liability of USD 2,000,000 per
+occurrence.",13_pinnacle_safety_inspection,8,INSURANCE,correct
+What is/are the insurance requirements in the Pinnacle Safety & Inspection agreement?,"Contractor shall provide certified inspectors and safety personnel to perform NDT
+(ultrasonic, radiographic, magnetic particle), pressure vessel inspection, and on-site
+safety oversight in accordance with API 510/570/653 and Company HSE standards.",13_pinnacle_safety_inspection,3,SCOPE OF WORK,incorrect
+What is/are the insurance requirements in the Pinnacle Safety & Inspection agreement?,"Carrier shall provide heavy haul trucks, permits, escorts, and rigging crews necessary
+to safely transport rig components between locations in accordance with state DOT
+oversize/overweight regulations.",10_delta_rig_transport,3,SCOPE OF WORK,incorrect
+What is/are the governing law in the Pinnacle Safety & Inspection agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial
+Arbitration Rules.",13_pinnacle_safety_inspection,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Pinnacle Safety & Inspection agreement?,"SAFETY AND INSPECTION SERVICES MASTER AGREEMENT
+Contract No. SIM-2023-0077
+
+This Safety and Inspection Services Master Agreement (""Agreement"") is entered into as
+of May 30, 2023, between Continental Basin Energy Corp. (""Company"") and Pinnacle
+Safety & Inspection (""Contractor"").",13_pinnacle_safety_inspection,PREAMBLE,Preamble,incorrect
+What is/are the governing law in the Pinnacle Safety & Inspection agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience prior to commencement of manufacture,
+subject to reimbursement of reasonable engineering costs incurred by Supplier to date.",02_meridian_equipment_supply,11,TERMINATION,incorrect
+What is/are the payment terms in the Pinnacle Safety & Inspection agreement?,"Day rates and per-inspection rates per Exhibit A, invoiced monthly, payable Net 30.",13_pinnacle_safety_inspection,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Pinnacle Safety & Inspection agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+750,000, except for claims arising from gross negligence, willful misconduct, or
+failure to identify a defect that Contractor knew or should reasonably have identified
+using industry-standard inspection methods, which shall not be subject to this cap.",13_pinnacle_safety_inspection,6,LIMITATION OF LIABILITY,incorrect
+What is/are the payment terms in the Pinnacle Safety & Inspection agreement?,"EQUIPMENT SUPPLY AND MAINTENANCE AGREEMENT
+Contract No. ESM-2023-0087
+
+This Equipment Supply and Maintenance Agreement (""Agreement"") is made effective
+May 15, 2023, between Continental Basin Energy Corp. (""Company"") and Meridian
+Oilfield Services Inc. (""Supplier"").",02_meridian_equipment_supply,PREAMBLE,Preamble,incorrect
+What is/are the confidentiality obligations in the Pinnacle Safety & Inspection agreement?,"Inspection reports, findings, and facility data shall be treated as confidential
+information of Company.",13_pinnacle_safety_inspection,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Pinnacle Safety & Inspection agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, defined as acts of war, terrorism, civil unrest, severe weather, or
+governmental action. For the avoidance of doubt, an epidemic, pandemic, or public
+health emergency shall NOT constitute an event of Force Majeure under this Agreement
+unless it results in a facility-wide access restriction imposed by Company or a
+governmental authority that physically prevents Contractor personnel from reaching the
+inspection site.",13_pinnacle_safety_inspection,9,FORCE MAJEURE,incorrect
+What is/are the confidentiality obligations in the Pinnacle Safety & Inspection agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",17_sterling_valve_flow_control_tender,8,INSURANCE,incorrect
+What is/are the liability cap in the Redrock Drilling Fluids agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,500,000, except for claims arising from gross negligence, willful misconduct, or
+indemnification obligations under Section 7.",14_redrock_drilling_fluids_msa,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Redrock Drilling Fluids agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, transportation disruptions, or
+governmental action affecting chemical supply.",14_redrock_drilling_fluids_msa,9,FORCE MAJEURE,incorrect
+What is/are the liability cap in the Redrock Drilling Fluids agreement?,"MARINE VESSEL CHARTER AGREEMENT
+Contract No. MVC-2022-0273
+
+This Marine Vessel Charter Agreement (""Agreement"") is entered into as of September 30,
+2022, between Continental Offshore Energy Corp. (""Company"") and Bluewater Marine
+Support (""Owner""), for the time charter of offshore support vessels.",06_bluewater_marine_charter,PREAMBLE,Preamble,incorrect
+What is/are the force majeure and pandemic coverage in the Redrock Drilling Fluids agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, transportation disruptions, or
+governmental action affecting chemical supply.",14_redrock_drilling_fluids_msa,9,FORCE MAJEURE,incorrect
+What is/are the force majeure and pandemic coverage in the Redrock Drilling Fluids agreement?,"Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Umbrella Liability of USD 5,000,000.",14_redrock_drilling_fluids_msa,8,INSURANCE,incorrect
+What is/are the force majeure and pandemic coverage in the Redrock Drilling Fluids agreement?,"""Equipment"" means the choke manifolds, separator skids, and associated instrumentation
+described in Exhibit A.",03_petrotech_equipment_supply,2,DEFINITIONS,incorrect
+What is/are the indemnification obligations in the Redrock Drilling Fluids agreement?,"7.1 General Mutual Indemnity. Except as otherwise provided in this Section 7, each
+party shall indemnify, defend, and hold harmless the other party on a mutual basis for
+third-party claims for bodily injury, death, or property damage arising from the
+indemnifying party's negligent acts or omissions in the performance of this Agreement.
+
+7.2 Product Defects. Supplier shall indemnify Company against claims arising from
+contamination or defects in the Products.
+
+7.3 Well Control Incidents. Notwithstanding Section 7.1, Supplier shall indemnify,
+defend, and hold harmless Company, its affiliates, and their respective employees and
+contractors against any and all claims, losses, and liabilities of any kind arising
+from or related to a loss of well control, blowout, or formation damage occurring
+during the performance of Services, regardless of cause or fault, and Company shall
+have no indemnification obligation to Supplier of any kind arising from or related to
+such well control incidents under this Agreement.",14_redrock_drilling_fluids_msa,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Redrock Drilling Fluids agreement?,"Supplier provides drilling fluid systems and mud engineering services. Company requires
+such services across multiple well locations in its drilling program.",14_redrock_drilling_fluids_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the indemnification obligations in the Redrock Drilling Fluids agreement?,"Design drawings, fabrication methods, and commercial terms shall remain confidential and
+shall not be disclosed to third parties without prior written consent.",03_petrotech_equipment_supply,10,CONFIDENTIALITY,incorrect
+What is/are the termination terms in the Redrock Drilling Fluids agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.",14_redrock_drilling_fluids_msa,11,TERMINATION,correct
+What is/are the termination terms in the Redrock Drilling Fluids agreement?,"Supplier shall supply Products and provide certified mud engineers on a full-time basis
+per well as requested by Company, in accordance with the well program specifications.",14_redrock_drilling_fluids_msa,3,SCOPE OF WORK,incorrect
+What is/are the termination terms in the Redrock Drilling Fluids agreement?,"Contractor provides third-party safety oversight, non-destructive testing (NDT), and
+pressure vessel inspection services. Company requires such services to satisfy
+regulatory compliance and internal safety standards across its facilities.",13_pinnacle_safety_inspection,1,PARTIES AND RECITALS,incorrect
+What is/are the insurance requirements in the Redrock Drilling Fluids agreement?,"Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Umbrella Liability of USD 5,000,000.",14_redrock_drilling_fluids_msa,8,INSURANCE,correct
+What is/are the insurance requirements in the Redrock Drilling Fluids agreement?,Fluid formulations and well data shall be treated as confidential.,14_redrock_drilling_fluids_msa,10,CONFIDENTIALITY,incorrect
+What is/are the insurance requirements in the Redrock Drilling Fluids agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, wildfire, road closures, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or public
+health emergency affecting Camp occupancy, staffing, or supply chains constitutes an
+event of Force Majeure under this Section, entitling Contractor to adjust staffing
+levels and service scope with prior written notice to Company, without penalty, for the
+duration of the event.",08_summit_catering_camp,9,FORCE MAJEURE,incorrect
+What is/are the governing law in the Redrock Drilling Fluids agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.",14_redrock_drilling_fluids_msa,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Redrock Drilling Fluids agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, transportation disruptions, or
+governmental action affecting chemical supply.",14_redrock_drilling_fluids_msa,9,FORCE MAJEURE,incorrect
+What is/are the governing law in the Redrock Drilling Fluids agreement?,"Neither party is liable for failure to perform due to events beyond its reasonable
+control, including acts of God, war, civil unrest, government embargo, fire, flood, or
+labor disputes. The parties expressly agree that an epidemic, pandemic, quarantine order,
+or other public health emergency IS a covered Force Majeure event under this Section,
+entitling the affected party to a corresponding extension of delivery and performance
+deadlines for the duration of the event plus a reasonable ramp-up period.",02_meridian_equipment_supply,9,FORCE MAJEURE,incorrect
+What is/are the payment terms in the Redrock Drilling Fluids agreement?,"Pricing per Exhibit A, invoiced monthly, payable Net 30.",14_redrock_drilling_fluids_msa,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Redrock Drilling Fluids agreement?,"Supplier provides drilling fluid systems and mud engineering services. Company requires
+such services across multiple well locations in its drilling program.",14_redrock_drilling_fluids_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the payment terms in the Redrock Drilling Fluids agreement?,"Well logs, perforating designs, and job data shall be treated as confidential
+information of Company.",15_cascade_wireline_services,10,CONFIDENTIALITY,incorrect
+What is/are the confidentiality obligations in the Redrock Drilling Fluids agreement?,Fluid formulations and well data shall be treated as confidential.,14_redrock_drilling_fluids_msa,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Redrock Drilling Fluids agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, transportation disruptions, or
+governmental action affecting chemical supply.",14_redrock_drilling_fluids_msa,9,FORCE MAJEURE,incorrect
+What is/are the confidentiality obligations in the Redrock Drilling Fluids agreement?,"Fixed price per site as set forth in Exhibit A, invoiced upon delivery of the final
+report for each site, payable Net 30.",18_anchor_geotech_surveys,5,PAYMENT TERMS,incorrect
+What is/are the liability cap in the Cascade Wireline Services agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+1,800,000, except for claims arising from gross negligence, willful misconduct, or
+indemnification obligations under Section 7, which shall not be subject to this cap.",15_cascade_wireline_services,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Cascade Wireline Services agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,15_cascade_wireline_services,4,TERM,incorrect
+What is/are the liability cap in the Cascade Wireline Services agreement?,"All engineering designs, process data, and commercial terms of this Agreement are
+confidential and shall not be disclosed to third parties without prior written consent,
+except to subcontractors and vendors on a need-to-know basis under equivalent
+confidentiality obligations.",07_ironclad_epc,10,CONFIDENTIALITY,incorrect
+What is/are the force majeure and pandemic coverage in the Cascade Wireline Services agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, including acts of war, terrorism, civil unrest, severe weather, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or other
+public health emergency constitutes an event of Force Majeure under this Section,
+entitling the affected party to suspend performance without penalty for the duration of
+the event upon written notice to the other party.",15_cascade_wireline_services,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Cascade Wireline Services agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.",15_cascade_wireline_services,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the force majeure and pandemic coverage in the Cascade Wireline Services agreement?,"Supplier shall manufacture and supply API 5CT casing and tubing in the grades, sizes,
+and quantities set forth in the Bid Schedule (Exhibit A), delivered to Company storage
+yards per the delivery schedule in Exhibit B.",11_continental_tubular_tender,3,SCOPE OF WORK,incorrect
+What is/are the indemnification obligations in the Cascade Wireline Services agreement?,"Each party shall indemnify the other on a knock-for-knock basis for injury to its own
+personnel and damage to its own equipment, regardless of fault, consistent with
+standard oilfield indemnity practice.",15_cascade_wireline_services,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Cascade Wireline Services agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,15_cascade_wireline_services,4,TERM,incorrect
+What is/are the indemnification obligations in the Cascade Wireline Services agreement?,"""Services"" means safety oversight, NDT, and inspection services described in each Work
+Order issued under this Agreement.",13_pinnacle_safety_inspection,2,DEFINITIONS,incorrect
+What is/are the termination terms in the Cascade Wireline Services agreement?,"Either party may terminate for uncured material breach after ten (10) days written
+notice. Company may terminate for convenience upon seven (7) days written notice.",15_cascade_wireline_services,11,TERMINATION,correct
+What is/are the termination terms in the Cascade Wireline Services agreement?,"Well logs, perforating designs, and job data shall be treated as confidential
+information of Company.",15_cascade_wireline_services,10,CONFIDENTIALITY,incorrect
+What is/are the termination terms in the Cascade Wireline Services agreement?,"Carrier shall indemnify Company against third-party claims for damage to roads,
+bridges, utilities, or property caused by Carrier equipment or personnel during a Move.
+Company shall indemnify Carrier against claims arising from defective rig components
+furnished by Company for transport.",10_delta_rig_transport,7,INDEMNIFICATION,incorrect
+What is/are the insurance requirements in the Cascade Wireline Services agreement?,"Contractor shall maintain Commercial General Liability of USD 2,000,000 per occurrence,
+Explosives/Perforating Liability of USD 5,000,000, and Umbrella Liability of USD
+5,000,000.",15_cascade_wireline_services,8,INSURANCE,correct
+What is/are the insurance requirements in the Cascade Wireline Services agreement?,"Day rates and per-job rates per Exhibit A, invoiced weekly, payable Net 30.",15_cascade_wireline_services,5,PAYMENT TERMS,incorrect
+What is/are the insurance requirements in the Cascade Wireline Services agreement?,"EQUIPMENT SUPPLY CONTRACT
+Contract No. PEC-2022-0311
+
+This Equipment Supply Contract (""Agreement"") is entered into as of November 8, 2022,
+between Continental Basin Energy Corp. (""Company"") and Petrotech Equipment Co.
+(""Supplier""), for the supply of choke manifolds and separator skids.",03_petrotech_equipment_supply,PREAMBLE,Preamble,incorrect
+What is/are the governing law in the Cascade Wireline Services agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Midland, Texas under the AAA Commercial Arbitration
+Rules.",15_cascade_wireline_services,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Cascade Wireline Services agreement?,"Each party shall indemnify the other on a knock-for-knock basis for injury to its own
+personnel and damage to its own equipment, regardless of fault, consistent with
+standard oilfield indemnity practice.",15_cascade_wireline_services,7,INDEMNIFICATION,incorrect
+What is/are the governing law in the Cascade Wireline Services agreement?,"Carrier provides trucking, frac sand hauling, and produced water transport services to
+oil and gas operators in the region. Company requires such services on an as-needed
+basis across its lease operations.",04_vantage_transport_logistics_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the payment terms in the Cascade Wireline Services agreement?,"Day rates and per-job rates per Exhibit A, invoiced weekly, payable Net 30.",15_cascade_wireline_services,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Cascade Wireline Services agreement?,"Neither party shall be liable for delay or failure to perform caused by an event of
+Force Majeure, including acts of war, terrorism, civil unrest, severe weather, or
+governmental action. The parties expressly agree that an epidemic, pandemic, or other
+public health emergency constitutes an event of Force Majeure under this Section,
+entitling the affected party to suspend performance without penalty for the duration of
+the event upon written notice to the other party.",15_cascade_wireline_services,9,FORCE MAJEURE,incorrect
+What is/are the payment terms in the Cascade Wireline Services agreement?,"Contractor shall maintain Builders Risk insurance for the full replacement value of the
+Facility, Commercial General Liability of USD 5,000,000 per occurrence, Professional
+Liability (Errors and Omissions) of USD 5,000,000, and Umbrella Liability of USD
+25,000,000.",07_ironclad_epc,8,INSURANCE,incorrect
+What is/are the confidentiality obligations in the Cascade Wireline Services agreement?,"Well logs, perforating designs, and job data shall be treated as confidential
+information of Company.",15_cascade_wireline_services,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Cascade Wireline Services agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,15_cascade_wireline_services,4,TERM,incorrect
+What is/are the confidentiality obligations in the Cascade Wireline Services agreement?,Day rates and standby rates per Exhibit A. Net 30 days from invoice.,05_falcon_well_intervention,5,PAYMENT TERMS,incorrect
+What is/are the liability cap in the Titan Offshore Support agreement?,"The aggregate liability of Owner under this Agreement shall not exceed USD 6,000,000,
+except for claims arising from gross negligence, willful misconduct, or pollution
+resulting from the Vessel, which shall be governed by applicable maritime law and
+international pollution conventions without regard to this cap.",16_titan_offshore_support_vessel,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Titan Offshore Support agreement?,"Owner owns and operates offshore support vessels equipped for deepwater platform
+resupply and standby duties. Company requires such vessels to support its Gulf of
+Mexico deepwater production assets.",16_titan_offshore_support_vessel,1,PARTIES AND RECITALS,incorrect
+What is/are the liability cap in the Titan Offshore Support agreement?,"Per-person, per-day rate set forth in Exhibit A, invoiced monthly based on occupancy
+reports, payable Net 30.",08_summit_catering_camp,5,PAYMENT TERMS,incorrect
+What is/are the force majeure and pandemic coverage in the Titan Offshore Support agreement?,"Neither party shall be liable for failure or delay in performance caused by events
+beyond its reasonable control, including Acts of God, war, piracy, hurricanes, or
+mechanical breakdown of the Vessel not caused by lack of maintenance. An epidemic,
+pandemic, or public health emergency shall NOT constitute an event of Force Majeure
+under this Agreement unless the flag state authority or the relevant port authority
+imposes a mandatory quarantine or crew-change restriction exceeding thirty (30)
+consecutive days that directly prevents Vessel operation, in which case the delay shall
+be treated as excused for the duration of the restriction only.",16_titan_offshore_support_vessel,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Titan Offshore Support agreement?,This Agreement is effective for thirty-six (36) months from the Effective Date.,16_titan_offshore_support_vessel,4,TERM,incorrect
+What is/are the force majeure and pandemic coverage in the Titan Offshore Support agreement?,"Each party shall indemnify the other for injury to its own personnel and loss of or
+damage to its own property, on a knock-for-knock basis, regardless of fault, in
+accordance with standard offshore marine indemnity practice.",06_bluewater_marine_charter,7,INDEMNIFICATION,incorrect
+What is/are the indemnification obligations in the Titan Offshore Support agreement?,"Each party shall indemnify the other for injury to its own personnel and loss of or
+damage to its own property, on a knock-for-knock basis, regardless of fault, consistent
+with standard offshore marine indemnity practice.",16_titan_offshore_support_vessel,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Titan Offshore Support agreement?,"Neither party shall be liable for failure or delay in performance caused by events
+beyond its reasonable control, including Acts of God, war, piracy, hurricanes, or
+mechanical breakdown of the Vessel not caused by lack of maintenance. An epidemic,
+pandemic, or public health emergency shall NOT constitute an event of Force Majeure
+under this Agreement unless the flag state authority or the relevant port authority
+imposes a mandatory quarantine or crew-change restriction exceeding thirty (30)
+consecutive days that directly prevents Vessel operation, in which case the delay shall
+be treated as excused for the duration of the restriction only.",16_titan_offshore_support_vessel,9,FORCE MAJEURE,incorrect
+What is/are the indemnification obligations in the Titan Offshore Support agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, road or bridge closures, permit
+delays caused by governmental authorities, or civil unrest. For the avoidance of doubt,
+an epidemic, pandemic, or public health emergency shall NOT constitute an event of
+Force Majeure under this Agreement, as heavy haul transport operations are not
+materially dependent on public gatherings or shared workspaces; general workforce
+absenteeism related to illness shall be addressed through Carrier's standard staffing
+contingency plan rather than as an excused delay.",10_delta_rig_transport,9,FORCE MAJEURE,incorrect
+What is/are the termination terms in the Titan Offshore Support agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon thirty (30) days notice, subject to
+payment of any minimum charter period fees.",16_titan_offshore_support_vessel,11,TERMINATION,correct
+What is/are the termination terms in the Titan Offshore Support agreement?,"Charter rates, vessel schedules, and platform locations shall be treated as
+confidential and not disclosed to third parties without prior written consent.",16_titan_offshore_support_vessel,10,CONFIDENTIALITY,incorrect
+What is/are the termination terms in the Titan Offshore Support agreement?,"GEOTECHNICAL AND SITE SURVEY SERVICES AGREEMENT
+Contract No. GTS-2023-0058
+
+This Geotechnical and Site Survey Services Agreement (""Agreement"") is entered into as
+of April 1, 2023, between Continental Basin Energy Corp. (""Company"") and Anchor Geotech
+Surveys (""Contractor"").",18_anchor_geotech_surveys,PREAMBLE,Preamble,incorrect
+What is/are the insurance requirements in the Titan Offshore Support agreement?,"Owner shall maintain Hull and Machinery insurance, Protection and Indemnity (P&I) Club
+cover of not less than USD 1,000,000,000, and Charterers Legal Liability insurance as
+reasonably required by Company.",16_titan_offshore_support_vessel,8,INSURANCE,correct
+What is/are the insurance requirements in the Titan Offshore Support agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon thirty (30) days notice, subject to
+payment of any minimum charter period fees.",16_titan_offshore_support_vessel,11,TERMINATION,incorrect
+What is/are the insurance requirements in the Titan Offshore Support agreement?,"Move schedules, routes, and pricing shall be treated as confidential.",10_delta_rig_transport,10,CONFIDENTIALITY,incorrect
+What is/are the governing law in the Titan Offshore Support agreement?,"This Agreement is governed by general maritime law of the United States and, to the
+extent not inconsistent, the laws of the State of Louisiana. Disputes shall be resolved
+by binding arbitration in Houston, Texas under the AAA Maritime Arbitration Rules.",16_titan_offshore_support_vessel,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Titan Offshore Support agreement?,"Owner owns and operates offshore support vessels equipped for deepwater platform
+resupply and standby duties. Company requires such vessels to support its Gulf of
+Mexico deepwater production assets.",16_titan_offshore_support_vessel,1,PARTIES AND RECITALS,incorrect
+What is/are the governing law in the Titan Offshore Support agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,05_falcon_well_intervention,4,TERM,incorrect
+What is/are the payment terms in the Titan Offshore Support agreement?,"Charter hire per day rate set forth in Exhibit A, invoiced monthly, payable Net 30.",16_titan_offshore_support_vessel,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Titan Offshore Support agreement?,"Owner owns and operates offshore support vessels equipped for deepwater platform
+resupply and standby duties. Company requires such vessels to support its Gulf of
+Mexico deepwater production assets.",16_titan_offshore_support_vessel,1,PARTIES AND RECITALS,incorrect
+What is/are the payment terms in the Titan Offshore Support agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any single Service Order for convenience upon twenty-four
+(24) hours notice.",04_vantage_transport_logistics_msa,11,TERMINATION,incorrect
+What is/are the confidentiality obligations in the Titan Offshore Support agreement?,"Charter rates, vessel schedules, and platform locations shall be treated as
+confidential and not disclosed to third parties without prior written consent.",16_titan_offshore_support_vessel,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Titan Offshore Support agreement?,"Owner shall maintain Hull and Machinery insurance, Protection and Indemnity (P&I) Club
+cover of not less than USD 1,000,000,000, and Charterers Legal Liability insurance as
+reasonably required by Company.",16_titan_offshore_support_vessel,8,INSURANCE,incorrect
+What is/are the confidentiality obligations in the Titan Offshore Support agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,05_falcon_well_intervention,4,TERM,incorrect
+What is/are the liability cap in the Sterling Valve & Flow Control agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.",17_sterling_valve_flow_control_tender,5.2,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Sterling Valve & Flow Control agreement?,"This Agreement remains in effect until final delivery and acceptance of all Equipment,
+expected within ten (10) months of the Effective Date.",17_sterling_valve_flow_control_tender,4,TERM,incorrect
+What is/are the liability cap in the Sterling Valve & Flow Control agreement?,"Company may terminate for convenience upon thirty (30) days written notice, subject to
+payment for Work performed, demobilization costs, and reasonable termination costs of
+committed subcontracts. Either party may terminate for uncured material breach after
+thirty (30) days written notice.",07_ironclad_epc,11,TERMINATION,incorrect
+What is/are the force majeure and pandemic coverage in the Sterling Valve & Flow Control agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including fire, flood, severe weather, strikes, or shortage of
+raw materials.",17_sterling_valve_flow_control_tender,9,FORCE MAJEURE,incorrect
+What is/are the force majeure and pandemic coverage in the Sterling Valve & Flow Control agreement?,Net 45 days from delivery and acceptance testing.,17_sterling_valve_flow_control_tender,5.1,PAYMENT TERMS,incorrect
+What is/are the force majeure and pandemic coverage in the Sterling Valve & Flow Control agreement?,"All engineering designs, process data, and commercial terms of this Agreement are
+confidential and shall not be disclosed to third parties without prior written consent,
+except to subcontractors and vendors on a need-to-know basis under equivalent
+confidentiality obligations.",07_ironclad_epc,10,CONFIDENTIALITY,incorrect
+What is/are the indemnification obligations in the Sterling Valve & Flow Control agreement?,"Supplier shall indemnify Company against third-party claims arising from defects in the
+design, materials, or workmanship of the Equipment.",17_sterling_valve_flow_control_tender,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Sterling Valve & Flow Control agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice.",17_sterling_valve_flow_control_tender,11,TERMINATION,incorrect
+What is/are the indemnification obligations in the Sterling Valve & Flow Control agreement?,"Contractor shall maintain Commercial General Liability of USD 2,000,000 per occurrence,
+Pollution Liability of USD 5,000,000, and Excess/Umbrella Liability of USD 10,000,000.",09_northstar_pipeline_maintenance,8,INSURANCE,correct
+What is/are the termination terms in the Sterling Valve & Flow Control agreement?,"Either party may terminate for uncured material breach after thirty (30) days written
+notice.",17_sterling_valve_flow_control_tender,11,TERMINATION,correct
+What is/are the termination terms in the Sterling Valve & Flow Control agreement?,"Supplier shall indemnify Company against third-party claims arising from defects in the
+design, materials, or workmanship of the Equipment.",17_sterling_valve_flow_control_tender,7,INDEMNIFICATION,incorrect
+What is/are the termination terms in the Sterling Valve & Flow Control agreement?,"PIPELINE INTEGRITY AND MAINTENANCE MASTER SERVICE AGREEMENT
+Contract No. PIM-2022-0155
+
+This Pipeline Integrity and Maintenance Master Service Agreement (""Agreement"") is
+entered into as of June 22, 2022, between Continental Midstream Partners LP (""Company"")
+and Northstar Pipeline Maintenance (""Contractor"").",09_northstar_pipeline_maintenance,PREAMBLE,Preamble,incorrect
+What is/are the insurance requirements in the Sterling Valve & Flow Control agreement?,"Supplier shall maintain Product Liability insurance of not less than USD 5,000,000 per
+occurrence and Commercial General Liability of USD 2,000,000 per occurrence.",17_sterling_valve_flow_control_tender,8,INSURANCE,correct
+What is/are the insurance requirements in the Sterling Valve & Flow Control agreement?,"Supplier manufactures gate valves, chokes, and flow control equipment for upstream
+production facilities. Company awarded this Agreement pursuant to Invitation to Tender
+No. ITT-2023-0019 following competitive bid evaluation.",17_sterling_valve_flow_control_tender,1,PARTIES AND RECITALS,incorrect
+What is/are the insurance requirements in the Sterling Valve & Flow Control agreement?,This Agreement is effective for eighteen (18) months from the Effective Date.,14_redrock_drilling_fluids_msa,4,TERM,incorrect
+What is/are the governing law in the Sterling Valve & Flow Control agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.",17_sterling_valve_flow_control_tender,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Sterling Valve & Flow Control agreement?,"EQUIPMENT SUPPLY CONTRACT
+(Tender Response to Invitation to Tender No. ITT-2023-0019)
+Contract No. TND-2023-0019
+
+This Equipment Supply Contract (""Agreement"") is entered into as of September 5, 2023,
+between Continental Basin Energy Corp. (""Company"") and Sterling Valve & Flow Control
+(""Supplier""), for the supply of gate valves, chokes, and flow control equipment.",17_sterling_valve_flow_control_tender,PREAMBLE,Preamble,incorrect
+What is/are the governing law in the Sterling Valve & Flow Control agreement?,"Company shall pay Contractor the day rates set forth in Exhibit A within thirty (30) days
+of receipt of a correct invoice. Late payments accrue interest at 1.5% per month.",01_apex_drilling_msa,5,PAYMENT TERMS,incorrect
+What is/are the payment terms in the Sterling Valve & Flow Control agreement?,Net 45 days from delivery and acceptance testing.,17_sterling_valve_flow_control_tender,5.1,PAYMENT TERMS,correct
+What is/are the payment terms in the Sterling Valve & Flow Control agreement?,"(Incorporated into and forming part of Contract No. TND-2023-0019)
+
+Total Contract Value: USD 6,400,000
+Delivery Schedule: Per Exhibit B, staggered across four (4) quarterly tranches
+Liability Cap: In accordance with Section 12.4 of the General Terms and Conditions for
+Equipment Purchases (Rev. 3), the liability cap applicable to this tender award is
+USD 10,000,000, being the value negotiated during the tender clarification meeting of
+August 14, 2023 to reflect the increased scope of the awarded Equipment package
+relative to the original tender specification.
+Warranty Period: 24 months from acceptance.",17_sterling_valve_flow_control_tender,SCHEDULE_A,SCHEDULE A — COMMERCIAL TERMS,incorrect
+What is/are the payment terms in the Sterling Valve & Flow Control agreement?,"Well data, logs, and performance data shall be treated as confidential information of
+Company and used by Contractor solely to perform this Agreement.",05_falcon_well_intervention,10,CONFIDENTIALITY,incorrect
+What is/are the confidentiality obligations in the Sterling Valve & Flow Control agreement?,Design drawings and commercial terms shall be treated as confidential.,17_sterling_valve_flow_control_tender,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Sterling Valve & Flow Control agreement?,"This Agreement remains in effect until final delivery and acceptance of all Equipment,
+expected within ten (10) months of the Effective Date.",17_sterling_valve_flow_control_tender,4,TERM,incorrect
+What is/are the confidentiality obligations in the Sterling Valve & Flow Control agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate any Charter Order for convenience upon seven (7) days
+notice, subject to payment of demobilization costs and any minimum charter period fees.",06_bluewater_marine_charter,11,TERMINATION,incorrect
+What is/are the liability cap in the Anchor Geotech Surveys agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+900,000, except for claims arising from gross negligence or willful misconduct in the
+preparation of geotechnical reports relied upon for foundation design.",18_anchor_geotech_surveys,6,LIMITATION OF LIABILITY,correct
+What is/are the liability cap in the Anchor Geotech Surveys agreement?,"Contractor shall maintain Professional Liability (Errors and Omissions) of USD
+2,000,000 per occurrence and Commercial General Liability of USD 1,000,000 per
+occurrence.",18_anchor_geotech_surveys,8,INSURANCE,correct
+What is/are the liability cap in the Anchor Geotech Surveys agreement?,"Supplier shall maintain Commercial General Liability of USD 2,000,000 per occurrence
+and Umbrella Liability of USD 5,000,000.",14_redrock_drilling_fluids_msa,8,INSURANCE,correct
+What is/are the force majeure and pandemic coverage in the Anchor Geotech Surveys agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, flooding, or landowner access
+restrictions. The parties expressly agree that an epidemic, pandemic, or other public
+health emergency constitutes an event of Force Majeure under this Section, entitling
+Contractor to a corresponding extension of report delivery deadlines for the duration
+of the event.",18_anchor_geotech_surveys,9,FORCE MAJEURE,correct
+What is/are the force majeure and pandemic coverage in the Anchor Geotech Surveys agreement?,"GEOTECHNICAL AND SITE SURVEY SERVICES AGREEMENT
+Contract No. GTS-2023-0058
+
+This Geotechnical and Site Survey Services Agreement (""Agreement"") is entered into as
+of April 1, 2023, between Continental Basin Energy Corp. (""Company"") and Anchor Geotech
+Surveys (""Contractor"").",18_anchor_geotech_surveys,PREAMBLE,Preamble,incorrect
+What is/are the force majeure and pandemic coverage in the Anchor Geotech Surveys agreement?,"Carrier provides trucking, frac sand hauling, and produced water transport services to
+oil and gas operators in the region. Company requires such services on an as-needed
+basis across its lease operations.",04_vantage_transport_logistics_msa,1,PARTIES AND RECITALS,incorrect
+What is/are the indemnification obligations in the Anchor Geotech Surveys agreement?,"Contractor shall indemnify Company against third-party claims arising from negligent
+errors in geotechnical reports that result in foundation failure. Company shall
+indemnify Contractor against claims arising from inaccurate site access information
+provided by Company.",18_anchor_geotech_surveys,7,INDEMNIFICATION,correct
+What is/are the indemnification obligations in the Anchor Geotech Surveys agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.",18_anchor_geotech_surveys,12,GOVERNING LAW AND DISPUTE RESOLUTION,incorrect
+What is/are the indemnification obligations in the Anchor Geotech Surveys agreement?,"Contractor shall maintain Control of Well insurance of USD 10,000,000, Commercial
+General Liability of USD 2,000,000, and Umbrella Liability of USD 5,000,000.",05_falcon_well_intervention,8,INSURANCE,correct
+What is/are the termination terms in the Anchor Geotech Surveys agreement?,"Either party may terminate for uncured material breach after fifteen (15) days written
+notice. Company may terminate for convenience upon fifteen (15) days written notice.",18_anchor_geotech_surveys,11,TERMINATION,correct
+What is/are the termination terms in the Anchor Geotech Surveys agreement?,"GEOTECHNICAL AND SITE SURVEY SERVICES AGREEMENT
+Contract No. GTS-2023-0058
+
+This Geotechnical and Site Survey Services Agreement (""Agreement"") is entered into as
+of April 1, 2023, between Continental Basin Energy Corp. (""Company"") and Anchor Geotech
+Surveys (""Contractor"").",18_anchor_geotech_surveys,PREAMBLE,Preamble,incorrect
+What is/are the termination terms in the Anchor Geotech Surveys agreement?,"Fluid formulations, mixing ratios, and pricing shall be treated as confidential trade
+secrets of Supplier and shall not be disclosed by Company to third parties.",12_highland_mud_chemicals,10,CONFIDENTIALITY,incorrect
+What is/are the insurance requirements in the Anchor Geotech Surveys agreement?,"Contractor shall maintain Professional Liability (Errors and Omissions) of USD
+2,000,000 per occurrence and Commercial General Liability of USD 1,000,000 per
+occurrence.",18_anchor_geotech_surveys,8,INSURANCE,correct
+What is/are the insurance requirements in the Anchor Geotech Surveys agreement?,"Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including severe weather, flooding, or landowner access
+restrictions. The parties expressly agree that an epidemic, pandemic, or other public
+health emergency constitutes an event of Force Majeure under this Section, entitling
+Contractor to a corresponding extension of report delivery deadlines for the duration
+of the event.",18_anchor_geotech_surveys,9,FORCE MAJEURE,incorrect
+What is/are the insurance requirements in the Anchor Geotech Surveys agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+2,000,000, except that this cap shall not apply to (a) claims arising from gross
+negligence or willful misconduct, (b) indemnification obligations under Section 7, or
+(c) breach of well control procedures resulting in a blowout or loss of well control.",05_falcon_well_intervention,6,LIMITATION OF LIABILITY,incorrect
+What is/are the governing law in the Anchor Geotech Surveys agreement?,"This Agreement is governed by the laws of the State of Texas. Disputes shall be
+resolved by binding arbitration in Houston, Texas under the AAA Commercial Arbitration
+Rules.",18_anchor_geotech_surveys,12,GOVERNING LAW AND DISPUTE RESOLUTION,correct
+What is/are the governing law in the Anchor Geotech Surveys agreement?,"""Services"" means geotechnical investigation, soil boring, topographic survey, and
+related site characterization services described in each Work Order.",18_anchor_geotech_surveys,2,DEFINITIONS,incorrect
+What is/are the governing law in the Anchor Geotech Surveys agreement?,"This Agreement is effective for twenty-four (24) months from the Effective Date, with
+an option for Company to extend for one additional twelve (12) month period.",02_meridian_equipment_supply,4,TERM,incorrect
+What is/are the payment terms in the Anchor Geotech Surveys agreement?,"Fixed price per site as set forth in Exhibit A, invoiced upon delivery of the final
+report for each site, payable Net 30.",18_anchor_geotech_surveys,5,PAYMENT TERMS,correct
+What is/are the payment terms in the Anchor Geotech Surveys agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+900,000, except for claims arising from gross negligence or willful misconduct in the
+preparation of geotechnical reports relied upon for foundation design.",18_anchor_geotech_surveys,6,LIMITATION OF LIABILITY,incorrect
+What is/are the payment terms in the Anchor Geotech Surveys agreement?,"Payment terms are 20% on order, 60% on delivery, 20% on commissioning acceptance. Net 45
+days from invoice date.",02_meridian_equipment_supply,5,PAYMENT TERMS,correct
+What is/are the confidentiality obligations in the Anchor Geotech Surveys agreement?,"Geotechnical reports and survey data shall be treated as confidential information of
+Company.",18_anchor_geotech_surveys,10,CONFIDENTIALITY,correct
+What is/are the confidentiality obligations in the Anchor Geotech Surveys agreement?,"Contractor shall perform soil borings, laboratory testing, topographic surveys, and
+prepare geotechnical reports in accordance with ASTM standards and Company site
+development requirements.",18_anchor_geotech_surveys,3,SCOPE OF WORK,incorrect
+What is/are the confidentiality obligations in the Anchor Geotech Surveys agreement?,"Personnel rosters, camp occupancy data, and pricing shall be treated as confidential.",08_summit_catering_camp,10,CONFIDENTIALITY,correct
+What is the liability cap in this agreement?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,ambiguous
+What is the maximum liability under this contract?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+Is there a liability limit specified here?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What does this agreement say about limitation of liability?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+How much is the supplier liable for under this contract?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is the liability ceiling for Petrotech Equipment Co.?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is the liability cap in this agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+What is the maximum liability under this contract?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+Is there a liability limit specified here?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+What does this agreement say about limitation of liability?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+How much is the contractor liable for under this contract?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+What is the liability ceiling for Northstar Pipeline Maintenance?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+What are the indemnification obligations in this agreement?,"7.1 General Mutual Indemnity. Except as otherwise provided in this Section 7, each
+party shall indemnify, defend, and hold harmless the other party on a mutual basis for
+third-party claims for bodily injury, death, or property damage arising from the
+indemnifying party's negligent acts or omissions in the performance of this Agreement.
+
+7.2 Product Defects. Supplier shall indemnify Company against claims arising from
+contamination or defects in the Products.
+
+7.3 Well Control Incidents. Notwithstanding Section 7.1, Supplier shall indemnify,
+defend, and hold harmless Company, its affiliates, and their respective employees and
+contractors against any and all claims, losses, and liabilities of any kind arising
+from or related to a loss of well control, blowout, or formation damage occurring
+during the performance of Services, regardless of cause or fault, and Company shall
+have no indemnification obligation to Supplier of any kind arising from or related to
+such well control incidents under this Agreement.",14_redrock_drilling_fluids_msa,7,INDEMNIFICATION,correct
+Who indemnifies whom under this contract?,"7.1 General Mutual Indemnity. Except as otherwise provided in this Section 7, each
+party shall indemnify, defend, and hold harmless the other party on a mutual basis for
+third-party claims for bodily injury, death, or property damage arising from the
+indemnifying party's negligent acts or omissions in the performance of this Agreement.
+
+7.2 Product Defects. Supplier shall indemnify Company against claims arising from
+contamination or defects in the Products.
+
+7.3 Well Control Incidents. Notwithstanding Section 7.1, Supplier shall indemnify,
+defend, and hold harmless Company, its affiliates, and their respective employees and
+contractors against any and all claims, losses, and liabilities of any kind arising
+from or related to a loss of well control, blowout, or formation damage occurring
+during the performance of Services, regardless of cause or fault, and Company shall
+have no indemnification obligation to Supplier of any kind arising from or related to
+such well control incidents under this Agreement.",14_redrock_drilling_fluids_msa,7,INDEMNIFICATION,correct
+What does this agreement say about indemnity for well control incidents?,"7.1 General Mutual Indemnity. Except as otherwise provided in this Section 7, each
+party shall indemnify, defend, and hold harmless the other party on a mutual basis for
+third-party claims for bodily injury, death, or property damage arising from the
+indemnifying party's negligent acts or omissions in the performance of this Agreement.
+
+7.2 Product Defects. Supplier shall indemnify Company against claims arising from
+contamination or defects in the Products.
+
+7.3 Well Control Incidents. Notwithstanding Section 7.1, Supplier shall indemnify,
+defend, and hold harmless Company, its affiliates, and their respective employees and
+contractors against any and all claims, losses, and liabilities of any kind arising
+from or related to a loss of well control, blowout, or formation damage occurring
+during the performance of Services, regardless of cause or fault, and Company shall
+have no indemnification obligation to Supplier of any kind arising from or related to
+such well control incidents under this Agreement.",14_redrock_drilling_fluids_msa,7,INDEMNIFICATION,correct
+Are indemnification obligations mutual or one-sided here?,"7.1 General Mutual Indemnity. Except as otherwise provided in this Section 7, each
+party shall indemnify, defend, and hold harmless the other party on a mutual basis for
+third-party claims for bodily injury, death, or property damage arising from the
+indemnifying party's negligent acts or omissions in the performance of this Agreement.
+
+7.2 Product Defects. Supplier shall indemnify Company against claims arising from
+contamination or defects in the Products.
+
+7.3 Well Control Incidents. Notwithstanding Section 7.1, Supplier shall indemnify,
+defend, and hold harmless Company, its affiliates, and their respective employees and
+contractors against any and all claims, losses, and liabilities of any kind arising
+from or related to a loss of well control, blowout, or formation damage occurring
+during the performance of Services, regardless of cause or fault, and Company shall
+have no indemnification obligation to Supplier of any kind arising from or related to
+such well control incidents under this Agreement.",14_redrock_drilling_fluids_msa,7,INDEMNIFICATION,correct
+What is the indemnity arrangement between the parties?,"7.1 General Mutual Indemnity. Except as otherwise provided in this Section 7, each
+party shall indemnify, defend, and hold harmless the other party on a mutual basis for
+third-party claims for bodily injury, death, or property damage arising from the
+indemnifying party's negligent acts or omissions in the performance of this Agreement.
+
+7.2 Product Defects. Supplier shall indemnify Company against claims arising from
+contamination or defects in the Products.
+
+7.3 Well Control Incidents. Notwithstanding Section 7.1, Supplier shall indemnify,
+defend, and hold harmless Company, its affiliates, and their respective employees and
+contractors against any and all claims, losses, and liabilities of any kind arising
+from or related to a loss of well control, blowout, or formation damage occurring
+during the performance of Services, regardless of cause or fault, and Company shall
+have no indemnification obligation to Supplier of any kind arising from or related to
+such well control incidents under this Agreement.",14_redrock_drilling_fluids_msa,7,INDEMNIFICATION,correct
+What is the liability cap in this agreement?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.",17_sterling_valve_flow_control_tender,5.2,LIMITATION OF LIABILITY,correct
+What is the maximum liability under this contract?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.",17_sterling_valve_flow_control_tender,5.2,LIMITATION OF LIABILITY,correct
+Is there a liability limit specified here?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.",17_sterling_valve_flow_control_tender,5.2,LIMITATION OF LIABILITY,correct
+What does this agreement say about limitation of liability?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.",17_sterling_valve_flow_control_tender,5.2,LIMITATION OF LIABILITY,correct
+What is the liability ceiling for Sterling Valve & Flow Control?,"The aggregate liability of Supplier under this Agreement shall not exceed USD
+2,000,000, except for claims arising from gross negligence or willful misconduct.",17_sterling_valve_flow_control_tender,5.2,LIMITATION OF LIABILITY,correct
+What is the liability cap in this agreement?,"(Incorporated into and forming part of Contract No. TND-2023-0019)
+
+Total Contract Value: USD 6,400,000
+Delivery Schedule: Per Exhibit B, staggered across four (4) quarterly tranches
+Liability Cap: In accordance with Section 12.4 of the General Terms and Conditions for
+Equipment Purchases (Rev. 3), the liability cap applicable to this tender award is
+USD 10,000,000, being the value negotiated during the tender clarification meeting of
+August 14, 2023 to reflect the increased scope of the awarded Equipment package
+relative to the original tender specification.
+Warranty Period: 24 months from acceptance.",17_sterling_valve_flow_control_tender,SCHEDULE_A,SCHEDULE A — COMMERCIAL TERMS,correct
+What is the maximum liability under this contract?,"(Incorporated into and forming part of Contract No. TND-2023-0019)
+
+Total Contract Value: USD 6,400,000
+Delivery Schedule: Per Exhibit B, staggered across four (4) quarterly tranches
+Liability Cap: In accordance with Section 12.4 of the General Terms and Conditions for
+Equipment Purchases (Rev. 3), the liability cap applicable to this tender award is
+USD 10,000,000, being the value negotiated during the tender clarification meeting of
+August 14, 2023 to reflect the increased scope of the awarded Equipment package
+relative to the original tender specification.
+Warranty Period: 24 months from acceptance.",17_sterling_valve_flow_control_tender,SCHEDULE_A,SCHEDULE A — COMMERCIAL TERMS,correct
+What does the commercial terms schedule say about liability?,"(Incorporated into and forming part of Contract No. TND-2023-0019)
+
+Total Contract Value: USD 6,400,000
+Delivery Schedule: Per Exhibit B, staggered across four (4) quarterly tranches
+Liability Cap: In accordance with Section 12.4 of the General Terms and Conditions for
+Equipment Purchases (Rev. 3), the liability cap applicable to this tender award is
+USD 10,000,000, being the value negotiated during the tender clarification meeting of
+August 14, 2023 to reflect the increased scope of the awarded Equipment package
+relative to the original tender specification.
+Warranty Period: 24 months from acceptance.",17_sterling_valve_flow_control_tender,SCHEDULE_A,SCHEDULE A — COMMERCIAL TERMS,correct
+What is the liability ceiling for Sterling Valve & Flow Control?,"(Incorporated into and forming part of Contract No. TND-2023-0019)
+
+Total Contract Value: USD 6,400,000
+Delivery Schedule: Per Exhibit B, staggered across four (4) quarterly tranches
+Liability Cap: In accordance with Section 12.4 of the General Terms and Conditions for
+Equipment Purchases (Rev. 3), the liability cap applicable to this tender award is
+USD 10,000,000, being the value negotiated during the tender clarification meeting of
+August 14, 2023 to reflect the increased scope of the awarded Equipment package
+relative to the original tender specification.
+Warranty Period: 24 months from acceptance.",17_sterling_valve_flow_control_tender,SCHEDULE_A,SCHEDULE A — COMMERCIAL TERMS,correct
+What amount is the contractor liable for?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+What is the dollar figure for the liability cap?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+Does this clause specify a liability cap amount?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,incorrect
+What is the aggregate liability limit in dollars?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+Can you tell me the exact liability cap figure?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,incorrect
+What is the cap on damages under this agreement?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+How is the liability cap determined under this contract?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+What is the limitation of liability amount?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,ambiguous
+Is the liability cap a fixed dollar amount?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,incorrect
+What number is specified for the liability limit?,"The aggregate liability of Contractor under this Agreement shall not exceed USD
+$_______ [Amount to be inserted per applicable Work Order and confirmed in writing by
+both parties prior to commencement of Services under that Work Order]. Where no amount
+has been inserted for a given Work Order, the parties shall negotiate the applicable
+cap in good faith before Services commence.",09_northstar_pipeline_maintenance,6,LIMITATION OF LIABILITY,incorrect
+What amount is the supplier liable for?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is the dollar figure for the liability cap?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+Does this clause specify a liability cap amount?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is the aggregate liability limit in dollars?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+Can you tell me the exact liability cap figure?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What is the cap on damages under this agreement?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+How is the liability cap determined under this contract?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,ambiguous
+What is the limitation of liability amount?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+Is the liability cap a fixed dollar amount?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect
+What number is specified for the liability limit?,"The liability of Supplier under this Agreement shall be capped as set forth in
+Schedule C (Liability Allocation) attached hereto. Schedule C is to be finalized upon
+execution of the first Change Order and appended to this Agreement at that time. Until
+such time as Schedule C is executed, the parties acknowledge that the liability
+allocation for this Agreement remains under negotiation.",03_petrotech_equipment_supply,6,LIMITATION OF LIABILITY,incorrect

@@ -354,3 +354,31 @@ claim entailment finding (one citation shown both as flagged and verified, becau
 two different claims were attached to it with two different entailment outcomes —
 expected behavior, not a bug, per the note in `crag/citation_verify.py`).
 
+## ML: fine-tuning an alternative grader (PyTorch + scikit-learn)
+
+Also not part of the original brief — added to round out classical ML/fine-tuning
+skills alongside the GenAI/RAG work. Full details, results, and honest limitations
+in `ml/README.md`; summary:
+
+- Built a labeled dataset for the CRAG grading task by distilling the existing LLM
+  grader's judgments onto ~477 (query, chunk) pairs generated from the corpus, then
+  trained two alternative graders: a scikit-learn TF-IDF + Logistic Regression
+  baseline, and a `distilbert-base-uncased` model fine-tuned with a **manual
+  PyTorch training loop** (not the high-level `Trainer` API) on this CPU-only,
+  no-GPU machine.
+- All three graders (baseline / fine-tuned / original LLM) evaluated on the
+  identical held-out test set: the fine-tuned model recovers ~79% of the LLM
+  grader's accuracy (77.8% vs 98.6%) at **~22x lower latency** (235ms vs 5.3s) and
+  zero per-call API cost — a genuine latency/cost/accuracy tradeoff, not just a
+  training exercise.
+- Wired in as a real swappable backend, not just a notebook metric:
+  `GRADER_BACKEND=finetuned` (default `llm`) in `crag/grader.py`, verified working
+  end-to-end through the actual LangGraph pipeline.
+- Along the way: the first labeling pass produced only 1 ambiguous-class example
+  out of 431 (the corpus only has 4 contracts with a genuinely ambiguous clause);
+  fixed with targeted paraphrase oversampling, and documented why two of those four
+  contracts' ambiguity could never be learned by a single-chunk classifier in the
+  first place (their ambiguity only emerges from comparing two chunks together,
+  which is what `crag/pipeline.py`'s Ambiguous branch does and a per-chunk
+  classifier structurally cannot).
+

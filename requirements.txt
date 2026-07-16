@@ -8,3 +8,10 @@ langchain-groq>=0.2
 langchain-core>=0.3
 tenacity>=8.2
 langgraph>=0.2
+
+# ML / fine-tuning stack (see ml/) — install torch from the CPU wheel index on
+# machines without a GPU: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+transformers>=4.40
+scikit-learn>=1.4
+pandas>=2.2

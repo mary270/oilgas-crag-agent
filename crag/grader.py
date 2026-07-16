@@ -1,11 +1,25 @@
-"""CRAG retrieval grader: an LLM-as-judge that scores each retrieved chunk as
-correct/incorrect/ambiguous against the query, before generation ever happens."""
+"""CRAG retrieval grader: scores each retrieved chunk as correct/incorrect/ambiguous
+against the query, before generation ever happens.
 
+Two backends, selected via crag.config.GRADER_BACKEND:
+- "llm" (default): Groq LLM-as-judge, highest accuracy, ~5s/prediction + API cost.
+- "finetuned": the distilbert classifier trained in ml/train_finetune.py, ~22x
+  lower latency and no API cost, at a real accuracy tradeoff. See ml/README.md for
+  the full three-way comparison (baseline / fine-tuned / LLM) that motivated
+  offering this as a real swappable backend rather than just a training exercise.
+"""
+
+from pathlib import Path
 from typing import Literal
 
 from pydantic import BaseModel, Field
 
+from crag.config import GRADER_BACKEND
 from crag.llm import get_grader_llm, groq_retry, invoke_structured
+
+FINETUNED_MODEL_DIR = Path(__file__).resolve().parent.parent / "ml" / "models" / "finetuned-grader"
+_finetuned_model = None
+_finetuned_tokenizer = None
 
 
 class RetrievalGrade(BaseModel):
@@ -42,10 +56,49 @@ typical contract usually says."""
 
 
 @groq_retry
-def grade_chunk(query: str, chunk_text: str) -> RetrievalGrade:
+def _grade_chunk_llm(query: str, chunk_text: str) -> RetrievalGrade:
     llm = get_grader_llm()
     user_prompt = f"Question: {query}\n\nRetrieved clause:\n{chunk_text}"
     return invoke_structured(llm, RetrievalGrade, GRADER_SYSTEM_PROMPT, user_prompt)
+
+
+def _load_finetuned_model():
+    global _finetuned_model, _finetuned_tokenizer
+    if _finetuned_model is None:
+        import torch  # noqa: F401 - imported lazily so the LLM-only path never needs torch installed
+        from transformers import AutoModelForSequenceClassification, AutoTokenizer
+
+        if not FINETUNED_MODEL_DIR.exists():
+            raise RuntimeError(
+                f"GRADER_BACKEND=finetuned but no model found at {FINETUNED_MODEL_DIR}. "
+                "Run ml/train_finetune.py first."
+            )
+        _finetuned_tokenizer = AutoTokenizer.from_pretrained(FINETUNED_MODEL_DIR)
+        _finetuned_model = AutoModelForSequenceClassification.from_pretrained(FINETUNED_MODEL_DIR)
+        _finetuned_model.eval()
+    return _finetuned_model, _finetuned_tokenizer
+
+
+def _grade_chunk_finetuned(query: str, chunk_text: str) -> RetrievalGrade:
+    import torch
+
+    model, tokenizer = _load_finetuned_model()
+    labels = ["correct", "incorrect", "ambiguous"]
+    inputs = tokenizer(query, chunk_text, truncation=True, max_length=256, padding="max_length", return_tensors="pt")
+    with torch.no_grad():
+        logits = model(**inputs).logits
+    relevance = labels[logits.argmax(dim=-1).item()]
+    return RetrievalGrade(
+        relevance=relevance,
+        reason="Predicted by the fine-tuned distilbert classifier (ml/train_finetune.py) — no natural-language "
+        "justification available for this backend, see ml/README.md for its accuracy tradeoffs vs the LLM grader.",
+    )
+
+
+def grade_chunk(query: str, chunk_text: str) -> RetrievalGrade:
+    if GRADER_BACKEND == "finetuned":
+        return _grade_chunk_finetuned(query, chunk_text)
+    return _grade_chunk_llm(query, chunk_text)
 
 
 def grade_chunks(query: str, chunks: list[dict]) -> list[tuple[dict, RetrievalGrade]]:
