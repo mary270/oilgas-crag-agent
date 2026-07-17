@@ -382,3 +382,21 @@ in `ml/README.md`; summary:
   which is what `crag/pipeline.py`'s Ambiguous branch does and a per-chunk
   classifier structurally cannot).
 
+## LlamaIndex: evaluated, not just skipped
+
+Also not part of the original brief; also named in the target job posting. Full
+writeup in `llamaindex_demo/README.md`; summary: rather than bolt LlamaIndex onto
+the production path for a checkbox, ran a real side-by-side experiment on the same
+corpus and embedding model — LlamaIndex's `SentenceSplitter` at library defaults
+(1024-token chunks) collapsed **every one of the 18 contracts into a single node**,
+since these contracts are shorter than the default chunk size. That's a structural
+mismatch with this project's whole design (CRAG grades per-chunk, citation
+verification checks a specific clause's text against a specific claim) — confirmed
+concretely by retrieval scores dropping from 0.83 to 0.63 on the same query.
+Re-ran LlamaIndex fed with the project's own clause-boundary chunker instead
+(`ingestion/chunker.py`) and it performs identically to the production Chroma
+pipeline once given the right input — proving the gap is about chunking strategy,
+not the framework. `llamaindex_demo/README.md` lays out the specific reasons the
+production path still doesn't use LlamaIndex for this project's scale (a single
+fixed small corpus, one query shape) rather than a vague "we didn't need it."
+

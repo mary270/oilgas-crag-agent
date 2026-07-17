@@ -15,3 +15,7 @@ torch>=2.0
 transformers>=4.40
 scikit-learn>=1.4
 pandas>=2.2
+
+# LlamaIndex comparison (see llamaindex_demo/) — not used on the production path
+llama-index-core>=0.14
+llama-index-embeddings-huggingface>=0.6
